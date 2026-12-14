@@ -1,5 +1,6 @@
-// Offline support: serve the app from cache, refresh the cache in the background.
-const CACHE = 'liftlog-v1';
+// Offline support. Network first (with a short timeout) so updates arrive
+// quickly; falls back to the cached copy when there's no signal.
+const CACHE = 'liftlog-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -11,10 +12,13 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  e.respondWith(caches.open(CACHE).then(async cache => {
-    const hit = await cache.match(req, { ignoreSearch: true });
-    const net = fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; }).catch(() => null);
-    if (hit) { e.waitUntil(net); return hit; }
-    return (await net) || (req.mode === 'navigate' ? cache.match('./index.html') : Response.error());
-  }));
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    const net = fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; });
+    const timeout = new Promise(r => setTimeout(() => r(null), 4000));
+    try { const res = await Promise.race([net, timeout]); if (res) return res; } catch (err) {}
+    const hit = await cache.match(req, { ignoreSearch: true }) || (req.mode === 'navigate' && await cache.match('./index.html'));
+    if (hit) return hit;
+    try { return await net; } catch (err) { return Response.error(); }
+  })());
 });

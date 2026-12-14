@@ -128,6 +128,10 @@ textarea.notes{min-height:84px;resize:vertical;margin:4px 0 12px}
 .scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0 4px}
 .scale button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card2);font-weight:700}
 .scale button.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.diff{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.diff span{flex:1}
+.diff button{width:38px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card2);font-weight:700;color:var(--mut)}
+.diff button.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
 .scale-lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--dim)}
 
 /* rest bar */
@@ -390,11 +394,17 @@ const dayBySlot = slot => progDays().find(d => d.slot === slot);
 const doneSess = slot => P && sorted().reverse().find(s => s.progId === P.id && s.slot === slot);
 const isSkipped = slot => P && S.skipped[P.id + '|' + slot];
 function slotDate(d) {
+  if (d.date) return new Date(d.date + 'T00:00:00').getTime();
   if (!P || !P.start) return null;
   const st = new Date(P.start + 'T00:00:00').getTime();
   return addDays(startOfWeek(st), (d.week - 1) * 7 + (d.dow ? d.dow - 1 : d.day - 1));
 }
-function nextDay() { return progDays().find(d => !doneSess(d.slot) && !isSkipped(d.slot)) || null; }
+function nextDay() {
+  const open = progDays().filter(d => !doneSess(d.slot) && !isSkipped(d.slot)), t0 = startOfDay(Date.now());
+  // on a dated plan, sessions whose date has passed count as missed: point at the next one due
+  return open.find(d => slotDate(d) == null || slotDate(d) >= t0) || open[open.length - 1] || null;
+}
+const missed = d => !doneSess(d.slot) && !isSkipped(d.slot) && slotDate(d) != null && slotDate(d) < startOfDay(Date.now());
 function todayDay() { const t0 = startOfDay(Date.now()); return progDays().find(d => slotDate(d) === t0) || null; }
 
 /* prescriptions */
@@ -457,7 +467,7 @@ function history(exId, skip) {
 function lastSets(exId, skip) { const h = history(exId, skip); return h.length ? h[h.length - 1] : null; }
 /* "previous": the same programme day in an earlier week if logged, else the last time you did it */
 function prevFor(exId, slot, skip) {
-  if (P && slot) {
+  if (P && slot && P.compare !== 'last') {
     const [w, d] = slot.split('-').map(Number);
     for (let k = w - 1; k >= 1; k--) {
       const s = sorted().reverse().find(x => x.id !== skip && x.progId === P.id && x.slot === k + '-' + d);
@@ -623,7 +633,7 @@ function viewProgramme() {
     <div class="card">${days.filter(d => d.week === W.week).map(d => {
       const s = doneSess(d.slot), sk = isSkipped(d.slot), dt = slotDate(d);
       return `<a class="day-row" href="#/day/${d.slot}"><span class="st ${s ? 'done' : sk ? 'skip' : nx && nx.slot === d.slot ? 'next' : ''}">${s ? '✓' : sk ? '–' : d.day}</span>
-        <div><b>${esc(d.title || 'Day ' + d.day)}</b><small>${s ? 'Done ' + dstr(s.start) : sk ? 'Skipped' : dt ? dstr(dt) : ''}${(d.exercises || []).length ? ' · ' + d.exercises.map(x => esc(x.name)).join(', ') : ''}</small></div><span style="color:var(--dim)">›</span></a>`;
+        <div><b>${esc(d.title || 'Day ' + d.day)}</b><small>${s ? 'Done ' + dstr(s.start) : sk ? 'Skipped' : missed(d) ? 'Missed · ' + dstr(dt) : dt ? dstr(dt) : ''}${(d.exercises || []).length ? ' · ' + d.exercises.map(x => esc(x.name)).join(', ') : ''}</small></div><span style="color:var(--dim)">›</span></a>`;
     }).join('')}</div>
     <button class="btn block" data-act="checkProg">Check for programme updates</button>`;
 }
@@ -727,6 +737,7 @@ function entryCard(en, i) {
     <div class="hint">${prev ? `${prev.label} (${ago(prev.date)}): <b>${prev.sets.map(setStr).join(', ')}</b>${best ? ` · best e1RM ${fmt(best)}` : ''}` : 'First time logging this. Set a baseline.'}</div>
     <div class="grid head"><span>Set</span><span>Previous</span><span>${S.units}</span><span>${TYPE_LBL[T]}</span><span></span></div>
     ${rows}
+    <div class="diff"><span>Difficulty</span>${[1, 2, 3, 4, 5].map(v => `<button class="${en.diff === v ? 'on' : ''}" data-act="diff" data-i="${i}" data-v="${v}">${v}</button>`).join('')}</div>
     <div class="ex-foot"><button class="btn sm" data-act="addSet" data-i="${i}">+ Set</button><button class="btn sm" data-act="rmSet" data-i="${i}">− Set</button><button class="btn sm" data-act="exHist" data-id="${en.exId}">History</button></div>
   </section>`;
 }
@@ -749,7 +760,7 @@ function toggleDone(i, j) {
 }
 function finishWorkout(srpe) {
   const w = S.active;
-  const entries = w.entries.map(en => ({ exId: en.exId, type: en.type || 'wr', rx: en.rx ? rxSummary(en.rx) : (en.rxs || ''),
+  const entries = w.entries.map(en => ({ exId: en.exId, type: en.type || 'wr', rx: en.rx ? rxSummary(en.rx) : (en.rxs || ''), ...(en.diff ? { diff: en.diff } : {}),
     sets: en.sets.filter(s => s.done).map(s => Object.assign({ w: num(s.w), r: num(s.r) }, s.tw != null ? { tw: s.tw } : {}, s.tl ? { tl: s.tl } : {})) })).filter(en => en.sets.length);
   let sess = w.editOf && sessById(w.editOf);
   if (sess) Object.assign(sess, { name: w.name, notes: w.notes, entries });
@@ -847,7 +858,7 @@ function viewSession(id) {
   return `<a class="back" href="#/history">‹ History</a><h1>${esc(s.name)}</h1>
     <p class="sub">${dstr(s.start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} · ${new Date(s.start).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}${s.slot ? ' · Week ' + s.slot.replace('-', ' Day ') : ''}</p>
     <div class="tiles">${tile(mins(s) + 'm', 'duration')}${tile(s.srpe || '–', 'session RPE')}${tile(s.ready ? readyScore(s.ready) + '%' : '–', 'readiness')}</div>
-    ${s.entries.map(en => `<div class="card"><a class="ex-name" style="text-decoration:none" href="#/progress/${en.exId}">${esc(exName(en.exId))}</a>${en.rx ? ` <small>${esc(en.rx)}</small>` : ''}
+    ${s.entries.map(en => `<div class="card"><a class="ex-name" style="text-decoration:none" href="#/progress/${en.exId}">${esc(exName(en.exId))}</a>${en.rx ? ` <small>${esc(en.rx)}</small>` : ''}${en.diff ? ` <span class="pill grey">difficulty ${en.diff}/5</span>` : ''}
         <ul class="setlist">${en.sets.map((x, j) => `<li><span>${j + 1}. ${x.w != null ? fmt(x.w) + ' ' + S.units + ' × ' : ''}${x.r}${unit(en)}</span><span>${x.tw != null ? 'target ' + fmt(x.tw) + (e1rm(x.w, x.r) ? ' · ' : '') : ''}${e1rm(x.w, x.r) && (en.type || 'wr') === 'wr' ? 'e1RM ' + fmt(e1rm(x.w, x.r)) : ''}</span></li>`).join('')}</ul></div>`).join('')}
     ${s.notes ? `<div class="card"><small>Notes</small><p style="margin:6px 0 0;white-space:pre-wrap">${esc(s.notes)}</p></div>` : ''}
     <div class="btn-row"><button class="btn primary" data-act="repeat" data-id="${s.id}">Repeat</button><button class="btn" data-act="edit" data-id="${s.id}">Edit</button></div>
@@ -962,7 +973,7 @@ function coachReport(days) {
   L.push('', `## Sessions (last ${days} days)`);
   for (const s of sorted().filter(s => s.start >= since)) {
     L.push('', `### ${iso(s.start)}: ${s.name}${s.slot ? ' (W' + s.slot.replace('-', 'D') + ')' : ''}, ${mins(s)} min${s.srpe ? ', sRPE ' + s.srpe : ''}${s.ready ? `, readiness ${readyScore(s.ready)}% (sleep ${s.ready.sleep}, energy ${s.ready.energy}, soreness ${s.ready.sore}, stress ${s.ready.stress}; 5 = best)` : ''}`);
-    for (const en of s.entries) L.push(`- ${exName(en.exId)}${en.rx ? ' [' + en.rx + ']' : ''}: ${en.sets.map(x => setStr(x) + (x.tw != null && x.w != null && x.w !== x.tw ? ` (target ${fmt(x.tw)})` : '')).join(', ')}`);
+    for (const en of s.entries) L.push(`- ${exName(en.exId)}${en.rx ? ' [' + en.rx + ']' : ''}${en.diff ? ' {difficulty ' + en.diff + '/5}' : ''}: ${en.sets.map(x => setStr(x) + (x.tw != null && x.w != null && x.w !== x.tw ? ` (target ${fmt(x.tw)})` : '')).join(', ')}`);
     if (s.notes) L.push(`  Notes: ${s.notes.replace(/\n/g, ' ')}`);
   }
   if (P) { const p = Object.assign({}, P); delete p.published; L.push('', '## Current programme (JSON)', '```json', JSON.stringify(p, null, 1), '```'); }
@@ -1089,6 +1100,7 @@ const acts = {
   oneRM: oneRMSheet,
   // logger
   done: t => toggleDone(+t.dataset.i, +t.dataset.j),
+  diff: t => { const en = S.active.entries[+t.dataset.i], v = +t.dataset.v; en.diff = en.diff === v ? null : v; save(); t.parentNode.querySelectorAll('button').forEach(b => b.classList.toggle('on', +b.dataset.v === en.diff)); },
   addSet: t => { const en = S.active.entries[+t.dataset.i], l = en.sets[en.sets.length - 1]; en.sets.push({ w: '', r: '', done: false, tw: l ? l.tw : null, tr: l ? l.tr : '', tl: l ? l.tl : '' }); save(); render(); },
   rmSet: t => { const s = S.active.entries[+t.dataset.i].sets; if (s.length > 1) { s.pop(); save(); render(); } else acts.exRemove(t); },
   exHist: t => exHistSheet(t.dataset.id),
@@ -1139,7 +1151,7 @@ const acts = {
     const s = sessById(t.dataset.id);
     if (S.active) { toast('Finish the current workout first'); return; }
     S.active = { id: uid(), editOf: s.id, name: s.name, start: s.start, slot: s.slot, progId: s.progId, notes: s.notes || '', restEnd: null, restTotal: 0,
-      entries: s.entries.map(en => ({ exId: en.exId, type: en.type || 'wr', rxs: en.rx || '', sets: en.sets.map(x => ({ w: x.w == null ? '' : String(x.w), r: String(x.r ?? ''), done: true, tw: x.tw ?? null, tl: x.tl || '', tr: '' })) })) };
+      entries: s.entries.map(en => ({ exId: en.exId, type: en.type || 'wr', rxs: en.rx || '', diff: en.diff || null, sets: en.sets.map(x => ({ w: x.w == null ? '' : String(x.w), r: String(x.r ?? ''), done: true, tw: x.tw ?? null, tl: x.tl || '', tr: '' })) })) };
     save(); location.hash = '#/today';
   },
   delSess: t => { if (!confirm('Delete this session permanently?')) return; S.sessions = S.sessions.filter(s => s.id !== t.dataset.id); save(); location.hash = '#/history'; },

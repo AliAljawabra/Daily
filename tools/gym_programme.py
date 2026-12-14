@@ -70,6 +70,11 @@ def check(prog):
                 errs.append(f"duplicate week {wk} day {dy}")
             seen.add(slot)
             n_days += 1
+            if "date" in d:
+                try:
+                    datetime.strptime(d["date"], "%Y-%m-%d")
+                except ValueError:
+                    errs.append(f"W{wk}D{dy}: 'date' must be YYYY-MM-DD")
             if not d.get("exercises"):
                 warn.append(f"W{wk}D{dy} has no exercises")
             for x in d.get("exercises", []):
@@ -88,8 +93,12 @@ def check(prog):
                         base = x.get("of", x.get("name"))
                         if base not in prog.get("maxes", {}):
                             warn.append(f"{where}: % load but no max for '{base}' in 'maxes' (app will use logged/estimated max)")
-    for w in warn:
-        print("warning:", w)
+    shown = set()
+    for w in warn:  # the same issue repeated on every day is reported once
+        key = re.sub(r"^W\d+D\d+ ?", "", w)
+        if key not in shown:
+            shown.add(key)
+            print("warning:", w)
     if errs:
         sys.exit("ERRORS:\n  " + "\n  ".join(errs))
     return f"{prog['name']} ({prog['id']}): {len(prog['weeks'])} weeks, {n_days} days, {n_ex} exercise slots"

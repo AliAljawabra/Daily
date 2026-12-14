@@ -54,4 +54,15 @@ Needs `pip install cryptography`.
   text such as `"RPE 8"`, which is shown as a note.
 - `type`: `wr` weight × reps (default), `r` reps only, `t` seconds, `d` metres.
 - `group`: superset label (A1/A2…). The rest timer starts only after the last exercise in the group.
+- Per day, `"date": "YYYY-MM-DD"` pins a session to an exact date. Use it for
+  schedules that don't repeat on fixed weekdays, such as every other day. A
+  dated session that has passed without being done shows as "Missed", and
+  "Up next" moves on to the next date.
+- Top-level `"compare": "last"` makes the "previous" column show the most recent
+  session. The default is the same day number in the previous week, which suits
+  splits such as Upper/Lower. Use `last` when every session is the same.
+- Never write what a programme contains (exercises, injuries, rehab, who set it)
+  anywhere in this public repo, commit messages included. It belongs only in the encrypted file.
+- Ali rates each exercise's difficulty 1–5 in the app. It appears in the coach export.
 - `cat`: Legs, Chest, Back, Shoulders, Arms, Core, Olympic, Conditioning or Other.
+

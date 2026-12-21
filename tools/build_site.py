@@ -375,9 +375,11 @@ def todo(text):
 # --------------------------------------------------------------------------
 # Facts that appear in more than one place
 # --------------------------------------------------------------------------
-AVAILABILITY = todo("days and times you teach, e.g. weekday evenings and Saturday mornings")
-BETWEEN_LESSONS = todo("do you set work between lessons, or send parents a short update? Say which, or delete this row")
-WHY_I_TUTOR = todo("two or three sentences, in your own words, on why you tutor and what a lesson with you is like")
+# Set any of these to a string to show it; None leaves it off the page.
+# e.g. AVAILABILITY = "Weekday evenings and Saturday mornings."
+AVAILABILITY = None
+BETWEEN_LESSONS = None   # whether you set work between lessons or send parents an update
+WHY_I_TUTOR = None       # two or three sentences, in your own words, for the About page
 
 BACKGROUND = [
     "I went to King Edward's School, Bath, where I was Head Boy. For four years I mentored younger pupils.",
@@ -673,8 +675,8 @@ def build_home():
         ("Where", "Online, over Google Meet. I'm based in Bath and teach students anywhere in the UK. I don't currently teach in person."),
         ("Length", "One hour, usually at the same time each week."),
         ("What we work on", "The student's own exam board specification and past papers, aimed at their target grade."),
-        ("When", AVAILABILITY),
-        ("Between lessons", BETWEEN_LESSONS),
+        ("When", AVAILABILITY or "Tell me which days and times suit you when you get in touch, and I'll say what I have free."),
+        *([("Between lessons", BETWEEN_LESSONS)] if BETWEEN_LESSONS else []),
         ("Changing a time", "Tell me as early as you can and we'll find another time within the same block."),
     ]
     faqs = [
@@ -946,7 +948,7 @@ def build_about():
         <h1>About Ali</h1>
         <p class="lede" style="margin-top:var(--s-3)">I'm Ali Aljawabra. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Google Meet.</p>
         {"".join(f"<p>{p}</p>" for p in BACKGROUND)}
-        <p>{WHY_I_TUTOR}</p>
+        {f"<p>{WHY_I_TUTOR}</p>" if WHY_I_TUTOR else ""}
       </div>
     </div>
   </div>

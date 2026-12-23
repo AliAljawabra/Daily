@@ -1,10 +1,24 @@
 Fonts in this folder are licensed under the SIL Open Font License 1.1.
 
-== Source Serif 4 (source-serif-4-600.woff2, a static 600-weight instance)
-Copyright 2014-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
-
-== Source Sans 3 (source-sans-3.woff2, variable weight)
-Copyright 2010-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+== fraunces
+Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces) Fraunces-Italic[SOFT,WONK,opsz,wght].ttf: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
-The license is available with a FAQ at: https://openfontlicense.org
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+== figtree
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree) Figtree-Italic[wght].ttf: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+== caveat
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+Full licence text: https://openfontlicense.org

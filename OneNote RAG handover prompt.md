@@ -70,10 +70,18 @@ Lucianna (folder "Lucianna Maths and Physics")
 - Physics: Lucianna AQA GCSE Physics RAG.xlsx (AQA GCSE Physics, 8463)
 
 Barney Gray (folder "Barney Gray")
-- Maths: see the swap below (Edexcel International GCSE Maths A, 4MA1)
+Barney gets ONE extra page, laid out like Billy's, titled "Barney RAG trackers", with all seven of his trackers on it. Put it in his own notebook (or wherever his existing pages are) and also in Tutoring > Clients > Barney Gray. Group them under two short headings, "GCSE" then "IGCSE", in this order:
+GCSE
+- Chemistry: Barney Edexcel GCSE Chemistry RAG.xlsx (Edexcel GCSE Chemistry, 1CH0)
+- PE: Barney AQA GCSE PE RAG.xlsx (AQA GCSE Physical Education, 8582)
+- Business: Barney AQA GCSE Business RAG.xlsx (AQA GCSE Business, 8132)
+IGCSE
 - Physics: Barney Edexcel IGCSE Physics RAG.xlsx (Edexcel International GCSE Physics, 4PH1)
+- Biology: Barney Edexcel IGCSE Biology RAG.xlsx (Edexcel International GCSE Biology, 4BI1)
 - Geography: Barney Edexcel IGCSE Geography RAG.xlsx (Edexcel International GCSE Geography, 4GE1)
-- Chemistry: Barney Edexcel IGCSE Chemistry RAG.xlsx (Edexcel International GCSE Chemistry, 4CH1). This one is older style and still to be rebuilt. Put "(old version)" after the link.
+- Maths: see the swap below (Edexcel International GCSE Maths A Higher, 4MA1)
+- Don't link "Barney Edexcel IGCSE Chemistry RAG.xlsx". That's an old IGCSE file and his chemistry is GCSE. If it's already linked anywhere in OneNote, put the GCSE Chemistry link in its place. Don't delete the file.
+- If Barney already has separate pages per subject with RAG links, leave them, but check each link points at the file above. Fix any that don't.
 - Barney maths swap: there are two maths files, "Barney Edexcel IGCSE Maths RAG.xlsx" (old) and "Barney Edexcel IGCSE Maths RAG (new).xlsx". Open both. Any R, A or G in the old file's Rating column that isn't in the new file, copy across onto the line with the same ref (refs look like "F 1.1A" or "H 2.3B"). The new file already has F 1.1A = G, F 1.1B = G and F 3.1A = A. Then rename the old file to "Barney Edexcel IGCSE Maths RAG (old).xlsx" and the new one to "Barney Edexcel IGCSE Maths RAG.xlsx". Link only to the new one, and replace any link to the old one already in OneNote.
 
 Harry (folder "Harry IGCSE Science")
@@ -102,7 +110,7 @@ STYLE
 - British spelling.
 
 FINAL CHECK, THEN REPORT
-- Count: 10 template pages plus "All templates". Student links: Billy 1, Ambrose 1, Maia 1, Lucianna 2, Barney 4, Harry 2, Jessie 1, Aurora 1, Oscar 4. Henry and Alice 0.
+- Count: 10 template pages plus "All templates". Student links: Billy 1, Ambrose 1, Maia 1, Lucianna 2, Barney 7 (all on one page), Harry 2, Jessie 1, Aurora 1, Oscar 4. Henry and Alice 0.
 - Put each new student page next to Billy's and check it has everything Billy's has, in the same order.
 - Click every link once from OneNote and check it opens the right file in Excel for the web, editable. Then go back.
 - Check the "OneNote Uploads" folder in OneDrive hasn't gained any new files since you started. If it has, you attached something by mistake. Fix that page and tell me.

@@ -432,26 +432,33 @@ def facts_html(rows, label=None):
 
 
 def results_table(rows, caption="My exam results"):
-    trs = "".join(
-        f'<tr><th scope="row">{subj}{"<span class=sub>" + " · ".join(x for x in (board, detail) if x) + "</span>" if board or detail else ""}</th><td class="num grade">{grade}</td></tr>' for subj, board, grade, detail in rows)
-    return (f'<div class="table-wrap"><table><caption class="sr-only">{caption}</caption>'
-            f'<thead><tr><th scope="col">Subject</th><th scope="col" class="num">Grade</th></tr></thead>'
-            f'<tbody>{trs}</tbody></table></div>')
+    """Exam results as a row of tiles: the grade large, the subject under it."""
+    tiles = "".join(
+        f'<div class="result"><dt>{subj}'
+        f'{"<span class=sub>" + ", ".join(x for x in (board, detail) if x) + "</span>" if board or detail else ""}</dt>'
+        f'<dd>{grade}</dd></div>' for subj, board, grade, detail in rows)
+    return f'<dl class="results" aria-label="{caption}">{tiles}</dl>'
 
 
 LEVEL_ORDER = ["A-level", "GCSE", "KS3", "Entrance"]
 
 
+LEVEL_HEADINGS = {"A-level": "A-level", "GCSE": "GCSE", "KS3": "Key Stage 3", "Entrance": "Entrance exams"}
+
+
 def subject_list(exclude=None):
-    items = []
+    groups = []
     for level in LEVEL_ORDER:
-        for s in SUBJECTS:
-            if s["level"] != level or s["slug"] == exclude:
-                continue
-            items.append(f'<li><a href="{s["slug"]}.html"><span class="name">{name_html(s)}{s.get("suffix", "")}</span>'
-                         f'<span class="meta">{s["card"]}</span>'
-                         f'<span class="price">&pound;{TIERS[s["tier"]]["rate"]} an hour</span></a></li>')
-    return f'<ul class="subjects">{"".join(items)}</ul>'
+        subs = [s for s in SUBJECTS if s["level"] == level and s["slug"] != exclude]
+        if not subs:
+            continue
+        rows = "".join(
+            f'<li><a href="{s["slug"]}.html"><span class="name">{name_html(s)}{s.get("suffix", "")}</span>'
+            f'<span class="meta">{s["card"]}</span></a></li>' for s in subs)
+        rate = TIERS[subs[0]["tier"]]["rate"]
+        groups.append(f'<div class="subject-group"><h3>{LEVEL_HEADINGS[level]}<span>&pound;{rate} an hour</span></h3>'
+                      f'<ul class="subjects">{rows}</ul></div>')
+    return f'<div class="subject-groups">{"".join(groups)}</div>'
 
 
 def price_table():
@@ -540,7 +547,7 @@ def nav_html(current):
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="28" height="28">Ali Tutors</a>
+    <a class="brand" href="index.html" aria-label="Ali Tutors, home page"><img src="assets/mark.svg" alt="" width="28" height="28"><span>Ali Tutors</span></a>
     <nav class="site-nav" aria-label="Main"><ul>{links}</ul></nav>
   </div>
 </header>'''
@@ -690,17 +697,22 @@ def build_home():
          "<p>No, all lessons are online over Google Meet.</p>"),
     ]
     body = f'''
-<section class="hero">
+<section class="hero hero-home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>GCSE, A-level and 11+ tutoring, online from Bath</h1>
+      <p class="lede">I'm Ali Aljawabra. I teach Maths, Science, Business Studies, Economics and Philosophy, one-to-one, to students from Year&nbsp;5 to Year&nbsp;13.</p>
+      <p>{contact_btn()}</p>
+    </div>
+    <figure class="hero-photo">{photo("(max-width: 760px) 120px, 340px", ' fetchpriority="high"')}<figcaption>Ali Aljawabra<span>Former Head Boy, King Edward's School, Bath</span></figcaption></figure>
+  </div>
   <div class="wrap">
-    <h1>GCSE, A-level and 11+ tutoring, online from Bath</h1>
-    <p class="lede">I'm Ali Aljawabra. I teach Maths, Science, Business Studies, Economics and Philosophy, one-to-one, to students from Year&nbsp;5 to Year&nbsp;13.</p>
-    <ul class="facts-line">
-      <li>One-hour lessons on Google Meet</li>
-      <li>&pound;{TIERS["G"]["rate"]} an hour for GCSE, KS3 and 11+</li>
-      <li>&pound;{TIERS["A"]["rate"]} for A-level</li>
-      <li>Enhanced DBS check</li>
-    </ul>
-    <p>{contact_btn()}</p>
+    <dl class="glance">
+      <div><dt>Price</dt><dd>&pound;{TIERS["G"]["rate"]} an hour<span>&pound;{TIERS["A"]["rate"]} for A-level</span></dd></div>
+      <div><dt>Lessons</dt><dd>One hour, one-to-one<span>Online, over Google Meet</span></dd></div>
+      <div><dt>Students</dt><dd>Year 5 to Year 13<span>11+, KS3, GCSE, A&#8209;level</span></dd></div>
+      <div><dt>Safeguarding</dt><dd>Enhanced DBS check<span>Speaks English and Arabic</span></dd></div>
+    </dl>
   </div>
 </section>
 
@@ -715,15 +727,12 @@ def build_home():
   <div class="wrap split">
     <div><h2>Who I am</h2></div>
     <div>
-      <div class="profile">
-        {photo("(max-width: 760px) 160px, 220px", ' loading="lazy"')}
-        <div class="measure">
-          {"".join(f"<p>{p}</p>" for p in BACKGROUND)}
-          <p>I sat my GCSEs and A-levels recently, so the specifications and mark schemes I teach from are the current ones.</p>
-          <p><a href="about.html">More about me</a></p>
-        </div>
+      <div class="measure">
+        {"".join(f"<p>{p}</p>" for p in BACKGROUND)}
+        <p>I sat my GCSEs and A-levels recently, so the specifications and mark schemes I teach from are the current ones.</p>
+        <p><a href="about.html">More about me</a></p>
       </div>
-      <h3 style="margin:var(--s-6) 0 var(--s-2)">My exam results</h3>
+      <h3 class="results-h">My exam results</h3>
       {results_table(MY_RESULTS)}
     </div>
   </div>

@@ -56,7 +56,7 @@ contrast ratios are noted in `site.css`.
 **Space.** Multiples of 8px (8, 16, 24, 32, 40, 48, 64, 96). Sections breathe at 64px on phones and
 96px on desktop; related items sit 8 to 16px apart, so the grouping is visible.
 
-**Shape.** One radius, 4px. No shadows: structure comes from 1px rules and whitespace.
+**Shape.** One radius, 4px (circles only for the small phone photo and step numbers). No shadows: structure comes from 1px borders, white panels on the warm page, and whitespace.
 
 **Motion.** Only colour changes on hover, focus and open/closed state, at 150ms. Turned off
 entirely under `prefers-reduced-motion`.

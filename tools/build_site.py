@@ -14,6 +14,7 @@ Facts that live in one place:
     WhatsApp, phone, email and Stripe links are then counted automatically,
     and the privacy policy updates itself to say so.
 """
+import hashlib
 import html
 import json
 import re
@@ -45,6 +46,8 @@ TIERS = {
 }
 
 esc = html.escape
+# Changes whenever site.css changes, so browsers never pair a page with an old saved stylesheet.
+CSS_VERSION = hashlib.sha1((OUT / "assets" / "site.css").read_bytes()).hexdigest()[:8]
 TODAY = date.today().isoformat()
 YEAR = date.today().year
 
@@ -566,7 +569,7 @@ def head(title, desc, path, jsonld=None, noindex=False):
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
 <link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v={CSS_VERSION}">
 {analytics}{ld}</head>'''
 
 

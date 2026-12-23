@@ -78,12 +78,12 @@ SUBJECTS = [
             "Mechanics modelling: naming the assumptions the question is looking for",
             "Hypothesis test conclusions that aren't written in context",
         ],
-        results=[("A", "A-level Maths"), ("A*A*A", "All three A-levels")],
+        results=[("A", "A-level Maths"), ("A*A*A", "Economics, Philosophy &amp; Maths")],
         review=None,
         faq=[
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR. Lessons are tailored to the board your school sits, so the question styles match your papers.</p>"),
-            ("Can lessons focus on the topics I find hardest?",
+             "<p>AQA, Edexcel and OCR. Sessions are tailored to the board your school sits, so the question styles match your papers.</p>"),
+            ("Can sessions focus on the topics I find hardest?",
              "<p>That's what the free intro call is for: we talk through what's needed (topics, exam board and target grade) and plan from there.</p>"),
             ("Do you teach Year 12 and Year 13?",
              "<p>Yes, both years of the A-level, tailored to what the student is covering in school.</p>"),
@@ -119,7 +119,7 @@ SUBJECTS = [
         review=None,
         faq=[
             ("I'm on AQA or OCR, not Edexcel. Can you still help?",
-             "<p>Yes. Lessons are tailored to whichever board your school sits. Edexcel A is the specification I sat myself.</p>"),
+             "<p>Yes. Sessions are tailored to whichever board your school sits. Edexcel A is the specification I sat myself.</p>"),
             ("What is Paper 3?",
              "<p>On Edexcel A, Paper 3 is the synoptic paper, bringing together micro and macro across all four themes.</p>"),
             ("Do I need to be good at maths for Economics?",
@@ -151,7 +151,7 @@ SUBJECTS = [
             "Lopsided answers: all knowledge, very little judgement",
             "Running short of time across a three-hour paper",
         ],
-        results=[("A*", "A-level Philosophy"), ("196/200", "Both AQA papers, combined")],
+        results=[("A*", "A-level Philosophy"), ("196/200", "AQA, across both papers")],
         review=None,
         faq=[
             ("Which specification do you teach?",
@@ -177,7 +177,7 @@ SUBJECTS = [
         ],
         structure_h="How the exams work",
         structure=[
-            "GCSE Maths is examined in three papers, including a non-calculator paper, at one of two tiers: <b>Foundation</b> (grades 1 to 5) or <b>Higher</b> (grades 4 to 9). Your school decides the tier, and lessons follow it.",
+            "GCSE Maths is examined in three papers, including a non-calculator paper, at one of two tiers: <b>Foundation</b> (grades 1 to 5) or <b>Higher</b> (grades 4 to 9). Your school decides the tier, and sessions follow it.",
         ],
         lose=[
             "Not showing working, so method marks are lost even when the answer is wrong",
@@ -185,13 +185,13 @@ SUBJECTS = [
             "Ratio and proportion problems set in context",
             "Unfamiliar multi-step problems where the first step isn't obvious",
         ],
-        results=[("8s &amp; 9s", "GCSEs (10 subjects)")],
+        results=[("8s &amp; 9s", "across 10 GCSEs")],
         review="claire",
         faq=[
             ("Foundation or Higher tier?",
-             "<p>Your school decides which tier a student is entered for. Lessons follow whichever it is. If you're unsure, mention it when you get in touch.</p>"),
+             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, raise it on the free intro call.</p>"),
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Lessons are tailored to the board your school sits.</p>"),
+             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
             ("My child is in Year 7 to 9. Can you help?",
              "<p>Yes, see <a href=\"ks3-maths-science.html\">KS3 Maths &amp; Science</a>, at the same rates as GCSE.</p>"),
         ],
@@ -219,15 +219,15 @@ SUBJECTS = [
             "Required practicals: method, variables and evaluating results",
             "Imprecise use of key terms, such as &ldquo;energy&rdquo; versus &ldquo;force&rdquo;",
         ],
-        results=[("8s &amp; 9s", "GCSEs (10 subjects)")],
+        results=[("8s &amp; 9s", "across 10 GCSEs")],
         review="claire",
         faq=[
             ("Combined or Triple Science?",
-             "<p>Your school enters each student for one or the other. Combined Science is two GCSEs; Triple Science is three separate GCSEs. Lessons follow whichever your child is sitting.</p>"),
+             "<p>Your school enters each student for one or the other. Combined Science is two GCSEs; Triple Science is three separate GCSEs. Sessions follow whichever your child is sitting.</p>"),
             ("Are the required practicals part of the exam?",
              "<p>Yes. Questions on the required practicals appear in the written papers, so method, variables and evaluation are all worth practising.</p>"),
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Lessons are tailored to the board your school sits.</p>"),
+             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
         ],
     ),
     dict(
@@ -253,15 +253,15 @@ SUBJECTS = [
             "Finance calculations: break-even, margins and cash flow",
             "Imprecise definitions of key terms",
         ],
-        results=[("8s &amp; 9s", "GCSEs (10 subjects)")],
+        results=[("8s &amp; 9s", "across 10 GCSEs")],
         review="sarah",
         faq=[
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Lessons are tailored to the board your school sits.</p>"),
+             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
             ("Is there much maths in Business Studies?",
              "<p>A little. Finance questions use break-even, profit margins and cash flow, usually in a business case-study setting.</p>"),
             ("My child has written Business Studies off. Is it too late?",
-             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Get in touch and we can talk through where your child is now.</p>"),
+             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Book a free intro call and we can talk through where your child is now.</p>"),
         ],
     ),
     dict(
@@ -287,19 +287,19 @@ SUBJECTS = [
             "Science vocabulary that gets muddled as topics pile up",
         ],
         lose_h="Where gaps often start",
-        topics_intro="Lessons follow what the student is covering in school. These are the main areas.",
+        topics_intro="Sessions follow what the student is covering in school. These are the main areas.",
         structure_kicker="Why KS3", lose_kicker="Common gaps",
         results_h="Building towards GCSE",
         results_p="I sat my GCSEs recently, so I have a clear picture of what KS3 work leads into.",
-        results=[("8s &amp; 9s", "GCSEs (10 subjects)")],
+        results=[("8s &amp; 9s", "across 10 GCSEs")],
         review=None,
         faq=[
             ("Which years does KS3 cover?",
              "<p>Years 7 to 9, so students aged roughly 11 to 14. For younger students sitting entrance exams, see <a href=\"11-plus-maths.html\">11+ and 13+ entrance Maths</a>.</p>"),
             ("Is it the same price as GCSE?",
-             "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five lessons.</p>"),
+             "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five sessions.</p>"),
             ("Do you follow the school curriculum?",
-             "<p>Lessons are tailored to what the student is covering in school.</p>"),
+             "<p>Sessions are tailored to what the student is covering in school.</p>"),
         ],
     ),
     dict(
@@ -317,11 +317,11 @@ SUBJECTS = [
             ("Problem solving and algebra", ["Multi-step word problems", "Ratio and proportion", "Sequences, simple equations and formulae", "Reasoning and logic questions"]),
             ("Geometry, measures and data", ["Area, perimeter and volume", "Angles, shapes and coordinates", "Units, time and money", "Tables, charts and averages"]),
         ],
-        topics_intro="Lessons follow the exams your child is sitting and the dates they're sitting them. These are the main areas of entrance exam Maths.",
+        topics_intro="Sessions follow the exams your child is sitting and the dates they're sitting them. These are the main areas of entrance exam Maths.",
         structure_kicker="The exams", structure_h="How entrance exams work",
         structure=[
             "Formats vary from school to school. Many independent schools set their own papers, some use the <b>ISEB Common Pre&#8209;Test</b> (taken online, and it adapts to the student's answers), and grammar school 11+ tests are set by providers such as GL Assessment. <b>13+ entrance</b> has its own papers, sat later.",
-            "Most entrance tests include English and reasoning as well as Maths. My lessons cover the Maths, planned around the dates and formats of the schools you're applying to.",
+            "Most entrance tests include English and reasoning as well as Maths. My sessions cover the Maths, planned around the dates and formats of the schools you're applying to.",
         ],
         lose=[
             "Rushing, and arithmetic slips under time pressure",
@@ -329,9 +329,9 @@ SUBJECTS = [
             "Topics a little beyond what's been covered in school so far",
             "Not checking answers, or spending too long on one question",
         ],
-        results=[("8s &amp; 9s", "GCSEs (10 subjects)"), ("A*A*A", "A-levels")],
+        results=[("8s &amp; 9s", "across 10 GCSEs"), ("A*A*A", "at A-level")],
         results_h="My own results",
-        results_p="Lessons are one-to-one and paced to your child, planned around the exams they're sitting.",
+        results_p="Sessions are one-to-one and paced to your child, planned around the exams they're sitting.",
         review=None,
         faq=[
             ("Do you cover English and reasoning too?",
@@ -339,9 +339,9 @@ SUBJECTS = [
             ("When should we start?",
              "<p>Many families start in Year 5, a year before the 11+. I take students in Years 5 and 6, and for 13+ entrance.</p>"),
             ("Which exams do you prepare for?",
-             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to when you get in touch and we'll plan around their exams.</p>"),
+             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to on the free intro call and we'll plan around their exams.</p>"),
             ("Is it the same price as GCSE?",
-             "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five lessons.</p>"),
+             "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five sessions.</p>"),
         ],
     ),
 ]
@@ -364,35 +364,12 @@ def wa_url(text="Hi Ali, I'd like to ask about tutoring."):
 def photo(sizes, extra=""):
     return ('<img src="assets/ali-aljawabra.jpg" '
             'srcset="assets/ali-160.webp 160w, assets/ali-330.webp 330w, assets/ali-660.webp 660w" '
-            f'sizes="{sizes}" alt="Ali Aljawabra" width="640" height="640"{extra}>')
+            f'sizes="{sizes}" alt="Ali Aljawabra, GCSE and A-level tutor in Bath" width="640" height="640"{extra}>')
 
 
-def todo(text):
-    """A visible placeholder for a fact only Ali can supply. Search the build for 'todo(' before publishing."""
-    return f'<span class="todo">[TODO: {text}]</span>'
-
-
-# --------------------------------------------------------------------------
-# Facts that appear in more than one place
-# --------------------------------------------------------------------------
-# Set any of these to a string to show it; None leaves it off the page.
-# e.g. AVAILABILITY = "Weekday evenings and Saturday mornings."
-AVAILABILITY = None
-BETWEEN_LESSONS = None   # whether you set work between lessons or send parents an update
-WHY_I_TUTOR = None       # two or three sentences, in your own words, for the About page
-
-BACKGROUND = [
-    "I went to King Edward's School, Bath, where I was Head Boy. For four years I mentored younger pupils.",
-    "I'm in my second year of tutoring, and I start at Durham in 2027.",
-    "I have an enhanced DBS check, and I speak English and Arabic.",
-]
-
-MY_RESULTS = [
-    ("A-level Philosophy", "AQA", "A*", "196/200 across both papers"),
-    ("A-level Economics", "Edexcel A", "A*", "96% in Paper 3"),
-    ("A-level Maths", "", "A", ""),
-    ("GCSEs", "10 subjects", "8s and 9s", ""),
-]
+def price_text(tier):
+    t = TIERS[tier]
+    return f"&pound;{t['rate']}"
 
 
 # --------------------------------------------------------------------------
@@ -405,172 +382,142 @@ def a(href, text, cls="", ext=False):
     return f'<a{c} href="{href}"{extra}>{text}{sr}</a>'
 
 
-def contact_btn(subject_slug=None):
-    """The site's one main action. Subject pages pre-select their subject in the form."""
-    href = f"index.html?subject={subject_slug}#contact" if subject_slug else "index.html#contact"
-    return f'<a class="btn" href="{href}">Get in touch</a>'
+def call_btn(text="Book a free intro call", cls="btn btn-primary"):
+    return a(CALL, text, cls, ext=True)
 
 
-def name_html(s):
-    return s["name"].replace("&", "&amp;")
-
-
-def review_html(key):
+def review_html(key, light=False):
     r = REVIEWS[key]
-    return (f'<figure class="quote"><blockquote><p>{esc(r["quote"], quote=False)}</p></blockquote>'
-            f'<figcaption><b>{r["who"]}</b>, {r["ctx"]}</figcaption></figure>')
+    q = esc(r["quote"], quote=False)
+    if r.get("hl"):
+        phrase = esc(r["hl"], quote=False)
+        q = q.replace(phrase, f"<mark>{phrase}</mark>", 1)
+    cls = "quote quote-card" if light else "quote"
+    return (f'<figure class="{cls}"><blockquote><p>{q}</p></blockquote>'
+            f'<figcaption><span class="avatar" aria-hidden="true">{r["who"][0]}</span>'
+            f'<span><b>{r["who"]}</b><span>{r["ctx"]}</span></span></figcaption></figure>')
 
 
-def faq_html(items):
-    return '<div class="faq">' + "".join(
-        f'<details><summary>{q}</summary><div class="answer">{ans}</div></details>' for q, ans in items) + "</div>"
+def faq_item(q, answer_html):
+    return (f'<details class="faq-item"><summary>{q}</summary>'
+            f'<div class="answer">{answer_html}</div></details>')
 
 
-def facts_html(rows, label=None):
-    lab = f' aria-label="{label}"' if label else ""
-    return f'<dl class="facts"{lab}>' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows) + "</dl>"
+LEVEL_GROUPS = [("A-level", "A-level", "A"), ("GCSE", "GCSE", "G"), ("KS3", "Key Stage 3", "G"), ("Entrance", "Entrance exams", "G")]
 
 
-def results_table(rows, caption="My exam results"):
-    """Exam results as a row of tiles: the grade large, the subject under it."""
-    tiles = "".join(
-        f'<div class="result"><dt>{subj}'
-        f'{"<span class=sub>" + ", ".join(x for x in (board, detail) if x) + "</span>" if board or detail else ""}</dt>'
-        f'<dd>{grade}</dd></div>' for subj, board, grade, detail in rows)
-    return f'<dl class="results" aria-label="{caption}">{tiles}</dl>'
+def subject_row(s):
+    return (f'<li><a class="row-link" href="{s["slug"]}.html"><span class="row-name">{s["name"].replace("&", "&amp;")}</span>'
+            f'<span class="row-desc">{s["card"]}</span><span class="row-go" aria-hidden="true"></span></a></li>')
 
 
-LEVEL_ORDER = ["A-level", "GCSE", "KS3", "Entrance"]
-
-
-LEVEL_HEADINGS = {"A-level": "A-level", "GCSE": "GCSE", "KS3": "Key Stage 3", "Entrance": "Entrance exams"}
-
-
-def subject_list(exclude=None):
+def subject_index(exclude=None, compact=False):
     groups = []
-    for level in LEVEL_ORDER:
+    for level, label, tier in LEVEL_GROUPS:
         subs = [s for s in SUBJECTS if s["level"] == level and s["slug"] != exclude]
-        if not subs:
-            continue
-        rows = "".join(
-            f'<li><a href="{s["slug"]}.html"><span class="name">{name_html(s)}{s.get("suffix", "")}</span>'
-            f'<span class="meta">{s["card"]}</span></a></li>' for s in subs)
-        rate = TIERS[subs[0]["tier"]]["rate"]
-        groups.append(f'<div class="subject-group"><h3>{LEVEL_HEADINGS[level]}<span>&pound;{rate} an hour</span></h3>'
-                      f'<ul class="subjects">{rows}</ul></div>')
-    return f'<div class="subject-groups">{"".join(groups)}</div>'
+        if subs:
+            groups.append(f'<div class="index-group"><div class="index-label"><h3>{label}</h3>'
+                          f'<p>&pound;{TIERS[tier]["rate"]} an hour</p></div>'
+                          f'<ul class="index-list">{"".join(subject_row(s) for s in subs)}</ul></div>')
+    return f'<div class="index{" index-compact" if compact else ""}">{"".join(groups)}</div>'
 
 
-def price_table():
-    rows = [("A-level", "A"), ("GCSE, KS3 and 11+", "G")]
-    trs = "".join(f'<tr><th scope="row">{lbl}</th><td class="num">&pound;{TIERS[k]["rate"]}</td>'
-                  f'<td class="num">&pound;{TIERS[k]["block"]}</td></tr>' for lbl, k in rows)
-    return ('<div class="table-wrap"><table><caption class="sr-only">Prices</caption>'
-            '<thead><tr><th scope="col">Level</th><th scope="col" class="num">One hour</th><th scope="col" class="num">Block of five</th></tr></thead>'
-            f'<tbody>{trs}</tbody></table></div>')
 
 
-PRICE_TERMS = ("Lessons are paid for in blocks of five, upfront, once we've spoken and agreed it's a good fit. "
-               "Cancel before the block starts for a full refund. If you stop partway through, "
-               "lessons you haven't had yet are refunded.")
+
+def tier_html(key):
+    t = TIERS[key]
+    subs = [s for s in SUBJECTS if s["tier"] == key]
+    items = "".join(f'<li>{a(s["slug"] + ".html", s["name"].replace("&", "&amp;") + s.get("suffix", ""))}</li>' for s in subs)
+    return (f'<div class="tier"><h3 class="tier-label">{t["label"].replace("&", "&amp;")}</h3>'
+            f'<p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>'
+            f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
+            f'<ul class="check-list">{items}</ul>'
+            f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
+            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying.</p>'
+            f'{a(CALL, "or start with a free intro call", "text-link", ext=True)}</div></div>')
 
 
-def contact_form():
-    opts = "".join(f'<option value="{s["slug"]}">{name_html(s)}</option>'
-                   for level in LEVEL_ORDER for s in SUBJECTS if s["level"] == level)
-    years = "".join(f"<option>Year {n}</option>" for n in range(5, 14))
-    return f'''<form class="form" id="enquiry" action="mailto:{EMAIL}" method="post" enctype="text/plain">
-  <div class="field"><label for="f-name">Your name</label>
-    <input id="f-name" name="name" type="text" autocomplete="name" required></div>
-  <div class="field"><label for="f-year">Student's school year</label>
-    <select id="f-year" name="year" required><option value="">Choose a year</option>{years}<option>Other</option></select></div>
-  <div class="field"><label for="f-subject">Subject</label>
-    <select id="f-subject" name="subject" required><option value="">Choose a subject</option>{opts}<option value="not-sure">Not sure yet</option></select></div>
-  <div class="field"><label for="f-phone">Phone number <span class="muted">(optional)</span></label>
-    <input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-  <div class="field"><label for="f-message">Anything I should know <span class="muted">(optional)</span></label>
-    <p class="hint" id="f-message-hint">For example the exam board, target grade, or exam dates.</p>
-    <textarea id="f-message" name="message" aria-describedby="f-message-hint"></textarea></div>
-  <div>
-    <button class="btn" type="submit">Get in touch</button>
-    <p class="btn-note">This opens your email app with the message filled in, ready to send.</p>
-    <p class="form-status" role="status" aria-live="polite"></p>
-  </div>
-</form>'''
+def slip_html(rows, note=None, simple=False):
+    """A printed-results-slip table. rows: (subject, board, grade, detail, circled).
+    simple=True: two columns, label and result, for the short slips on subject pages."""
+    trs = ""
+    for subj, board, grade, detail, circled in rows:
+        det = f'<span class="circled">{detail}</span>' if circled else detail
+        sub = f"<small>{board}</small>" if board else ""
+        detail_cell = "" if simple else f'<td class="detail">{det}</td>'
+        trs += f'<tr><th scope="row">{subj}{sub}</th><td class="grade">{grade}</td>{detail_cell}</tr>'
+    n = f'<p class="slip-note" aria-hidden="true">{note}</p>' if note else ""
+    return (f'<div class="slip{" slip-simple" if simple else ""}"><div class="slip-head" aria-hidden="true"><span>Results</span><span>Ali Aljawabra</span></div>'
+            f'<table><caption class="sr-only">Exam results</caption><tbody>{trs}</tbody></table>{n}</div>')
 
 
-FORM_JS = """<script>
-/* The form has no server. It opens the visitor's email app with a pre-filled message,
-   and pre-selects the subject when arriving from a subject page (?subject=slug). */
-(function () {
-  var form = document.getElementById('enquiry');
-  if (!form) return;
-  var pick = new URLSearchParams(location.search).get('subject');
-  var sel = form.querySelector('#f-subject');
-  if (pick) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === pick) sel.selectedIndex = i;
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!form.reportValidity()) return;
-    var val = function (id) { return form.querySelector('#' + id).value.trim(); };
-    var subject = sel.options[sel.selectedIndex].text;
-    var lines = ['Name: ' + val('f-name'), "Student's year: " + val('f-year'), 'Subject: ' + subject];
-    if (val('f-phone')) lines.push('Phone: ' + val('f-phone'));
-    if (val('f-message')) lines.push('', val('f-message'));
-    location.href = 'mailto:__EMAIL__?subject=' + encodeURIComponent('Tutoring enquiry: ' + subject)
-      + '&body=' + encodeURIComponent(lines.join('\\n'));
-    form.querySelector('.form-status').textContent =
-      'Your email app should now be open with the message ready. If nothing happened, email __EMAIL__ directly.';
-  });
-})();
-</script>""".replace("__EMAIL__", EMAIL)
+MY_RESULTS = [
+    ("A-level Philosophy", "AQA", "A*", "196/200", False),
+    ("A-level Economics", "Edexcel A", "A*", "96% in Paper 3", False),
+    ("A-level Maths", "", "A", "", False),
+    ("GCSEs", "10 subjects", "8s &amp; 9s", "", False),
+]
 
 
-def contact_details():
-    return (f'<p>Email {a("mailto:" + EMAIL, EMAIL)}<br>'
-            f'Phone or WhatsApp {a("tel:" + PHONE_TEL, PHONE)} '
-            f'({a(wa_url(), "open WhatsApp", ext=True)})</p>')
+def cta_band(h="Let's see if I can help", p="Book a free intro call. We'll talk through what's needed, and whether I'm the right tutor.", wa_text=None, id_=None):
+    wa = wa_url(wa_text) if wa_text else wa_url()
+    sid = f' id="{id_}"' if id_ else ""
+    return (f'<section class="cta-band"{sid}><div class="wrap cta-grid"><div><h2>{h}</h2><p>{p}</p></div>'
+            f'<div class="cta-actions">{call_btn("Book a free intro call", "btn btn-light")}'
+            f'<ul class="cta-contacts"><li>{a("tel:" + PHONE_TEL, "Call " + PHONE)}</li>'
+            f'<li>{a(wa, "WhatsApp me", ext=True)}</li><li>{a("mailto:" + EMAIL, EMAIL)}</li></ul></div></div></section>')
 
 
-def closing_section(text="Tell me the subject and school year, and I'll reply to arrange a free intro call.", subject_slug=None):
-    return (f'<section class="section section-alt"><div class="wrap"><h2>Get in touch</h2>'
-            f'<p class="measure">{text}</p><p>{contact_btn(subject_slug)}</p>{contact_details()}</div></section>')
+NAV = [("Subjects", "index.html#subjects", None), ("Pricing", "pricing.html", "pricing"),
+       ("About", "about.html", "about"), ("FAQ", "index.html#faq", None)]
 
 
-NAV = [("Subjects", "index.html#subjects", None), ("Prices", "pricing.html", "pricing"),
-       ("About", "about.html", "about"), ("Contact", "index.html#contact", None)]
-
-
-def nav_html(current):
-    links = "".join(
-        f'<li><a href="{href}"' + (' aria-current="page"' if key and key == current else "") + f'>{label}</a></li>'
+def nav_html(current, nav_cta=True):
+    def links(cls_a=""):
+        out = []
+        for label, href, key in NAV:
+            cur = ' aria-current="page"' if key and key == current else ""
+            out.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
+        return "".join(out)
+    panel = "".join(
+        f'<a href="{href}"' + (' aria-current="page"' if key and key == current else "") + f'>{label}</a>'
         for label, href, key in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Ali Tutors, home page"><img src="assets/mark.svg" alt="" width="28" height="28"><span>Ali Tutors</span></a>
-    <nav class="site-nav" aria-label="Main"><ul>{links}</ul></nav>
+<header class="nav">
+  <div class="wrap nav-bar">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34">Ali Tutors</a>
+    <nav class="nav-links" aria-label="Main"><ul>{links()}</ul></nav>
+    {a(CALL, "Free intro call", "btn btn-primary btn-sm nav-cta", ext=True) if nav_cta else '<span class="nav-cta"></span>'}
+    <details class="menu"><summary aria-label="Menu"><span class="bars"></span></summary>
+      <nav class="menu-panel" aria-label="Menu">{panel}</nav>
+    </details>
   </div>
 </header>'''
 
 
 def footer_html():
-    def col(levels):
-        return "".join(f'<li>{a(s["slug"] + ".html", name_html(s))}</li>' for s in SUBJECTS if s["level"] in levels)
-    return f'''<footer class="site-footer">
+    def col(level):
+        return "".join(f'<li>{a(s["slug"] + ".html", s["name"].replace("&", "&amp;"))}</li>' for s in SUBJECTS if s["level"] in level)
+    return f'''<footer class="footer">
   <div class="wrap">
-    <div>
-      <h2>Ali Tutors</h2>
-      <p>One-to-one tutoring by Ali Aljawabra. Based in Bath, teaching online.</p>
-      <p>{a("mailto:" + EMAIL, EMAIL)}<br>{a("tel:" + PHONE_TEL, PHONE)}</p>
-      <p>&copy; {YEAR} Ali Aljawabra, trading as Ali Tutors.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark-light.svg" alt="" width="34" height="34">Ali Tutors</a>
+        <p>One-to-one GCSE, A-level and 11+ tutoring, online, from Bath. DBS checked.</p>
+        <p>{a("tel:" + PHONE_TEL, PHONE)}<br>{a(wa_url(), "WhatsApp", ext=True)}<br>{a("mailto:" + EMAIL, EMAIL)}</p>
+      </div>
+      <div><h2>A-level</h2><ul>{col(("A-level",))}</ul></div>
+      <div><h2>GCSE, KS3 &amp; 11+</h2><ul>{col(("GCSE", "KS3", "Entrance"))}</ul></div>
+      <div><h2>Site</h2><ul>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About Ali</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul></div>
     </div>
-    <div><h2>Subjects</h2><ul>{col(("A-level", "GCSE", "KS3", "Entrance"))}</ul></div>
-    <div><h2>More</h2><ul>
-      <li><a href="pricing.html">Prices and refunds</a></li>
-      <li><a href="about.html">About Ali</a></li>
-      <li><a href="terms.html">Terms</a></li>
-      <li><a href="privacy.html">Privacy policy</a></li>
-    </ul></div>
+    <div class="footer-bottom">&copy; {YEAR} Ali Aljawabra, trading as Ali Tutors. Based in Bath, tutoring online.</div>
   </div>
 </footer>'''
 
@@ -612,20 +559,32 @@ def head(title, desc, path, jsonld=None, noindex=False):
 <title>{t}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{d}">
-<meta name="theme-color" content="#FBFAF7">
+<meta name="theme-color" content="#FBF8F2">
 {robots}{meta_social}<link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
-<link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 {analytics}{ld}</head>'''
 
 
+MENU_JS = """<script>
+/* Close the phone menu after a link is tapped, on Escape, or on a tap outside it. */
+document.addEventListener('click', function (e) {
+  var m = document.querySelector('.menu[open]');
+  if (m && (!m.contains(e.target) || e.target.closest('.menu-panel a'))) m.open = false;
+});
+document.addEventListener('keydown', function (e) {
+  var m = document.querySelector('.menu[open]');
+  if (e.key === 'Escape' && m) { m.open = false; m.querySelector('summary').focus(); }
+});
+</script>"""
+
+
 EVENTS = [(CALL, "intro-call"), ("https://wa.me/", "whatsapp"), ("tel:", "phone"),
-          ("mailto:", "email"), ("https://buy.stripe.com/", "book-block"), ("/#contact", "get-in-touch"),
-          ("/?subject=", "get-in-touch")]
+          ("mailto:", "email"), ("https://buy.stripe.com/", "book-block")]
 
 
 def tag_events(doc):
@@ -646,7 +605,7 @@ def absolutize(doc):
     def fix(url):
         if re.match(r"(https?:|mailto:|tel:|#|/|data:)", url):
             return url
-        if url == "index.html" or url.startswith(("index.html#", "index.html?")):
+        if url == "index.html" or url.startswith("index.html#"):
             return "/" + url[len("index.html"):]
         return "/" + url
     doc = re.sub(r'(href|src)="([^"]*)"', lambda m: f'{m.group(1)}="{fix(m.group(2))}"', doc)
@@ -656,9 +615,9 @@ def absolutize(doc):
     return doc
 
 
-def page(path, title, desc, body, current=None, jsonld=None, noindex=False, scripts=""):
-    doc = (head(title, desc, path, jsonld, noindex) + "\n<body>\n" + nav_html(current)
-           + '\n<main id="main">\n' + body + "\n</main>\n" + footer_html() + "\n" + scripts + "\n</body>\n</html>\n")
+def page(path, title, desc, body, current=None, jsonld=None, noindex=False, nav_cta=True):
+    doc = (head(title, desc, path, jsonld, noindex) + "\n<body>\n" + nav_html(current, nav_cta)
+           + '\n<main id="main">\n' + body + "\n</main>\n" + footer_html() + "\n" + MENU_JS + "\n</body>\n</html>\n")
     doc = tag_events(absolutize(doc))
     (OUT / path).write_text(doc, encoding="utf-8")
     print("wrote", path)
@@ -669,128 +628,140 @@ def breadcrumb_ld(trail):
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(trail)]}
 
 
-def crumbs(label):
-    return (f'<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>'
-            f'<span aria-hidden="true">/</span><span aria-current="page">{label}</span></nav></div>')
-
-
 # --------------------------------------------------------------------------
 # Pages
 # --------------------------------------------------------------------------
+def season_text(month):
+    """Sep to Jan: mocks. Feb to May: summer exams. Jun to Aug: next school year."""
+    if 2 <= month <= 5:
+        return "Now booking for the summer exams"
+    if 6 <= month <= 8:
+        return "Now booking for the new school year"
+    return "Now booking ahead of mocks"
+
+
+SEASON_JS = """<script>
+/* Keeps the hero badge in season even if the site isn't rebuilt (same rule as season_text). */
+(function () {
+  var m = new Date().getMonth() + 1;
+  var text = (m >= 2 && m <= 5) ? 'Now booking for the summer exams'
+    : (m >= 6 && m <= 8) ? 'Now booking for the new school year' : 'Now booking ahead of mocks';
+  document.querySelectorAll('[data-season]').forEach(function (b) { b.textContent = text; });
+})();
+</script>"""
+
+
 def build_home():
-    lesson_rows = [
-        ("Where", "Online, over Google Meet. I'm based in Bath and teach students anywhere in the UK. I don't currently teach in person."),
-        ("Length", "One hour, usually at the same time each week."),
-        ("What we work on", "The student's own exam board specification and past papers, aimed at their target grade."),
-        ("When", AVAILABILITY or "Tell me which days and times suit you when you get in touch, and I'll say what I have free."),
-        *([("Between lessons", BETWEEN_LESSONS)] if BETWEEN_LESSONS else []),
-        ("Changing a time", "Tell me as early as you can and we'll find another time within the same block."),
-    ]
     faqs = [
-        ("Which exam boards do you teach?",
-         "<p>AQA, Edexcel and OCR for most subjects, and AQA for A-level Philosophy. Lessons follow the board the student's school uses. Each subject page lists the details.</p>"),
-        ("Who should get in touch, the parent or the student?",
-         "<p>Either. Parents usually get in touch for younger students; A-level students often get in touch themselves.</p>"),
-        ("What happens after the intro call?",
-         "<p>If we agree it's a good fit, you pay for a block of five lessons and choose the lesson times in my online calendar. There's no obligation after the call.</p>"),
-        ("Do you teach in person?",
-         "<p>No, all lessons are online over Google Meet.</p>"),
+        ("Which exam boards do you cover?",
+         "<p>Content is tailored to whichever exam board the student's school uses (AQA, Edexcel, OCR and others, depending on the subject) for GCSE Maths, Combined Science, Triple Science, Business Studies, and A-level Maths, Economics and Philosophy. Each subject page lists what's covered.</p>"),
+        ("What grades did you get?",
+         "<p>A* in Economics and A* in Philosophy, and an A in Maths, including 196/200 across the AQA Philosophy papers and 96% in Paper 3 of Edexcel A Economics. At GCSE, grades 8 and 9 across 10 subjects. I sat all of these recently, so the specs and mark schemes I teach from are the current ones.</p>"),
+        ("Do you tutor students younger than GCSE?",
+         "<p>Yes. <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, tailored to what the student's covering in school, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+ entrance exams</a>, from Year 5. Both are at the same rates as GCSE.</p>"),
+        ("Are sessions online or in person?",
+         "<p>Online only, held via Google Meet. No travel time, and easier to fit around school and other commitments.</p>"),
+        ("What happens after the free intro call?",
+         "<p>If it's a good fit, you pay for a block of five weekly sessions online, then choose your session times in my calendar. There's no obligation to continue after the call.</p>"),
+        ("How long is each session?",
+         "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
+        ("How does payment work, and what if I need to cancel?",
+         "<p>Blocks of five are paid upfront, before the sessions begin. Cancel before a block starts for a full refund. Once a block is underway, any sessions not yet taken are refunded; sessions already delivered are not. Full details are on the <a href=\"pricing.html\">pricing page</a>.</p>"),
     ]
+
     body = f'''
-<section class="hero hero-home">
+<section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div>
-      <h1>GCSE, A-level and 11+ tutoring, online from Bath</h1>
-      <p class="lede">I'm Ali Aljawabra. I teach Maths, Science, Business Studies, Economics and Philosophy, one-to-one, to students from Year&nbsp;5 to Year&nbsp;13.</p>
-      <p>{contact_btn()}</p>
+    <div class="hero-copy">
+      <div class="hero-id"><strong>Ali Aljawabra</strong><span>GCSE, A-level &amp; 11+ tutor</span></div>
+      <p class="season-pill" data-season>{season_text(date.today().month)}</p>
+      <p class="eyebrow">GCSE, A-level &amp; 11+ tutor &middot; Based in Bath, teaching online</p>
+      <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
+      <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
+      <div class="cta-row">{call_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
+      <p class="cta-note">Free, with no obligation. You pick a time in my online calendar.</p>
+      <ul class="ticks"><li>DBS checked</li><li>Online via Google Meet</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
-    <figure class="hero-photo">{photo("(max-width: 760px) 120px, 340px", ' fetchpriority="high"')}<figcaption>Ali Aljawabra<span>Former Head Boy, King Edward's School, Bath</span></figcaption></figure>
-  </div>
-  <div class="wrap">
-    <dl class="glance">
-      <div><dt>Price</dt><dd>&pound;{TIERS["G"]["rate"]} an hour<span>&pound;{TIERS["A"]["rate"]} for A-level</span></dd></div>
-      <div><dt>Lessons</dt><dd>One hour, one-to-one<span>Online, over Google Meet</span></dd></div>
-      <div><dt>Students</dt><dd>Year 5 to Year 13<span>11+, KS3, GCSE, A&#8209;level</span></dd></div>
-      <div><dt>Safeguarding</dt><dd>Enhanced DBS check<span>Speaks English and Arabic</span></dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="section" id="subjects">
-  <div class="wrap split">
-    <div><h2>What I teach</h2><p class="muted small">Each subject page lists the topics, exam boards and how the exams work.</p></div>
-    {subject_list()}
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="wrap split">
-    <div><h2>Who I am</h2></div>
-    <div>
-      <div class="measure">
-        {"".join(f"<p>{p}</p>" for p in BACKGROUND)}
-        <p>I sat my GCSEs and A-levels recently, so the specifications and mark schemes I teach from are the current ones.</p>
-        <p><a href="about.html">More about me</a></p>
-      </div>
-      <h3 class="results-h">My exam results</h3>
-      {results_table(MY_RESULTS)}
+    <div class="hero-visual">
+      <figure class="portrait">{photo("(max-width: 860px) 72px, 380px", ' fetchpriority="high"')}</figure>
+      <p class="sticky" data-season>{season_text(date.today().month)}</p>
+      <p class="hand-note" aria-hidden="true">that's me<svg viewBox="0 0 64 52" width="64" height="52"><path d="M56 5C42 9 24 18 15 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M8 29l7 12 11-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
     </div>
   </div>
 </section>
 
-<section class="section section-alt" id="reviews">
+<section class="section proof" id="results">
+  <div class="wrap proof-grid">
+    <div class="proof-copy">
+      <p class="kicker">for the record</p>
+      <h2>My own exam results</h2>
+      <p class="section-sub">I sat these exams recently, so the specifications and mark schemes I teach from are the current ones, and I remember what it's like to prepare for them.</p>
+      <p><a class="link-arrow" href="about.html">More about me</a></p>
+    </div>
+    {slip_html(MY_RESULTS)}
+  </div>
+</section>
+
+<section class="section alt" id="reviews">
   <div class="wrap">
-    <h2>What parents say</h2>
+    <div class="section-head"><p class="kicker">from parents</p><h2>What parents say</h2></div>
     <div class="quotes">{review_html("sarah")}{review_html("claire")}</div>
   </div>
 </section>
 
-<section class="section" id="lessons">
-  <div class="wrap split">
-    <div><h2>How lessons work</h2></div>
-    {facts_html(lesson_rows, "How lessons work")}
-  </div>
-</section>
-
-<section class="section" id="price">
-  <div class="wrap split">
-    <div><h2>Price</h2></div>
-    <div class="measure">
-      {price_table()}
-      <p style="margin-top:var(--s-3)">{PRICE_TERMS} The intro call is free.</p>
-      <p><a href="pricing.html">Prices for each subject, and the full refund policy</a></p>
+<section class="section" id="subjects">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><p class="kicker">pick a subject</p><h2>What I teach</h2></div>
+      <p class="section-sub">One-to-one, tailored to the student's exam board and target grade. Each subject page covers the topics, how the exams work and the price.</p>
     </div>
+    {subject_index()}
   </div>
 </section>
 
-<section class="section" id="faq">
-  <div class="wrap split">
-    <div><h2>Questions</h2></div>
-    {faq_html(faqs)}
-  </div>
-</section>
-
-<section class="section section-alt" id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2>How to book</h2>
-      <ol class="steps">
-        <li><h3>Get in touch</h3><p>Use the form, or email or phone me. Tell me the subject and school year.</p></li>
-        <li><h3>Free intro call</h3><p>We talk through what the student needs: subject, exam board and target grade. If you'd rather pick a time yourself, {a(CALL, "choose one in my calendar", ext=True)}.</p></li>
-        <li><h3>Book a block of five</h3><p>If it's a good fit, you pay for five lessons and choose the times. You'll get the Google Meet link before the first one.</p></li>
-      </ol>
-      {contact_details()}
+<section class="section alt" id="pricing">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><p class="kicker">clear prices</p><h2>Prices, in blocks of five</h2></div>
+      <p class="section-sub">Weekly one-hour sessions, booked five at a time for a steady routine. <strong>If you stop partway through, any sessions you haven't had yet are refunded.</strong></p>
     </div>
-    {contact_form()}
+    <div class="tiers">{tier_html("A")}{tier_html("G")}</div>
+    <p class="fine">Cancel before a block starts for a full refund. {a("pricing.html", "How blocks, payment and refunds work", "link-arrow")}</p>
   </div>
-</section>'''
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
+    <ol class="steps">
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>We talk through what's needed: the subject, the exam board and the target grade. Parents or A-level students can book it. No obligation.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Pay for five weekly sessions upfront, then choose your session times in my online calendar.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Google Meet</h3><p>Each session is an hour online, so there's no travel. You'll get the Meet link before your first session.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq-aside">
+      <p class="kicker">good questions</p>
+      <h2>Questions parents ask</h2>
+      <p class="section-sub">Not answered here? Send me a message and I'll get back to you.</p>
+      <p>{a(wa_url(), "WhatsApp me", "btn btn-ghost", ext=True)}</p>
+    </div>
+    <div class="faq-list">{"".join(faq_item(q, ans) for q, ans in faqs)}</div>
+  </div>
+</section>
+
+{cta_band(id_="contact")}
+{SEASON_JS}'''
 
     offers = [{"@type": "Offer", "url": f"{SITE}/{s['slug']}.html",
                "itemOffered": {"@type": "Service", "name": s["name"].replace("&amp;", "&") + " Tutoring"},
                "price": str(TIERS[s["tier"]]["rate"]), "priceCurrency": "GBP"} for s in SUBJECTS]
     business = {
         "@context": "https://schema.org", "@type": "LocalBusiness", "@id": f"{SITE}/#business", "name": "Ali Tutors",
-        "description": "One-to-one GCSE, A-level, KS3 and 11+ tutoring in Maths, Science, Business Studies, Economics and Philosophy, held online via Google Meet from Bath.",
+        "description": "One-to-one GCSE and A-level tutoring in Maths, Science, Business Studies, Economics and Philosophy, held online via Google Meet from Bath.",
         "image": f"{SITE}/assets/ali-aljawabra.jpg", "logo": f"{SITE}/assets/icon-512.png", "url": f"{SITE}/",
         "telephone": PHONE_TEL, "email": EMAIL,
         "knowsAbout": [s["name"].replace("&amp;", "&") for s in SUBJECTS],
@@ -803,77 +774,104 @@ def build_home():
     ld = [business, {"@context": "https://schema.org", "@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/",
                      "name": "Ali Tutors", "inLanguage": "en-GB", "publisher": {"@id": f"{SITE}/#business"}}]
     page("index.html", "GCSE & A-level Tutor in Bath, Online · Ali Tutors",
-         "One-to-one GCSE, A-level, KS3 and 11+ tutoring online from Bath: Maths, Science, Business Studies, Economics and Philosophy. £32 to £35 an hour.",
-         body, jsonld=ld, scripts=FORM_JS)
+         "Online GCSE, A-level and 11+ tutoring from Bath: Maths, Science, Business Studies, Economics and Philosophy. 8s and 9s in 10 GCSEs, A*A*A at A-level.",
+         body, jsonld=ld)
 
 
 def build_subject(s):
     t = TIERS[s["tier"]]
-    nh = name_html(s)
-    topics = "".join(f'<div><h3>{h}</h3><ul>{"".join(f"<li>{i}</li>" for i in items)}</ul></div>' for h, items in s["topics"])
-    topics_note = f'<p class="muted small" style="margin-top:var(--s-3)">{s["topics_note"]}</p>' if s.get("topics_note") else ""
+    name_h = s["name"].replace("&", "&amp;")
+    kicker = s.get("kicker") or {"A-level": "A-level", "GCSE": "GCSE", "KS3": "Key Stage 3 &middot; Years 7 to 9"}[s["level"]]
+    topics = "".join(f'<div class="topic"><h3>{h}</h3><ul class="check-list">{"".join(f"<li>{i}</li>" for i in items)}</ul></div>' for h, items in s["topics"])
+    topics_note = f'<p class="section-sub" style="margin-top:18px;font-size:14.5px;color:var(--muted)">{s["topics_note"]}</p>' if s.get("topics_note") else ""
     structure = "".join(f"<p>{p}</p>" for p in s["structure"])
     lose = "".join(f"<li>{x}</li>" for x in s["lose"])
-    glance = [
-        ("Level", s.get("level_label") or {"A-level": "A-level, Years 12 and 13", "GCSE": "GCSE, Years 10 and 11", "KS3": "Years 7 to 9"}[s["level"]]),
+    lose_h = s.get("lose_h", "Where marks are often lost")
+    results_box = slip_html([(lbl, "", num, "", False) for num, lbl in s["results"]], simple=True)
+    results_h = s.get("results_h", "Taught by someone who sat the papers")
+    results_p = s.get("results_p", HONEST_RECENT)
+    if s["review"]:
+        results_section = (f'<section class="section alt"><div class="wrap"><div class="two-col">'
+                           f'<div><p class="kicker">Results</p><h2>{results_h}</h2>'
+                           f'<div class="prose"><p>{results_p}</p></div><div class="slip-wrap">{results_box}</div></div>'
+                           f'<div>{review_html(s["review"], light=True)}</div></div></div></section>')
+    else:
+        results_section = (f'<section class="section alt"><div class="wrap"><div class="two-col">'
+                           f'<div><p class="kicker">Results</p><h2>{results_h}</h2>'
+                           f'<div class="prose"><p>{results_p}</p></div></div>'
+                           f'<div>{results_box}</div></div></div></section>')
+    glance_rows = [
+        ("Level", s.get("level_label") or {"A-level": "A-level", "GCSE": "GCSE", "KS3": "Years 7 to 9"}[s["level"]]),
         (s.get("boards_label", "Exam boards"), s["boards"]),
-        ("Lessons", "One-to-one, one hour, online over Google Meet"),
-        ("Price", f"&pound;{t['rate']} an hour, paid in blocks of five (&pound;{t['block']})"),
+        ("Format", "Online, one-to-one"),
+        ("Sessions", "One hour, weekly"),
+        ("Rate", f"&pound;{t['rate']} an hour"),
+        ("Block of five", f"&pound;{t['block']}"),
     ]
-    result_rows = [(lbl, "", grade, "") for grade, lbl in s["results"]]
-    review = f'<div style="margin-top:var(--s-6)">{review_html(s["review"])}</div>' if s["review"] else ""
+    glance = "".join(f'<div class="row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in glance_rows)
+    others_all = subject_index(exclude=s["slug"], compact=True)
 
+    wa_msg = f"Hi Ali, I'd like to ask about {s['name']} tutoring."
     body = f'''
-{crumbs(nh)}
-<section class="hero">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">{name_h}</span></nav></div>
+
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <p class="kicker">{kicker}</p>
+      <h1>{s["h1"]}</h1>
+      <p class="lede">{s["lede"]}</p>
+      <div class="cta-row">{call_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
+      <ul class="ticks"><li>Online via Google Meet</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
+    </div>
+    <aside class="glance" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl>{glance}</dl></aside>
+  </div>
+</section>
+
+<section class="section alt" id="topics">
   <div class="wrap">
-    <h1>{s["h1"]}</h1>
-    <p class="lede">{s["lede"]}</p>
-    <div class="measure" style="margin:var(--s-4) 0">{facts_html(glance, "At a glance")}</div>
-    <p>{contact_btn(s["slug"])}</p>
-  </div>
-</section>
-
-<section class="section" id="topics">
-  <div class="wrap split">
-    <div><h2>What we cover</h2><p class="muted small">{s.get("topics_intro", "Lessons follow your exam board's specification. These are the main areas.")}</p></div>
-    <div><div class="topic-groups">{topics}</div>{topics_note}</div>
+    <div class="section-head"><p class="kicker">Topics</p><h2>What we'll cover</h2><p class="section-sub">{s.get("topics_intro", "Sessions follow your exam board's specification and your target grade. These are the main areas.")}</p></div>
+    <div class="topics{' n4' if len(s['topics']) == 4 else ''}">{topics}</div>{topics_note}
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap cols">
-    <div class="measure"><h2>{s["structure_h"]}</h2>{structure}</div>
-    <div class="measure"><h2>{s.get("lose_h", "Where marks are often lost")}</h2><ul class="plain-list">{lose}</ul></div>
+  <div class="wrap two-col">
+    <div><p class="kicker">{s.get("structure_kicker", "The exams")}</p><h2>{s["structure_h"]}</h2><div class="prose">{structure}</div></div>
+    <div><p class="kicker">{s.get("lose_kicker", "Exam technique")}</p><h2>{lose_h}</h2><ul class="lose-list">{lose}</ul></div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div><h2>{s.get("results_h", "My own results")}</h2></div>
-    <div class="measure">
-      <p>{s.get("results_p", HONEST_RECENT)}</p>
-      {results_table(result_rows)}
-      {review}
+{results_section}
+
+<section class="section" id="rates">
+  <div class="wrap">
+    <div class="pricebar">
+      <div>
+        <p class="kicker">Rates</p>
+        <p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>
+        <p class="pricebar-sub">&pound;{t["rate"]} an hour. The block is paid upfront, and if you stop partway through, any sessions you haven't had yet are refunded. {a("pricing.html", "How blocks and refunds work", "text-link")}</p>
+      </div>
+      <div class="actions">{call_btn()}{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}</div>
     </div>
   </div>
 </section>
 
-<section class="section" id="faq">
-  <div class="wrap split">
-    <div><h2>Questions</h2></div>
-    {faq_html(s["faq"])}
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">FAQ</p><h2>{name_h}: common questions</h2></div>
+    <div class="faq-list">{"".join(faq_item(q, ans) for q, ans in s["faq"])}</div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div><h2>Other subjects</h2></div>
-    {subject_list(exclude=s["slug"])}
+<section class="section more-subjects">
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">More subjects</p><h2>Also tutoring</h2></div>
+    {others_all}
   </div>
 </section>
 
-{closing_section(subject_slug=s["slug"])}'''
+{cta_band(wa_text=wa_msg)}'''
 
     plain_name = s["name"].replace("&amp;", "&")
     ld = [
@@ -889,95 +887,127 @@ def build_subject(s):
 
 def build_pricing():
     rows = "".join(
-        f'<tr><th scope="row">{a(s["slug"] + ".html", name_html(s))}</th>'
+        f'<tr><td>{a(s["slug"] + ".html", s["name"].replace("&", "&amp;"))}</td><td>{ {"Entrance": "11+ and 13+"}.get(s["level"], s["level"])}</td>'
         f'<td class="num">&pound;{TIERS[s["tier"]]["rate"]}</td><td class="num">&pound;{TIERS[s["tier"]]["block"]}</td></tr>'
-        for level in LEVEL_ORDER for s in SUBJECTS if s["level"] == level)
-    policy = [
-        ("Intro call", "Free, with no obligation to book afterwards."),
-        ("Payment", "Blocks of five one-hour lessons, paid upfront through Stripe before the first lesson."),
-        ("Changing a time", "Tell me as early as you can and we'll find another time within the same block."),
-        ("Cancelling before a block starts", "Full refund."),
-        ("Stopping partway through", "Lessons you haven't had yet are refunded. Lessons already taught are not."),
-    ]
+        for s in SUBJECTS)
     body = f'''
-{crumbs("Prices")}
-<section class="hero">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav></div>
+<section class="page-hero">
   <div class="wrap">
-    <h1>Prices</h1>
-    <p class="lede">&pound;{TIERS["A"]["rate"]} an hour for A-level. &pound;{TIERS["G"]["rate"]} an hour for GCSE, KS3 and 11+. Lessons are one hour and paid for five at a time.</p>
+    <p class="kicker">Rates</p>
+    <h1>Pricing, in blocks of five</h1>
+    <p class="lede">Sessions are booked in blocks of five for steadier weekly progress, rather than one-off lessons. Each session is one hour. If you stop partway through a block, any sessions you haven't had yet are refunded.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2 class="sr-only">Prices by level</h2>
+    <div class="tiers">{tier_html("A")}{tier_html("G")}</div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div><h2>By subject</h2></div>
-    <div class="table-wrap measure"><table>
-      <caption class="sr-only">Price for each subject</caption>
-      <thead><tr><th scope="col">Subject</th><th scope="col" class="num">One hour</th><th scope="col" class="num">Block of five</th></tr></thead>
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">Every subject</p><h2>All rates at a glance</h2></div>
+    <div class="table-wrap"><table class="rates">
+      <thead><tr><th scope="col">Subject</th><th scope="col">Level</th><th scope="col">Per hour</th><th scope="col">Block of five</th></tr></thead>
       <tbody>{rows}</tbody>
     </table></div>
   </div>
 </section>
 
+<section class="section alt" id="how">
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">How it works</p><h2>From first call to first session</h2></div>
+    <ol class="steps">
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>A free call to talk through what's needed. If it's a good fit, you book a block. There's no obligation to continue after the call.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Blocks of five are paid upfront, before the sessions begin.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Google Meet link before the first session.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="section" id="policy">
-  <div class="wrap split">
-    <div><h2>Payment and refunds</h2></div>
-    <div class="measure">{facts_html(policy, "Payment and refunds")}<p style="margin-top:var(--s-3)">{a("terms.html", "Full terms")}</p></div>
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">Policies</p><h2>Payment, rescheduling and refunds</h2></div>
+    <dl class="policy">
+      <div class="row"><dt>Payment</dt><dd>Blocks of five are paid upfront, before the sessions begin.</dd></div>
+      <div class="row"><dt>Rescheduling</dt><dd>Let me know as early as possible and we'll find another time within the same block.</dd></div>
+      <div class="row"><dt>Cancelling before a block starts</dt><dd>Cancel before a block starts for a full refund.</dd></div>
+      <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already delivered are not.</dd></div>
+      <div class="row"><dt>After the free intro call</dt><dd>No obligation. You only book a block if it's a good fit.</dd></div>
+    </dl>
+    <p style="margin-top:20px">{a("terms.html", "Read the full terms", "text-link")}</p>
   </div>
 </section>
 
-<section class="section" id="pay">
-  <div class="wrap split">
-    <div><h2>Paying for a block</h2></div>
-    <div class="measure">
-      <p>Once we've had the intro call and agreed to go ahead, pay here. You'll then choose your five lesson times.</p>
-      <ul class="plain-list">
-        <li>{a(TIERS["A"]["stripe"], f"Pay for an A-level block (&pound;{TIERS['A']['block']})", ext=True)}</li>
-        <li>{a(TIERS["G"]["stripe"], f"Pay for a GCSE, KS3 or 11+ block (&pound;{TIERS['G']['block']})", ext=True)}</li>
-      </ul>
-      <p class="muted small">Payments are handled by Stripe. I never see your card details.</p>
-    </div>
-  </div>
-</section>
-
-{closing_section("Questions about price or timing? Tell me the subject and school year and I'll reply.")}'''
-    page("pricing.html", "Prices: £32 to £35 an Hour · Ali Tutors",
-         "Tutoring prices from Ali Tutors: £35 an hour for A-level and £32 an hour for GCSE, KS3 and 11+, paid in blocks of five one-hour lessons. Unused lessons are refunded.",
-         body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Prices", f"{SITE}/pricing.html")])])
+{cta_band("Questions before you book?", "Book a free intro call, or call, message on WhatsApp or email any time.")}'''
+    page("pricing.html", "Pricing: Blocks of Five from £160 · Ali Tutors",
+         "Tutoring rates from Ali Tutors: £35/hour for A-level and £32/hour for GCSE, KS3 and 11+, booked in blocks of five one-hour sessions. Sessions not yet taken are refunded.",
+         body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Pricing", f"{SITE}/pricing.html")])])
 
 
 def build_about():
     body = f'''
-{crumbs("About")}
-<section class="hero">
-  <div class="wrap">
-    <div class="profile">
-      {photo("(max-width: 760px) 160px, 220px", ' fetchpriority="high"')}
-      <div class="measure">
-        <h1>About Ali</h1>
-        <p class="lede" style="margin-top:var(--s-3)">I'm Ali Aljawabra. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Google Meet.</p>
-        {"".join(f"<p>{p}</p>" for p in BACKGROUND)}
-        {f"<p>{WHY_I_TUTOR}</p>" if WHY_I_TUTOR else ""}
-      </div>
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About</span></nav></div>
+<section class="page-hero">
+  <div class="wrap about-grid">
+    <div>
+      <p class="kicker">About</p>
+      <h1>Hi, I'm Ali</h1>
+      <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Google Meet.</p>
+      <div class="cta-row">{call_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
+    </div>
+    <figure class="portrait about-portrait">{photo("(max-width: 860px) 240px, 360px", ' fetchpriority="high"')}</figure>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <p class="kicker">Background</p>
+      <h2>A tutor who sat these exams recently</h2>
+    </div>
+    <div class="prose">
+      <p>I sat these papers recently, so the specifications and mark schemes I teach from are the current ones.</p>
+      <p>Sessions are one-to-one and tailored to the student's exam board and target grade.</p>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div><h2>My exam results</h2></div>
-    <div class="measure"><p>{HONEST_RECENT}</p>{results_table(MY_RESULTS)}</div>
+  <div class="wrap">
+    <div class="proof-grid">
+      <div><p class="kicker">Results</p><h2>My own grades</h2><p class="section-sub">Sat recently, so the specifications and mark schemes I teach from are the current ones.</p></div>
+      {slip_html(MY_RESULTS)}
+    </div>
   </div>
 </section>
 
-{closing_section()}'''
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <p class="kicker">Working together</p>
+      <h2>What to expect</h2>
+    </div>
+    <ul class="check-list">
+      <li>DBS checked</li>
+      <li>Online via Google Meet, no travel time</li>
+      <li>A free intro call before you commit to anything</li>
+      <li>Blocks of five weekly one-hour sessions. Stop partway through and any sessions you haven't had yet are refunded</li>
+      <li>Tutoring online across the UK, from Bath</li>
+    </ul>
+  </div>
+</section>
+
+{cta_band("Want to see if we're a good fit?")}'''
     page("about.html", "About Ali Aljawabra · GCSE & A-level Tutor in Bath",
-         "Ali Aljawabra: former Head Boy of King Edward's School, Bath. A*A*A at A-level, 8s and 9s in 10 GCSEs. Enhanced DBS check. Tutoring online from Bath.",
+         "Meet Ali Aljawabra: Bath-based GCSE and A-level tutor with 8s and 9s in 10 GCSEs and A*A*A at A-level. DBS checked, tutoring online across the UK.",
          body, current="about", jsonld=[
              {"@context": "https://schema.org", "@type": "Person", "@id": f"{SITE}/about.html#ali", "name": "Ali Aljawabra",
               "jobTitle": "Private tutor", "url": f"{SITE}/about.html", "image": f"{SITE}/assets/ali-aljawabra.jpg",
-              "worksFor": {"@id": f"{SITE}/#business"}, "knowsLanguage": ["en", "ar"],
-              "alumniOf": {"@type": "School", "name": "King Edward's School, Bath"},
+              "worksFor": {"@id": f"{SITE}/#business"},
               "knowsAbout": ["GCSE Maths", "GCSE Science", "GCSE Business Studies", "A-level Maths", "A-level Economics", "A-level Philosophy", "11+ Maths"],
               **({"sameAs": SAME_AS} if SAME_AS else {})},
              breadcrumb_ld([("Home", SITE + "/"), ("About", f"{SITE}/about.html")])])
@@ -985,21 +1015,25 @@ def build_about():
 
 def build_thanks():
     body = f'''
-<section class="page-simple">
-  <div class="wrap">
-    <h1>Payment received. Now choose your lesson times</h1>
-    <p>Your block of five lessons is paid. Please book all five times, ideally the same day and time each week.</p>
-    <ol>
-      <li>Use the calendar link below <b>five times</b>, once for each lesson.</li>
-      <li>In the notes each time, write the subject and &ldquo;paid block of five&rdquo;, so I know it isn't an intro call.</li>
-      <li>You'll get a confirmation for each one, and the Google Meet link before the first lesson.</li>
+<section class="page-simple thanks">
+  <div class="narrow">
+    <span class="badge">Payment received</span>
+    <h1>Thank you. One last step</h1>
+    <p>Your block of five sessions is paid. Now book all five session times, ideally the same day and time each week.</p>
+    <ol class="steps-list">
+      <li>Click the button below <b>five times</b>, once for each session, choosing the same weekly day and time where possible.</li>
+      <li>In the notes field each time, write the subject and &ldquo;paid block of five&rdquo; (not an intro call).</li>
+      <li>You'll get a confirmation for each one, and the Google Meet link before your first session.</li>
     </ol>
-    <p>{a(CALL, "Open my calendar to choose a time", "btn", ext=True)}</p>
-    <p>If no time works, reply to your payment confirmation email or call {a("tel:" + PHONE_TEL, PHONE)}.</p>
-    <p><a href="index.html">Back to the home page</a></p>
+    <p>{call_btn("Book a session time")}</p>
+    <div class="note">
+      Already know your preferred time, or the calendar doesn't have a slot that works? Just reply to your payment confirmation email or call {a("tel:" + PHONE_TEL, PHONE, "text-link")} directly.
+    </div>
+    <p style="margin-top:24px;color:var(--muted);font-size:15px">Any questions before then, email {a("mailto:" + EMAIL, EMAIL)}.</p>
+    <p><a href="index.html">Back to the homepage</a></p>
   </div>
 </section>'''
-    page("thank-you.html", "Thank You · Ali Tutors", "Thank you for your booking.", body, noindex=True)
+    page("thank-you.html", "Thank You · Ali Tutors", "Thank you for your booking.", body, noindex=True, nav_cta=False)
 
 
 def build_privacy():
@@ -1009,36 +1043,37 @@ def build_privacy():
                       else "This site does not use tracking cookies or analytics.")
     body = f'''
 <section class="page-simple">
-  <div class="wrap">
-    <h1>Privacy policy</h1>
-    <p class="muted">Last updated: December 2026</p>
+  <div class="narrow">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: November 2026</p>
 
     <p>This page explains what personal information is collected through alitutors.com, why, and what your rights are. This site is run by Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor.</p>
 
     <h2>What's collected</h2>
     <ul>
-      <li><strong>The contact form:</strong> the form doesn't send anything to this website. It opens your own email app with your message filled in, so I only receive what you choose to send, as an ordinary email.</li>
-      <li><strong>Booking an intro call or lesson times:</strong> your name and email address, via Google Calendar's appointment booking.</li>
-      <li><strong>Paying for a block:</strong> your name, email and payment details, handled entirely by Stripe. I never see or store card details.</li>
-      <li><strong>Contacting me by phone, email or WhatsApp:</strong> whatever you choose to share, such as your name, contact details and your child's subject and exam board.</li>
+      <li><strong>Booking a free intro call:</strong> your name and email address, via Google Calendar's appointment booking system.</li>
+      <li><strong>Booking a block of sessions:</strong> your name, email, and payment details, handled entirely by Stripe (payment details are never seen or stored by Ali Tutors directly).</li>
+      <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
 
     <h2>Why it's collected</h2>
-    <p>Only to arrange and deliver tutoring, and to contact you about bookings, payments and changes. It is never used for advertising or sold.</p>
+    <p>Solely to arrange, schedule, and deliver tutoring sessions, and to communicate with you about bookings, payments, and rescheduling. Nothing collected here is used for advertising or sold to third parties.</p>
 
     <h2>Who it's shared with</h2>
     <ul>
-      <li><strong>Stripe</strong> (payments): see {a("https://stripe.com/gb/privacy", "Stripe's privacy policy", ext=True)}.</li>
-      <li><strong>Google Calendar</strong> (booking): see {a("https://policies.google.com/privacy", "Google's privacy policy", ext=True)}.</li>
-      <li><strong>WhatsApp</strong> (only if you message me there): see {a("https://www.whatsapp.com/legal/privacy-policy", "WhatsApp's privacy policy", ext=True)}.</li>
+      <li><strong>Stripe</strong> (payment processing): see <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">Stripe's privacy policy</a>.</li>
+      <li><strong>Google Calendar</strong> (appointment scheduling): see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+      <li><strong>WhatsApp</strong> (messaging, only if you choose to contact me that way): see <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp's privacy policy</a>.</li>
     </ul>
-    <p>No one else receives your information. {ANALYTICS_LINE}</p>
+    <p>No other third parties receive your information. {ANALYTICS_LINE}</p>
 
     <h2>How long it's kept</h2>
-    <p>Contact and booking details are kept only as long as needed to deliver tutoring and keep basic accounting and tax records, then deleted.</p>
+    <p>Contact and booking details are kept only as long as needed to deliver tutoring and meet basic accounting/tax record-keeping obligations, then deleted.</p>
 
     <h2>Your rights</h2>
-    <p>Under UK GDPR you can ask to see, correct or delete the personal data held about you at any time. Email {a("mailto:" + EMAIL, EMAIL)}.</p>
+    <p>Under UK GDPR, you can ask to see, correct, or delete the personal data held about you at any time. To do so, or with any other privacy question, email {a("mailto:" + EMAIL, EMAIL)}.</p>
+
+    <p style="margin-top:36px"><a href="index.html">Back to the homepage</a></p>
   </div>
 </section>'''
     page("privacy.html", "Privacy Policy · Ali Tutors", "Privacy policy for alitutors.com.", body, noindex=True)
@@ -1047,29 +1082,29 @@ def build_privacy():
 def build_terms():
     body = f'''
 <section class="page-simple">
-  <div class="wrap">
+  <div class="narrow">
     <h1>Terms</h1>
-    <p class="muted">Last updated: December 2026</p>
+    <p class="updated">Last updated: November 2026</p>
 
-    <p>These terms cover tutoring from Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor. Questions: {a("mailto:" + EMAIL, EMAIL)} or {a("tel:" + PHONE_TEL, PHONE)}.</p>
+    <p>These terms cover tutoring from Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor. Questions about them: {a("mailto:" + EMAIL, EMAIL)} or {a("tel:" + PHONE_TEL, PHONE)}.</p>
 
     <h2>The service</h2>
-    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online over Google Meet. Each lesson lasts one hour and is charged at the rates on the {a("pricing.html", "prices page")}.</p>
+    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online via Google Meet. Each session lasts one hour and is charged at the hourly rates on the {a("pricing.html", "pricing page")}.</p>
 
     <h2>Booking and payment</h2>
     <ul>
       <li>You can start with a free intro call. There's no obligation to continue after it.</li>
-      <li>Lessons are booked in blocks of five, paid upfront through Stripe before the first lesson.</li>
-      <li>After paying, you choose your lesson times in the online calendar, ideally the same day and time each week.</li>
+      <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
+      <li>After paying, you book your session times through the online calendar, ideally the same day and time each week.</li>
     </ul>
 
-    <h2>Changing a time</h2>
-    <p>Tell me as early as you can and we'll find another time within the same block.</p>
+    <h2>Rescheduling</h2>
+    <p>Let me know as early as possible and we'll find another time within the same block.</p>
 
     <h2>Cancellations and refunds</h2>
     <ul>
       <li>Cancel before a block starts for a full refund.</li>
-      <li>Once a block is underway, lessons not yet taken are refunded. Lessons already taught are not.</li>
+      <li>Once a block is underway, any sessions not yet taken are refunded. Sessions already delivered are not.</li>
     </ul>
 
     <h2>Your rights</h2>
@@ -1077,24 +1112,28 @@ def build_terms():
 
     <h2>Your information</h2>
     <p>How your personal information is handled is explained in the {a("privacy.html", "privacy policy")}.</p>
+
+    <p style="margin-top:36px"><a href="index.html">Back to the homepage</a></p>
   </div>
 </section>'''
     page("terms.html", "Terms · Ali Tutors", "Terms for tutoring with Ali Tutors.", body, noindex=True)
 
 
 def build_404():
+    links = "".join(f"<li>{a(s['slug'] + '.html', s['name'].replace('&', '&amp;'))}</li>" for s in SUBJECTS)
     body = f'''
 <section class="page-simple">
-  <div class="wrap">
+  <div class="narrow">
+    <p class="kicker">404</p>
     <h1>That page doesn't exist</h1>
-    <p>The link may be out of date. These might help:</p>
+    <p>The link may be out of date. Try one of these instead:</p>
     <ul>
-      <li><a href="index.html">Home page</a></li>
-      <li><a href="pricing.html">Prices</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
       <li><a href="about.html">About Ali</a></li>
+      {links}
     </ul>
-    <h2>Subjects</h2>
-    {subject_list()}
+    <p>{call_btn()}</p>
   </div>
 </section>'''
     page("404.html", "Page not found · Ali Tutors", "Page not found.", body, noindex=True)

@@ -3,7 +3,7 @@
 
     python3 tools/build_site.py
 
-Every page shares one header, footer and stylesheet (docs/assets/site.css), so
+Every page shares one header, footer and stylesheet (docs/assets/site.css, built into each page), so
 change the nav, footer, rates or contact details HERE and re-run, rather than
 editing the generated docs/*.html files by hand (they are overwritten).
 
@@ -14,7 +14,6 @@ Facts that live in one place:
     WhatsApp, phone, email and Stripe links are then counted automatically,
     and the privacy policy updates itself to say so.
 """
-import hashlib
 import html
 import json
 import re
@@ -46,8 +45,10 @@ TIERS = {
 }
 
 esc = html.escape
-# Changes whenever site.css changes, so browsers never pair a page with an old saved stylesheet.
-CSS_VERSION = hashlib.sha1((OUT / "assets" / "site.css").read_bytes()).hexdigest()[:8]
+# The stylesheet is built into every page, so a page can never show unstyled because a
+# separate CSS download failed or a phone kept an old copy. Edit docs/assets/site.css as before;
+# its font paths are made absolute here so they work from any page.
+SITE_CSS = (OUT / "assets" / "site.css").read_text(encoding="utf-8").replace("url('fonts/", "url('/assets/fonts/")
 TODAY = date.today().isoformat()
 YEAR = date.today().year
 
@@ -569,7 +570,8 @@ def head(title, desc, path, jsonld=None, noindex=False):
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
 <link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v={CSS_VERSION}">
+<style>
+{SITE_CSS}</style>
 {analytics}{ld}</head>'''
 
 

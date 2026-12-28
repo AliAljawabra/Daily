@@ -665,7 +665,7 @@ def build_home():
         ("Do you tutor students younger than GCSE?",
          "<p>Yes. <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, tailored to what the student's covering in school, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+ entrance exams</a>, from Year 5. Both are at the same rates as GCSE.</p>"),
         ("Are sessions online or in person?",
-         "<p>Online only, held via Google Meet. No travel time, and easier to fit around school and other commitments.</p>"),
+         "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
         ("What happens after the free intro call?",
          "<p>If it's a good fit, you pay for a block of five weekly sessions online, then choose your session times in my calendar. There's no obligation to continue after the call.</p>"),
         ("How long is each session?",
@@ -685,7 +685,7 @@ def build_home():
       <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
       <div class="cta-row">{call_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
       <p class="cta-note">Free, with no obligation. You pick a time in my online calendar.</p>
-      <ul class="ticks"><li>DBS checked</li><li>Online via Google Meet</li><li>Refunds for sessions not yet taken</li></ul>
+      <ul class="ticks"><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <div class="hero-visual">
       <figure class="portrait">{photo("(max-width: 860px) 72px, 380px", ' fetchpriority="high"')}</figure>
@@ -741,7 +741,7 @@ def build_home():
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>We talk through what's needed: the subject, the exam board and the target grade. Parents or A-level students can book it. No obligation.</p></li>
       <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Pay for five weekly sessions upfront, then choose your session times in my online calendar.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Google Meet</h3><p>Each session is an hour online, so there's no travel. You'll get the Meet link before your first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
     </ol>
   </div>
 </section>
@@ -766,7 +766,7 @@ def build_home():
                "price": str(TIERS[s["tier"]]["rate"]), "priceCurrency": "GBP"} for s in SUBJECTS]
     business = {
         "@context": "https://schema.org", "@type": "LocalBusiness", "@id": f"{SITE}/#business", "name": "Ali Tutors",
-        "description": "One-to-one GCSE and A-level tutoring in Maths, Science, Business Studies, Economics and Philosophy, held online via Google Meet from Bath.",
+        "description": "One-to-one GCSE and A-level tutoring in Maths, Science, Business Studies, Economics and Philosophy, held online via Microsoft Teams from Bath.",
         "image": f"{SITE}/assets/ali-aljawabra.jpg", "logo": f"{SITE}/assets/icon-512.png", "url": f"{SITE}/",
         "telephone": PHONE_TEL, "email": EMAIL,
         "knowsAbout": [s["name"].replace("&amp;", "&") for s in SUBJECTS],
@@ -827,7 +827,7 @@ def build_subject(s):
       <h1>{s["h1"]}</h1>
       <p class="lede">{s["lede"]}</p>
       <div class="cta-row">{call_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
-      <ul class="ticks"><li>Online via Google Meet</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
+      <ul class="ticks"><li>Online via Microsoft Teams</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <aside class="glance" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl>{glance}</dl></aside>
   </div>
@@ -928,7 +928,7 @@ def build_pricing():
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>A free call to talk through what's needed. If it's a good fit, you book a block. There's no obligation to continue after the call.</p></li>
       <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Blocks of five are paid upfront, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Google Meet link before the first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Microsoft Teams link before the first session.</p></li>
     </ol>
   </div>
 </section>
@@ -961,7 +961,7 @@ def build_about():
     <div>
       <p class="kicker">About</p>
       <h1>Hi, I'm Ali</h1>
-      <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Google Meet.</p>
+      <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Microsoft Teams.</p>
       <div class="cta-row">{call_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
     </div>
     <figure class="portrait about-portrait">{photo("(max-width: 860px) 240px, 360px", ' fetchpriority="high"')}</figure>
@@ -998,7 +998,7 @@ def build_about():
     </div>
     <ul class="check-list">
       <li>DBS checked</li>
-      <li>Online via Google Meet, no travel time</li>
+      <li>Online via Microsoft Teams, no travel time</li>
       <li>A free intro call before you commit to anything</li>
       <li>Blocks of five weekly one-hour sessions. Stop partway through and any sessions you haven't had yet are refunded</li>
       <li>Tutoring online across the UK, from Bath</li>
@@ -1028,7 +1028,7 @@ def build_thanks():
     <ol class="steps-list">
       <li>Click the button below <b>five times</b>, once for each session, choosing the same weekly day and time where possible.</li>
       <li>In the notes field each time, write the subject and &ldquo;paid block of five&rdquo; (not an intro call).</li>
-      <li>You'll get a confirmation for each one, and the Google Meet link before your first session.</li>
+      <li>You'll get a confirmation for each one, and the Microsoft Teams link before your first session.</li>
     </ol>
     <p>{call_btn("Book a session time")}</p>
     <div class="note">
@@ -1050,7 +1050,7 @@ def build_privacy():
 <section class="page-simple">
   <div class="narrow">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 2026</p>
+    <p class="updated">Last updated: December 2026</p>
 
     <p>This page explains what personal information is collected through alitutors.com, why, and what your rights are. This site is run by Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor.</p>
 
@@ -1068,6 +1068,7 @@ def build_privacy():
     <ul>
       <li><strong>Stripe</strong> (payment processing): see <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">Stripe's privacy policy</a>.</li>
       <li><strong>Google Calendar</strong> (appointment scheduling): see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+      <li><strong>Microsoft Teams</strong> (online lessons): the name and email address used to join each lesson. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>WhatsApp</strong> (messaging, only if you choose to contact me that way): see <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp's privacy policy</a>.</li>
     </ul>
     <p>No other third parties receive your information. {ANALYTICS_LINE}</p>
@@ -1089,12 +1090,12 @@ def build_terms():
 <section class="page-simple">
   <div class="narrow">
     <h1>Terms</h1>
-    <p class="updated">Last updated: November 2026</p>
+    <p class="updated">Last updated: December 2026</p>
 
     <p>These terms cover tutoring from Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor. Questions about them: {a("mailto:" + EMAIL, EMAIL)} or {a("tel:" + PHONE_TEL, PHONE)}.</p>
 
     <h2>The service</h2>
-    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online via Google Meet. Each session lasts one hour and is charged at the hourly rates on the {a("pricing.html", "pricing page")}.</p>
+    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online on Microsoft Teams. Each session lasts one hour and is charged at the hourly rates on the {a("pricing.html", "pricing page")}.</p>
 
     <h2>Booking and payment</h2>
     <ul>

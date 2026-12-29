@@ -10,7 +10,7 @@ editing the generated docs/*.html files by hand (they are overwritten).
 Facts that live in one place:
   * RATES / links / contact details: the constants just below.
   * Subject pages: the SUBJECTS list.
-  * Analytics: set UMAMI_WEBSITE_ID (blank = off). Clicks on the intro-call,
+  * Analytics: set UMAMI_WEBSITE_ID (blank = off). Clicks on the session-booking,
     WhatsApp, phone, email and Stripe links are then counted automatically,
     and the privacy policy updates itself to say so.
 """
@@ -26,7 +26,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
 SITE = "https://alitutors.com"
 
-CALL = "https://calendar.app.google/m9L2FUsJ7jZ5LGun6"
+WA_PAGE = "https://wa.me/__PAGE__"   # page() swaps this for the WhatsApp link with that page's opening message
+SESSION_CALENDAR = "https://calendar.app.google/m9L2FUsJ7jZ5LGun6"   # paid families only, on thank-you.html
 STRIPE_A = "https://buy.stripe.com/6oU00j6Oq3tb0mP0uFgMw01"   # A-level block of five
 STRIPE_G = "https://buy.stripe.com/8x2aEX0q28Nv5H95OZgMw02"   # GCSE, KS3 and 11+ block of five
 PHONE_TEL = "+447397270583"
@@ -88,7 +89,7 @@ SUBJECTS = [
             ("Which exam boards do you teach?",
              "<p>AQA, Edexcel and OCR. Sessions are tailored to the board your school sits, so the question styles match your papers.</p>"),
             ("Can sessions focus on the topics I find hardest?",
-             "<p>That's what the free intro call is for: we talk through what's needed (topics, exam board and target grade) and plan from there.</p>"),
+             "<p>Yes. Message me with the topics, exam board and target grade, and we'll plan from there.</p>"),
             ("Do you teach Year 12 and Year 13?",
              "<p>Yes, both years of the A-level, tailored to what the student is covering in school.</p>"),
         ],
@@ -193,7 +194,7 @@ SUBJECTS = [
         review="claire",
         faq=[
             ("Foundation or Higher tier?",
-             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, raise it on the free intro call.</p>"),
+             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, ask me on WhatsApp.</p>"),
             ("Which exam boards do you teach?",
              "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
             ("My child is in Year 7 to 9. Can you help?",
@@ -265,7 +266,7 @@ SUBJECTS = [
             ("Is there much maths in Business Studies?",
              "<p>A little. Finance questions use break-even, profit margins and cash flow, usually in a business case-study setting.</p>"),
             ("My child has written Business Studies off. Is it too late?",
-             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Book a free intro call and we can talk through where your child is now.</p>"),
+             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Message me on WhatsApp and we can talk through where your child is now.</p>"),
         ],
     ),
     dict(
@@ -343,7 +344,7 @@ SUBJECTS = [
             ("When should we start?",
              "<p>Many families start in Year 5, a year before the 11+. I take students in Years 5 and 6, and for 13+ entrance.</p>"),
             ("Which exams do you prepare for?",
-             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to on the free intro call and we'll plan around their exams.</p>"),
+             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to when you message, and we'll plan around their exams.</p>"),
             ("Is it the same price as GCSE?",
              "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five sessions.</p>"),
         ],
@@ -386,8 +387,8 @@ def a(href, text, cls="", ext=False):
     return f'<a{c} href="{href}"{extra}>{text}{sr}</a>'
 
 
-def call_btn(text="Book a free intro call", cls="btn btn-primary"):
-    return a(CALL, text, cls, ext=True)
+def wa_btn(text="Message me on WhatsApp", cls="btn btn-primary"):
+    return a(WA_PAGE, text, cls, ext=True)
 
 
 def review_html(key, light=False):
@@ -438,8 +439,8 @@ def tier_html(key):
             f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying.</p>'
-            f'{a(CALL, "or start with a free intro call", "text-link", ext=True)}</div></div>')
+            f'<p class="tier-help">Secure payment through Stripe. Message me first so we can agree your session times.</p>'
+            f'{a(WA_PAGE, "Message me first on WhatsApp", "text-link", ext=True)}</div></div>')
 
 
 def slip_html(rows, note=None, simple=False):
@@ -464,13 +465,12 @@ MY_RESULTS = [
 ]
 
 
-def cta_band(h="Let's see if I can help", p="Book a free intro call. We'll talk through what's needed, and whether I'm the right tutor.", wa_text=None, id_=None):
-    wa = wa_url(wa_text) if wa_text else wa_url()
+def cta_band(h="Let's see if I can help", p="Message me on WhatsApp with the subject and year group. I'll tell you whether I'm the right tutor, and which times I have free.", id_=None):
     sid = f' id="{id_}"' if id_ else ""
     return (f'<section class="cta-band"{sid}><div class="wrap cta-grid"><div><h2>{h}</h2><p>{p}</p></div>'
-            f'<div class="cta-actions">{call_btn("Book a free intro call", "btn btn-light")}'
+            f'<div class="cta-actions">{wa_btn(cls="btn btn-light")}'
             f'<ul class="cta-contacts"><li>{a("tel:" + PHONE_TEL, "Call " + PHONE)}</li>'
-            f'<li>{a(wa, "WhatsApp me", ext=True)}</li><li>{a("mailto:" + EMAIL, EMAIL)}</li></ul></div></div></section>')
+            f'<li>{a("mailto:" + EMAIL, EMAIL)}</li></ul></div></div></section>')
 
 
 NAV = [("Subjects", "index.html#subjects", None), ("Pricing", "pricing.html", "pricing"),
@@ -492,7 +492,7 @@ def nav_html(current, nav_cta=True):
   <div class="wrap nav-bar">
     <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34">Ali Tutors</a>
     <nav class="nav-links" aria-label="Main"><ul>{links()}</ul></nav>
-    {a(CALL, "Free intro call", "btn btn-primary btn-sm nav-cta", ext=True) if nav_cta else '<span class="nav-cta"></span>'}
+    {a(WA_PAGE, "WhatsApp", "btn btn-primary btn-sm nav-cta", ext=True) if nav_cta else '<span class="nav-cta"></span>'}
     <details class="menu"><summary aria-label="Menu"><span class="bars"></span></summary>
       <nav class="menu-panel" aria-label="Menu">{panel}</nav>
     </details>
@@ -588,7 +588,7 @@ document.addEventListener('keydown', function (e) {
 </script>"""
 
 
-EVENTS = [(CALL, "intro-call"), ("https://wa.me/", "whatsapp"), ("tel:", "phone"),
+EVENTS = [(SESSION_CALENDAR, "book-session"), ("https://wa.me/", "whatsapp"), ("tel:", "phone"),
           ("mailto:", "email"), ("https://buy.stripe.com/", "book-block")]
 
 
@@ -620,9 +620,10 @@ def absolutize(doc):
     return doc
 
 
-def page(path, title, desc, body, current=None, jsonld=None, noindex=False, nav_cta=True):
+def page(path, title, desc, body, current=None, jsonld=None, noindex=False, nav_cta=True, wa_text=None):
     doc = (head(title, desc, path, jsonld, noindex) + "\n<body>\n" + nav_html(current, nav_cta)
            + '\n<main id="main">\n' + body + "\n</main>\n" + footer_html() + "\n" + MENU_JS + "\n</body>\n</html>\n")
+    doc = doc.replace(WA_PAGE, wa_url(wa_text) if wa_text else wa_url())
     doc = tag_events(absolutize(doc))
     (OUT / path).write_text(doc, encoding="utf-8")
     print("wrote", path)
@@ -666,8 +667,8 @@ def build_home():
          "<p>Yes. <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, tailored to what the student's covering in school, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+ entrance exams</a>, from Year 5. Both are at the same rates as GCSE.</p>"),
         ("Are sessions online or in person?",
          "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
-        ("What happens after the free intro call?",
-         "<p>If it's a good fit, you pay for a block of five weekly sessions online, then choose your session times in my calendar. There's no obligation to continue after the call.</p>"),
+        ("What happens after I message you?",
+         "<p>We talk through what's needed. If it's a good fit, we agree your session times and you pay online for a block of five weekly sessions. There's no obligation to continue.</p>"),
         ("How long is each session?",
          "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
@@ -683,8 +684,8 @@ def build_home():
       <p class="eyebrow">GCSE, A-level &amp; 11+ tutor &middot; Based in Bath, teaching online</p>
       <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
       <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
-      <div class="cta-row">{call_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
-      <p class="cta-note">Free, with no obligation. You pick a time in my online calendar.</p>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
+      <p class="cta-note">No obligation. Tell me the subject and year group, and we'll find a time.</p>
       <ul class="ticks"><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <div class="hero-visual">
@@ -739,8 +740,8 @@ def build_home():
   <div class="wrap">
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>We talk through what's needed: the subject, the exam board and the target grade. Parents or A-level students can book it. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Pay for five weekly sessions upfront, then choose your session times in my online calendar.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>Tell me the subject, the exam board and the target grade. Parents or A-level students can message. No obligation.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Once we've agreed your session times, you pay for five weekly sessions upfront.</p></li>
       <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
     </ol>
   </div>
@@ -826,7 +827,7 @@ def build_subject(s):
       <p class="kicker">{kicker}</p>
       <h1>{s["h1"]}</h1>
       <p class="lede">{s["lede"]}</p>
-      <div class="cta-row">{call_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
       <ul class="ticks"><li>Online via Microsoft Teams</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <aside class="glance" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl>{glance}</dl></aside>
@@ -857,7 +858,7 @@ def build_subject(s):
         <p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>
         <p class="pricebar-sub">&pound;{t["rate"]} an hour. The block is paid upfront, and if you stop partway through, any sessions you haven't had yet are refunded. {a("pricing.html", "How blocks and refunds work", "text-link")}</p>
       </div>
-      <div class="actions">{call_btn()}{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}</div>
+      <div class="actions">{wa_btn()}{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}</div>
     </div>
   </div>
 </section>
@@ -876,7 +877,7 @@ def build_subject(s):
   </div>
 </section>
 
-{cta_band(wa_text=wa_msg)}'''
+{cta_band()}'''
 
     plain_name = s["name"].replace("&amp;", "&")
     ld = [
@@ -887,7 +888,7 @@ def build_subject(s):
          "offers": {"@type": "Offer", "price": str(t["rate"]), "priceCurrency": "GBP", "url": f"{SITE}/{s['slug']}.html"}},
         breadcrumb_ld([("Home", SITE + "/"), (plain_name, f"{SITE}/{s['slug']}.html")]),
     ]
-    page(s["slug"] + ".html", s["title"] + " · Ali Tutors", s["desc"], body, jsonld=ld)
+    page(s["slug"] + ".html", s["title"] + " · Ali Tutors", s["desc"], body, jsonld=ld, wa_text=wa_msg)
 
 
 def build_pricing():
@@ -924,11 +925,11 @@ def build_pricing():
 
 <section class="section alt" id="how">
   <div class="wrap">
-    <div class="section-head"><p class="kicker">How it works</p><h2>From first call to first session</h2></div>
+    <div class="section-head"><p class="kicker">How it works</p><h2>From first message to first session</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Free intro call</h3><p>A free call to talk through what's needed. If it's a good fit, you book a block. There's no obligation to continue after the call.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>We talk through what's needed. If it's a good fit, we agree your session times, ideally the same day and time each week. No obligation.</p></li>
       <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Blocks of five are paid upfront, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Microsoft Teams link before the first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Start your sessions</h3><p>I book all five sessions for you. You get a Microsoft Teams link before the first session.</p></li>
     </ol>
   </div>
 </section>
@@ -941,13 +942,13 @@ def build_pricing():
       <div class="row"><dt>Rescheduling</dt><dd>Let me know as early as possible and we'll find another time within the same block.</dd></div>
       <div class="row"><dt>Cancelling before a block starts</dt><dd>Cancel before a block starts for a full refund.</dd></div>
       <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already delivered are not.</dd></div>
-      <div class="row"><dt>After the free intro call</dt><dd>No obligation. You only book a block if it's a good fit.</dd></div>
+      <div class="row"><dt>After you message me</dt><dd>No obligation. You only book a block if it's a good fit.</dd></div>
     </dl>
     <p style="margin-top:20px">{a("terms.html", "Read the full terms", "text-link")}</p>
   </div>
 </section>
 
-{cta_band("Questions before you book?", "Book a free intro call, or call, message on WhatsApp or email any time.")}'''
+{cta_band("Questions before you book?", "Message me on WhatsApp, or call or email any time.")}'''
     page("pricing.html", "Pricing: Blocks of Five from £160 · Ali Tutors",
          "Tutoring rates from Ali Tutors: £35/hour for A-level and £32/hour for GCSE, KS3 and 11+, booked in blocks of five one-hour sessions. Sessions not yet taken are refunded.",
          body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Pricing", f"{SITE}/pricing.html")])])
@@ -962,7 +963,7 @@ def build_about():
       <p class="kicker">About</p>
       <h1>Hi, I'm Ali</h1>
       <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Microsoft Teams.</p>
-      <div class="cta-row">{call_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
     </div>
     <figure class="portrait about-portrait">{photo("(max-width: 860px) 240px, 360px", ' fetchpriority="high"')}</figure>
   </div>
@@ -999,7 +1000,7 @@ def build_about():
     <ul class="check-list">
       <li>DBS checked</li>
       <li>Online via Microsoft Teams, no travel time</li>
-      <li>A free intro call before you commit to anything</li>
+      <li>A chat on WhatsApp before you commit to anything</li>
       <li>Blocks of five weekly one-hour sessions. Stop partway through and any sessions you haven't had yet are refunded</li>
       <li>Tutoring online across the UK, from Bath</li>
     </ul>
@@ -1030,7 +1031,7 @@ def build_thanks():
       <li>In the notes field each time, write the subject and &ldquo;paid block of five&rdquo; (not an intro call).</li>
       <li>You'll get a confirmation for each one, and the Microsoft Teams link before your first session.</li>
     </ol>
-    <p>{call_btn("Book a session time")}</p>
+    <p>{a(SESSION_CALENDAR, "Book a session time", "btn btn-primary", ext=True)}</p>
     <div class="note">
       Already know your preferred time, or the calendar doesn't have a slot that works? Just reply to your payment confirmation email or call {a("tel:" + PHONE_TEL, PHONE, "text-link")} directly.
     </div>
@@ -1056,7 +1057,7 @@ def build_privacy():
 
     <h2>What's collected</h2>
     <ul>
-      <li><strong>Booking a free intro call:</strong> your name and email address, via Google Calendar's appointment booking system.</li>
+      <li><strong>Arranging sessions:</strong> your name and email address, and the student's name, year group and subject, which I enter into Microsoft Bookings.</li>
       <li><strong>Booking a block of sessions:</strong> your name, email, and payment details, handled entirely by Stripe (payment details are never seen or stored by Ali Tutors directly).</li>
       <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
@@ -1067,7 +1068,7 @@ def build_privacy():
     <h2>Who it's shared with</h2>
     <ul>
       <li><strong>Stripe</strong> (payment processing): see <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">Stripe's privacy policy</a>.</li>
-      <li><strong>Google Calendar</strong> (appointment scheduling): see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+      <li><strong>Microsoft Bookings</strong> (scheduling sessions and sending confirmations and reminders): see <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>Microsoft Teams</strong> (online lessons): the name and email address used to join each lesson. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>WhatsApp</strong> (messaging, only if you choose to contact me that way): see <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp's privacy policy</a>.</li>
     </ul>
@@ -1099,9 +1100,9 @@ def build_terms():
 
     <h2>Booking and payment</h2>
     <ul>
-      <li>You can start with a free intro call. There's no obligation to continue after it.</li>
+      <li>You can start by messaging me on WhatsApp. There's no obligation to continue.</li>
       <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
-      <li>After paying, you book your session times through the online calendar, ideally the same day and time each week.</li>
+      <li>We agree your session times before you pay, ideally the same day and time each week.</li>
     </ul>
 
     <h2>Rescheduling</h2>
@@ -1139,7 +1140,7 @@ def build_404():
       <li><a href="about.html">About Ali</a></li>
       {links}
     </ul>
-    <p>{call_btn()}</p>
+    <p>{wa_btn()}</p>
   </div>
 </section>'''
     page("404.html", "Page not found · Ali Tutors", "Page not found.", body, noindex=True)

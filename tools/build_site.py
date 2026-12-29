@@ -27,7 +27,7 @@ OUT = ROOT / "docs"
 SITE = "https://alitutors.com"
 
 WA_PAGE = "https://wa.me/__PAGE__"   # page() swaps this for the WhatsApp link with that page's opening message
-SESSION_CALENDAR = "https://calendar.app.google/m9L2FUsJ7jZ5LGun6"   # paid families only, on thank-you.html
+SESSION_CALENDAR = "https://bookings.cloud.microsoft/book/AliTutors1@alitutors.com/"   # paid families only, on thank-you.html
 STRIPE_A = "https://buy.stripe.com/6oU00j6Oq3tb0mP0uFgMw01"   # A-level block of five
 STRIPE_G = "https://buy.stripe.com/8x2aEX0q28Nv5H95OZgMw02"   # GCSE, KS3 and 11+ block of five
 PHONE_TEL = "+447397270583"
@@ -439,7 +439,7 @@ def tier_html(key):
             f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. Message me first so we can agree your session times.</p>'
+            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying.</p>'
             f'{a(WA_PAGE, "Message me first on WhatsApp", "text-link", ext=True)}</div></div>')
 
 
@@ -465,7 +465,7 @@ MY_RESULTS = [
 ]
 
 
-def cta_band(h="Let's see if I can help", p="Message me on WhatsApp with the subject and year group. I'll tell you whether I'm the right tutor, and which times I have free.", id_=None):
+def cta_band(h="Let's see if I can help", p="Message me on WhatsApp with the subject and year group. I'll tell you whether I'm the right tutor, and how booking works.", id_=None):
     sid = f' id="{id_}"' if id_ else ""
     return (f'<section class="cta-band"{sid}><div class="wrap cta-grid"><div><h2>{h}</h2><p>{p}</p></div>'
             f'<div class="cta-actions">{wa_btn(cls="btn btn-light")}'
@@ -668,7 +668,7 @@ def build_home():
         ("Are sessions online or in person?",
          "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
         ("What happens after I message you?",
-         "<p>We talk through what's needed. If it's a good fit, we agree your session times and you pay online for a block of five weekly sessions. There's no obligation to continue.</p>"),
+         "<p>We talk through what's needed. If it's a good fit, you pay for a block of five weekly sessions online, then choose your session times in my calendar. There's no obligation to continue.</p>"),
         ("How long is each session?",
          "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
@@ -685,7 +685,7 @@ def build_home():
       <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
       <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
-      <p class="cta-note">No obligation. Tell me the subject and year group, and we'll find a time.</p>
+      <p class="cta-note">No obligation. Tell me the subject and year group, and I'll explain how it works.</p>
       <ul class="ticks"><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <div class="hero-visual">
@@ -741,7 +741,7 @@ def build_home():
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>Tell me the subject, the exam board and the target grade. Parents or A-level students can message. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Once we've agreed your session times, you pay for five weekly sessions upfront.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Pay for five weekly sessions upfront, then choose your session times in my online calendar.</p></li>
       <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
     </ol>
   </div>
@@ -927,9 +927,9 @@ def build_pricing():
   <div class="wrap">
     <div class="section-head"><p class="kicker">How it works</p><h2>From first message to first session</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>We talk through what's needed. If it's a good fit, we agree your session times, ideally the same day and time each week. No obligation.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>We talk through what's needed, and I explain how booking works. If it's a good fit, you book a block. No obligation.</p></li>
       <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Blocks of five are paid upfront, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Start your sessions</h3><p>I book all five sessions for you. You get a Microsoft Teams link before the first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Choose your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Microsoft Teams link before the first session.</p></li>
     </ol>
   </div>
 </section>
@@ -1028,12 +1028,12 @@ def build_thanks():
     <p>Your block of five sessions is paid. Now book all five session times, ideally the same day and time each week.</p>
     <ol class="steps-list">
       <li>Click the button below <b>five times</b>, once for each session, choosing the same weekly day and time where possible.</li>
-      <li>In the notes field each time, write the subject and &ldquo;paid block of five&rdquo; (not an intro call).</li>
-      <li>You'll get a confirmation for each one, and the Microsoft Teams link before your first session.</li>
+      <li>Fill in the student's name, year group and subject each time.</li>
+      <li>You'll get a confirmation email for each one, with its Microsoft Teams link.</li>
     </ol>
     <p>{a(SESSION_CALENDAR, "Book a session time", "btn btn-primary", ext=True)}</p>
     <div class="note">
-      Already know your preferred time, or the calendar doesn't have a slot that works? Just reply to your payment confirmation email or call {a("tel:" + PHONE_TEL, PHONE, "text-link")} directly.
+      Already know your preferred time, or the calendar doesn't have a slot that works? {a(wa_url("Hi Ali, I've paid for a block of five and need help choosing times."), "Message me on WhatsApp", "text-link", ext=True)} or call {a("tel:" + PHONE_TEL, PHONE, "text-link")}.
     </div>
     <p style="margin-top:24px;color:var(--muted);font-size:15px">Any questions before then, email {a("mailto:" + EMAIL, EMAIL)}.</p>
     <p><a href="index.html">Back to the homepage</a></p>
@@ -1057,7 +1057,7 @@ def build_privacy():
 
     <h2>What's collected</h2>
     <ul>
-      <li><strong>Arranging sessions:</strong> your name and email address, and the student's name, year group and subject, which I enter into Microsoft Bookings.</li>
+      <li><strong>Choosing your session times:</strong> your name and email address, and the student's name, year group and subject, via Microsoft Bookings. You can add a phone number, address or notes if you want to.</li>
       <li><strong>Booking a block of sessions:</strong> your name, email, and payment details, handled entirely by Stripe (payment details are never seen or stored by Ali Tutors directly).</li>
       <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
@@ -1102,7 +1102,7 @@ def build_terms():
     <ul>
       <li>You can start by messaging me on WhatsApp. There's no obligation to continue.</li>
       <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
-      <li>We agree your session times before you pay, ideally the same day and time each week.</li>
+      <li>After paying, you book your session times through the online calendar, ideally the same day and time each week.</li>
     </ul>
 
     <h2>Rescheduling</h2>

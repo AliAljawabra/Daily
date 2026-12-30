@@ -27,7 +27,6 @@ OUT = ROOT / "docs"
 SITE = "https://alitutors.com"
 
 WA_PAGE = "https://wa.me/__PAGE__"   # page() swaps this for the WhatsApp link with that page's opening message
-SESSION_CALENDAR = "https://bookings.cloud.microsoft/book/AliTutors1@alitutors.com/"   # paid families only, on thank-you.html
 STRIPE_A = "https://buy.stripe.com/6oU00j6Oq3tb0mP0uFgMw01"   # A-level block of five
 STRIPE_G = "https://buy.stripe.com/8x2aEX0q28Nv5H95OZgMw02"   # GCSE, KS3 and 11+ block of five
 PHONE_TEL = "+447397270583"
@@ -443,7 +442,7 @@ def tier_html(key):
             f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. You book your first session after paying, and I set up the other four. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
+            f'<p class="tier-help">Secure payment through Stripe. We agree a weekly time, and I set up all five sessions. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
             f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
 
@@ -592,7 +591,7 @@ document.addEventListener('keydown', function (e) {
 </script>"""
 
 
-EVENTS = [(SESSION_CALENDAR, "book-session"), ("https://wa.me/", "whatsapp"), ("tel:", "phone"),
+EVENTS = [("https://wa.me/", "whatsapp"), ("tel:", "phone"),
           ("mailto:", "email"), ("https://buy.stripe.com/", "book-block")]
 
 
@@ -674,7 +673,7 @@ def build_home():
         ("Are sessions online or in person?",
          "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
         ("What is the WhatsApp button for?",
-         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. Sessions themselves aren't booked over WhatsApp: you pay for a block online, then book your first session in my calendar and I set up the other four.</p>"),
+         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. If you'd like to go ahead after that, we agree a weekly time, you pay for a block online, and I set up all five sessions.</p>"),
         ("What happens on the initial call?",
          "<p>We talk through the subject, the exam board, the target grade and where your child is now. I'll tell you whether I'm the right tutor and explain how booking works. It's free, and there's no obligation to continue.</p>"),
         ("How long is each session?",
@@ -749,8 +748,8 @@ def build_home():
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we'll talk through the subject, exam board and target grade. Parents or A-level students can get in touch. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay, then book your first session</h3><p>If you'd like to go ahead, pay for a block of five sessions online. Book the first one in my calendar, and I'll set up the other four at the same time each week.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time, then pay</h3><p>If you'd like to go ahead, we agree a weekly time that suits you. You pay for a block of five online, and I set up all five sessions.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. I'll email you an invite with the Teams link before your first session.</p></li>
     </ol>
   </div>
 </section>
@@ -937,8 +936,8 @@ def build_pricing():
     <div class="section-head"><p class="kicker">How it works</p><h2>From first call to first session</h2></div>
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we talk through what's needed and I explain how booking works. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>If it's a good fit, you pay for a block of five online, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your first session</h3><p>After paying, you book your first session, and I set up the other four at the same time each week. If we've already agreed a time on the call, I'll set up all five. You get a Microsoft Teams link before the first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time and pay</h3><p>If it's a good fit, we agree a weekly time and you pay for a block of five online, before the sessions begin.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>I set up your sessions</h3><p>I email you an invite for all five sessions, at the same day and time each week, with the Microsoft Teams link. There are no booking forms to fill in.</p></li>
     </ol>
   </div>
 </section>
@@ -1035,19 +1034,18 @@ def build_thanks():
 <section class="page-simple thanks">
   <div class="narrow">
     <span class="badge">Payment received</span>
-    <h1>Thank you. One last step</h1>
-    <p>Your block of five sessions is paid. Now book your first session, and I'll set up the other four at the same time each week.</p>
+    <h1>Thank you. I'll take it from here</h1>
+    <p>Your block is paid. There are no forms to fill in: I set up all five sessions for you, at the same day and time each week.</p>
     <ol class="steps-list">
-      <li>Choose a day and time that works <b>every week</b>, and book your first session. You only fill in the form once.</li>
-      <li>I'll send you an invite for the other four, on the same day and time each week. If I can't do one of those weeks, I'll message you to find another time.</li>
-      <li>Join each session from the Microsoft Teams link in its email or invite.</li>
+      <li><b>Agreed a weekly time with me already?</b> You don't need to do anything.</li>
+      <li><b>Not agreed a time yet?</b> Message me on WhatsApp with the student's name and the days and times that suit you.</li>
+      <li>I'll email you an invite for all five sessions, with the Microsoft Teams link to join.</li>
     </ol>
-    <p>You have 14 days from paying to change your mind. <b>By booking or agreeing a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
-    <p>{a(SESSION_CALENDAR, "Book your first session", "btn btn-primary", ext=True)}</p>
+    <p>{a(wa_url("Hi Ali, I've paid for a block of five. The student's name is ... and these days and times suit us: ..."), "Message me your times on WhatsApp", "btn btn-primary", ext=True)}</p>
     <div class="note">
-      <b>Already agreed a weekly time with me?</b> You don't need to book anything. I'll send the invites for all five. If the calendar doesn't have a time that works, {a(wa_url("Hi Ali, I've paid for a block of five and need help choosing times."), "message me on WhatsApp", "text-link", ext=True)} or call {a("tel:" + PHONE_TEL, PHONE, "text-link")}.
+      Not on WhatsApp? Call {a("tel:" + PHONE_TEL, PHONE, "text-link")} or email {a("mailto:" + EMAIL, EMAIL, "text-link")}.
     </div>
-    <p style="margin-top:24px;color:var(--muted);font-size:15px">Any questions before then, email {a("mailto:" + EMAIL, EMAIL)}.</p>
+    <p style="margin-top:24px">You have 14 days from paying to change your mind. <b>By agreeing a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
     <p><a href="index.html">Back to the homepage</a></p>
   </div>
 </section>'''
@@ -1069,7 +1067,7 @@ def build_privacy():
 
     <h2>What's collected</h2>
     <ul>
-      <li><strong>Booking your first session:</strong> your name and email address, and the student's name, year group and subject, via Microsoft Bookings. You can add a phone number, address or notes if you want to.</li>
+      <li><strong>Arranging your sessions:</strong> your name and email address, the student's name, year group and subject, and the times that suit you.</li>
       <li><strong>Paying for a block of sessions:</strong> your name, email, payment details, and the student's name and subject, via Stripe. I never see or store your full card details.</li>
       <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
@@ -1090,9 +1088,8 @@ def build_privacy():
     <h2>Who it's shared with</h2>
     <ul>
       <li><strong>Stripe</strong> (payment processing): see <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">Stripe's privacy policy</a>.</li>
-      <li><strong>Microsoft Bookings</strong> (scheduling sessions and sending confirmations and reminders): see <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>Microsoft Teams</strong> (online lessons): the name and email address used to join each lesson. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
-      <li><strong>Microsoft 365</strong> (email): messages you send to {EMAIL}. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
+      <li><strong>Microsoft 365</strong> (email and calendar): messages you send to {EMAIL}, and your name and email address on session invites. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>WhatsApp</strong> (messaging, only if you choose to contact me that way): see <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp's privacy policy</a>.</li>
     </ul>
     <p>No other third parties receive your information, unless the law requires it. {ANALYTICS_LINE}</p>
@@ -1128,7 +1125,7 @@ def build_terms():
     <ul>
       <li>You can start with a free initial call, arranged by messaging me on WhatsApp. There's no obligation to continue.</li>
       <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
-      <li>After paying, you book your first session through the online calendar. I'll then arrange the other four for the same day and time each week, or another time we agree if one of those weeks doesn't work.</li>
+      <li>We agree a day and time for your sessions, usually the same each week. After you've paid, I email you an invite for all five with the Microsoft Teams link. If one of those weeks doesn't work, we agree another time.</li>
     </ul>
 
     <h2>Rescheduling</h2>
@@ -1143,7 +1140,7 @@ def build_terms():
     <h2 id="cancel">Your 14-day right to cancel</h2>
     <p>You have the right to cancel within 14 days of the day you pay, without giving a reason. To cancel, tell me clearly by email at {a("mailto:" + EMAIL, EMAIL)}, or by phone or WhatsApp on {a("tel:" + PHONE_TEL, PHONE)}, before the 14 days are up. You can use the form below, but you don't have to.</p>
     <p>I'll refund you within 14 days of you telling me, to the card or account you paid with, at no charge.</p>
-    <p>If you'd like sessions to start within those 14 days, you need to ask me to. The booking page after payment explains this. You can still cancel, but you'd pay for any sessions already taken, at the hourly rate.</p>
+    <p>If you'd like sessions to start within those 14 days, you need to ask me to. Agreeing a session date within that time counts as asking. You can still cancel, but you'd pay for any sessions already taken, at the hourly rate.</p>
     <div class="note">
       <b>Cancellation form</b><br>
       To Ali Aljawabra, Ali Tutors, {EMAIL}:<br>

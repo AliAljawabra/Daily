@@ -443,7 +443,7 @@ def tier_html(key):
             f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
+            f'<p class="tier-help">Secure payment through Stripe. You book your first session after paying, and I set up the other four. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
             f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
 
@@ -674,7 +674,7 @@ def build_home():
         ("Are sessions online or in person?",
          "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
         ("What is the WhatsApp button for?",
-         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. Sessions themselves aren't booked over WhatsApp: you pay for a block online, then choose your times in my calendar.</p>"),
+         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. Sessions themselves aren't booked over WhatsApp: you pay for a block online, then book your first session in my calendar and I set up the other four.</p>"),
         ("What happens on the initial call?",
          "<p>We talk through the subject, the exam board, the target grade and where your child is now. I'll tell you whether I'm the right tutor and explain how booking works. It's free, and there's no obligation to continue.</p>"),
         ("How long is each session?",
@@ -749,7 +749,7 @@ def build_home():
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we'll talk through the subject, exam board and target grade. Parents or A-level students can get in touch. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay, then choose your times</h3><p>If you'd like to go ahead, pay for a block of five sessions online. You then choose your session times yourself in my online calendar.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay, then book your first session</h3><p>If you'd like to go ahead, pay for a block of five sessions online. Book the first one in my calendar, and I'll set up the other four at the same time each week.</p></li>
       <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
     </ol>
   </div>
@@ -938,7 +938,7 @@ def build_pricing():
     <ol class="steps">
       <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we talk through what's needed and I explain how booking works. No obligation.</p></li>
       <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>If it's a good fit, you pay for a block of five online, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Choose your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Microsoft Teams link before the first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Book your first session</h3><p>After paying, you book your first session, and I set up the other four at the same time each week. If we've already agreed a time on the call, I'll set up all five. You get a Microsoft Teams link before the first session.</p></li>
     </ol>
   </div>
 </section>
@@ -1036,16 +1036,16 @@ def build_thanks():
   <div class="narrow">
     <span class="badge">Payment received</span>
     <h1>Thank you. One last step</h1>
-    <p>Your block of five sessions is paid. Now book all five session times, ideally the same day and time each week.</p>
+    <p>Your block of five sessions is paid. Now book your first session, and I'll set up the other four at the same time each week.</p>
     <ol class="steps-list">
-      <li>Click the button below <b>five times</b>, once for each session, choosing the same weekly day and time where possible.</li>
-      <li>Fill in the student's name, year group and subject each time.</li>
-      <li>You'll get a confirmation email for each one, with its Microsoft Teams link.</li>
+      <li>Choose a day and time that works <b>every week</b>, and book your first session. You only fill in the form once.</li>
+      <li>I'll send you an invite for the other four, on the same day and time each week. If I can't do one of those weeks, I'll message you to find another time.</li>
+      <li>Join each session from the Microsoft Teams link in its email or invite.</li>
     </ol>
-    <p>You have 14 days from paying to change your mind. <b>By booking a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
-    <p>{a(SESSION_CALENDAR, "Book a session time", "btn btn-primary", ext=True)}</p>
+    <p>You have 14 days from paying to change your mind. <b>By booking or agreeing a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
+    <p>{a(SESSION_CALENDAR, "Book your first session", "btn btn-primary", ext=True)}</p>
     <div class="note">
-      Already know your preferred time, or the calendar doesn't have a slot that works? {a(wa_url("Hi Ali, I've paid for a block of five and need help choosing times."), "Message me on WhatsApp", "text-link", ext=True)} or call {a("tel:" + PHONE_TEL, PHONE, "text-link")}.
+      <b>Already agreed a weekly time with me?</b> You don't need to book anything. I'll send the invites for all five. If the calendar doesn't have a time that works, {a(wa_url("Hi Ali, I've paid for a block of five and need help choosing times."), "message me on WhatsApp", "text-link", ext=True)} or call {a("tel:" + PHONE_TEL, PHONE, "text-link")}.
     </div>
     <p style="margin-top:24px;color:var(--muted);font-size:15px">Any questions before then, email {a("mailto:" + EMAIL, EMAIL)}.</p>
     <p><a href="index.html">Back to the homepage</a></p>
@@ -1069,7 +1069,7 @@ def build_privacy():
 
     <h2>What's collected</h2>
     <ul>
-      <li><strong>Choosing your session times:</strong> your name and email address, and the student's name, year group and subject, via Microsoft Bookings. You can add a phone number, address or notes if you want to.</li>
+      <li><strong>Booking your first session:</strong> your name and email address, and the student's name, year group and subject, via Microsoft Bookings. You can add a phone number, address or notes if you want to.</li>
       <li><strong>Paying for a block of sessions:</strong> your name, email, payment details, and the student's name and subject, via Stripe. I never see or store your full card details.</li>
       <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
@@ -1128,7 +1128,7 @@ def build_terms():
     <ul>
       <li>You can start with a free initial call, arranged by messaging me on WhatsApp. There's no obligation to continue.</li>
       <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
-      <li>After paying, you book your session times through the online calendar, ideally the same day and time each week.</li>
+      <li>After paying, you book your first session through the online calendar. I'll then arrange the other four for the same day and time each week, or another time we agree if one of those weeks doesn't work.</li>
     </ul>
 
     <h2>Rescheduling</h2>

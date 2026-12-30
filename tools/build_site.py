@@ -55,16 +55,15 @@ YEAR = date.today().year
 # --------------------------------------------------------------------------
 # Subjects
 # --------------------------------------------------------------------------
-HONEST_RECENT = ("I sat these papers recently, so the specifications and mark schemes "
-                 "I teach from are the current ones.")
+HONEST_RECENT = "I did these exams recently and the course is still the same."
 
 SUBJECTS = [
     dict(
         slug="a-level-maths", name="A-level Maths", level="A-level", tier="A",
         title="A-level Maths Tutor, Online from Bath",
-        desc="One-to-one A-level Maths tutoring online for AQA, Edexcel and OCR. Pure, Statistics and Mechanics, tailored to your target grade. £35/hour, from Bath.",
+        desc="One-to-one A-level Maths tutoring online for AQA, Edexcel and OCR. Pure, Statistics and Mechanics. £35/hour, from Bath.",
         h1="A-level Maths tutoring",
-        lede="Pure, Statistics and Mechanics, taught to your exam board's specification and your target grade. I sat A-level Maths recently and got an A, so the papers are still fresh in my mind.",
+        lede="Pure, Statistics and Mechanics for whichever exam board you're on. I got an A in A-level Maths and it wasn't long ago, so I still remember the papers well.",
         card="Pure, Statistics and Mechanics for AQA, Edexcel and OCR.",
         boards="AQA, Edexcel, OCR",
         topics=[
@@ -74,7 +73,7 @@ SUBJECTS = [
         ],
         structure_h="How the exams work",
         structure=[
-            "A-level Maths is examined in three 2-hour papers, each worth 100 marks. How Pure, Statistics and Mechanics are split between the papers depends on the exam board, so we work from your board's specification and past papers.",
+            "A-level Maths is examined in three 2-hour papers, each worth 100 marks. Exam boards split Pure, Stats and Mechanics across the papers differently, so we use your board's past papers.",
         ],
         lose=[
             "Algebraic slips in long, multi-step questions",
@@ -86,19 +85,19 @@ SUBJECTS = [
         review=None,
         faq=[
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR. Sessions are tailored to the board your school sits, so the question styles match your papers.</p>"),
+             "<p>AQA, Edexcel and OCR. We use past papers from your board.</p>"),
             ("Can sessions focus on the topics I find hardest?",
-             "<p>Yes. Arrange a free initial call on WhatsApp and we'll talk through the topics, exam board and target grade, and plan from there.</p>"),
+             "<p>Yes, that's usually the best place to start. Tell me which ones on the free call.</p>"),
             ("Do you teach Year 12 and Year 13?",
-             "<p>Yes, both years of the A-level, tailored to what the student is covering in school.</p>"),
+             "<p>Yes, both. We go along with what you're doing in school.</p>"),
         ],
     ),
     dict(
         slug="a-level-economics", name="A-level Economics", level="A-level", tier="A",
         title="A-level Economics Tutor, Online from Bath",
-        desc="One-to-one A-level Economics tutoring online, tailored to your exam board. A* in Economics, 96% in Edexcel A Paper 3. £35/hour, from Bath.",
+        desc="One-to-one A-level Economics tutoring online. I got an A* and 96% in Edexcel A Paper 3. £35/hour, from Bath.",
         h1="A-level Economics tutoring",
-        lede="Micro, macro and the synoptic paper, taught to your exam board and target grade. I took Edexcel A myself and got an A*, including 96% in Paper 3.",
+        lede="Micro, macro and the synoptic paper. I did Edexcel A and got an A*, with 96% in Paper 3.",
         card="Micro, macro and the synoptic paper, for Edexcel, AQA and OCR.",
         boards="Edexcel A, AQA, OCR",
         topics=[
@@ -107,15 +106,15 @@ SUBJECTS = [
             ("Theme 3: Business behaviour and the labour market", ["Business growth and objectives", "Revenues, costs and profits", "Market structures", "The labour market"]),
             ("Theme 4: A global perspective", ["International economics", "Poverty and inequality", "Emerging and developing economies", "The financial sector and the role of the state"]),
         ],
-        topics_note="Themes shown are for Edexcel A, the specification I sat. AQA and OCR group the same ideas differently, so we follow your board's structure.",
+        topics_note="These are the Edexcel A themes, because that's the course I did. AQA and OCR cover most of the same content in a different order, so we'd follow yours.",
         structure_h="How the exams work",
         structure=[
             "Edexcel A has three papers. <b>Paper 1</b> is Markets and business behaviour (Themes 1 and 3), <b>Paper 2</b> is The national and global economy (Themes 2 and 4), and <b>Paper 3</b> is Microeconomics and macroeconomics: the synoptic paper, drawing on all four themes.",
-            "Across all of them, marks go to diagrams that are explained, chains of reasoning, quantitative skills and evaluation.",
+            "In all three you get marks for explaining your diagrams, building a chain of reasoning, using the data and evaluating.",
         ],
         lose=[
-            "Describing a point without developing it into a chain of reasoning",
-            "Evaluation that could apply to any case, rather than the context given",
+            "Making a point and not explaining the steps after it",
+            "Evaluation that would fit any question and doesn't use the context",
             "Diagrams that are drawn but not explained",
             "Data-response answers that don't use the extract",
         ],
@@ -123,11 +122,11 @@ SUBJECTS = [
         review=None,
         faq=[
             ("I'm on AQA or OCR, not Edexcel. Can you still help?",
-             "<p>Yes. Sessions are tailored to whichever board your school sits. Edexcel A is the specification I sat myself.</p>"),
+             "<p>Yes. I did Edexcel A myself, but I teach AQA and OCR too and we'd use your board's papers.</p>"),
             ("What is Paper 3?",
-             "<p>On Edexcel A, Paper 3 is the synoptic paper, bringing together micro and macro across all four themes.</p>"),
+             "<p>It's the synoptic paper on Edexcel A, so it mixes micro and macro from all four themes.</p>"),
             ("Do I need to be good at maths for Economics?",
-             "<p>Some. Quantitative skills such as elasticity, the multiplier and real versus nominal figures are assessed across the papers, so we practise them as they come up.</p>"),
+             "<p>You need some. Things like elasticity, the multiplier and real vs nominal come up in the exams, so we practise them as we go.</p>"),
         ],
     ),
     dict(
@@ -135,7 +134,7 @@ SUBJECTS = [
         title="A-level Philosophy Tutor, Online from Bath",
         desc="One-to-one A-level Philosophy tutoring online for AQA. A* with 196/200 across both papers. Epistemology, ethics and metaphysics. £35/hour, from Bath.",
         h1="A-level Philosophy tutoring",
-        lede="Epistemology, moral philosophy, and the metaphysics of God and of mind. I took AQA Philosophy myself and got an A*, with 196/200 across the two papers.",
+        lede="I did AQA Philosophy and got an A*, with 196/200 across the two papers. I teach all four parts of the course.",
         card="Epistemology, ethics and metaphysics, for AQA.",
         boards="AQA",
         topics=[
@@ -147,31 +146,31 @@ SUBJECTS = [
         structure_h="How the exams work",
         structure=[
             "AQA A-level Philosophy is examined in two papers, each 3 hours and worth 100 marks. Paper 1 covers Epistemology and Moral philosophy; Paper 2 covers the Metaphysics of God and the Metaphysics of mind.",
-            "With that much writing time, a big part of doing well is building a clear argument and weighing it up, rather than listing everything you know.",
+            "For the longer essays you need to pick a side and argue for it. Writing down everything you know won't get you the top marks.",
         ],
         lose=[
             "Listing arguments instead of evaluating them",
             "Skipping the strongest objections and the replies to them",
-            "Lopsided answers: all knowledge, very little judgement",
+            "Lots of knowledge but not much judgement",
             "Running short of time across a three-hour paper",
         ],
         results=[("A*", "A-level Philosophy"), ("196/200", "AQA, across both papers")],
         review=None,
         faq=[
             ("Which specification do you teach?",
-             "<p>AQA A-level Philosophy, the specification I sat myself.</p>"),
+             "<p>AQA, which is the one I did.</p>"),
             ("What makes a strong Philosophy essay?",
-             "<p>Broadly: a clear line of argument, precise use of the arguments and key terms, real engagement with objections, and a reasoned judgement at the end.</p>"),
+             "<p>You say what you're arguing at the start and stick to it. You get the arguments exactly right, deal with the strongest objections, and finish with a judgement that follows from what you've written.</p>"),
             ("Do I need to have studied Philosophy before?",
-             "<p>No. If you're at A-level, we start from what you've covered in school and build from there.</p>"),
+             "<p>No, most people haven't before A-level. We start from what you've done in school so far.</p>"),
         ],
     ),
     dict(
         slug="gcse-maths", name="GCSE Maths", level="GCSE", tier="G",
         title="GCSE Maths Tutor, Online from Bath",
-        desc="One-to-one GCSE Maths tutoring online, Foundation and Higher, for AQA, Edexcel and OCR. Tailored to your target grade. £32/hour, from Bath.",
+        desc="One-to-one GCSE Maths tutoring online, Foundation and Higher, for AQA, Edexcel and OCR. £32/hour, from Bath.",
         h1="GCSE Maths tutoring",
-        lede="Foundation and Higher tier, taught to your exam board and target grade, from number and algebra to geometry and statistics. I sat my GCSEs recently, with 8s and 9s in 10 subjects, so the current papers are familiar to me.",
+        lede="Foundation and Higher, for whichever exam board your school does. I got 8s and 9s in my 10 GCSEs and I know the current papers well.",
         card="Foundation and Higher tier: number, algebra, geometry and statistics.",
         boards="AQA, Edexcel, OCR",
         topics=[
@@ -181,21 +180,21 @@ SUBJECTS = [
         ],
         structure_h="How the exams work",
         structure=[
-            "GCSE Maths is examined in three papers, including a non-calculator paper, at one of two tiers: <b>Foundation</b> (grades 1 to 5) or <b>Higher</b> (grades 4 to 9). Your school decides the tier, and sessions follow it.",
+            "GCSE Maths is examined in three papers, including a non-calculator paper, at one of two tiers: <b>Foundation</b> (grades 1 to 5) or <b>Higher</b> (grades 4 to 9). Your school decides which one you sit.",
         ],
         lose=[
-            "Not showing working, so a wrong answer loses the method marks it could have earned",
+            "Not showing working. You can get method marks even if the final answer is wrong",
             "Algebra: rearranging formulae and expanding brackets",
             "Ratio and proportion problems set in context",
-            "Unfamiliar multi-step problems where the first step isn't obvious",
+            "Long problems where it's not obvious how to start",
         ],
         results=[("8s &amp; 9s", "across 10 GCSEs")],
         review="claire",
         faq=[
             ("Foundation or Higher tier?",
-             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, we can talk it through on the free initial call.</p>"),
+             "<p>I teach both. The school decides which one your child sits, but if you're not sure it's the right one we can talk about it on the free call.</p>"),
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
+             "<p>Mostly AQA, Edexcel and OCR. If your school does a different one, just ask.</p>"),
             ("My child is in Year 7 to 9. Can you help?",
              "<p>Yes, see <a href=\"ks3-maths-science.html\">KS3 Maths &amp; Science</a>, at the same rates as GCSE.</p>"),
         ],
@@ -205,7 +204,7 @@ SUBJECTS = [
         title="GCSE Science Tutor, Combined & Triple",
         desc="One-to-one GCSE Combined and Triple Science tutoring online: Biology, Chemistry and Physics for AQA, Edexcel and OCR. £32/hour, from Bath.",
         h1="GCSE Combined &amp; Triple Science tutoring",
-        lede="Biology, Chemistry and Physics, taught to your exam board, whether you're sitting Combined or Triple Science. I sat my GCSEs recently, with 8s and 9s in 10 subjects, so the current specifications are familiar to me.",
+        lede="Biology, Chemistry and Physics, for Combined or Triple. I got 8s and 9s in my 10 GCSEs and I know the current courses well.",
         card="Combined and Triple: Biology, Chemistry and Physics.",
         boards="AQA, Edexcel, OCR",
         topics=[
@@ -215,7 +214,7 @@ SUBJECTS = [
         ],
         structure_h="Combined or Triple?",
         structure=[
-            "<b>Combined Science</b> is worth two GCSEs and covers a core of Biology, Chemistry and Physics. <b>Triple Science</b> (separate Biology, Chemistry and Physics) is three GCSEs with more content. Combined is typically examined in six papers; Triple in two per science. Your school decides which one a student sits, and I teach both.",
+            "<b>Combined Science</b> is worth two GCSEs and covers a core of Biology, Chemistry and Physics. <b>Triple Science</b> (separate Biology, Chemistry and Physics) is three GCSEs with more content. Combined is typically examined in six papers; Triple in two per science. The school decides which one your child does. I teach both.",
         ],
         lose=[
             "Rearranging equations and keeping track of units in Physics calculations",
@@ -227,11 +226,11 @@ SUBJECTS = [
         review="claire",
         faq=[
             ("Combined or Triple Science?",
-             "<p>Your school enters each student for one or the other. Combined Science is two GCSEs; Triple Science is three separate GCSEs. Sessions follow whichever your child is sitting.</p>"),
+             "<p>Your school enters each student for one or the other. Combined Science is two GCSEs; Triple Science is three separate GCSEs. I teach both.</p>"),
             ("Are the required practicals part of the exam?",
-             "<p>Yes. Questions on the required practicals appear in the written papers, so method, variables and evaluation are all worth practising.</p>"),
+             "<p>Yes. There are questions on them in the written papers, so it's worth knowing the method and the variables for each one.</p>"),
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
+             "<p>Mostly AQA, Edexcel and OCR. If your school does a different one, just ask.</p>"),
         ],
     ),
     dict(
@@ -239,7 +238,7 @@ SUBJECTS = [
         title="GCSE Business Studies Tutor, Online",
         desc="One-to-one GCSE Business (Business Studies) tutoring online for AQA, Edexcel and OCR. Marketing, finance, operations and exam technique. £32/hour, from Bath.",
         h1="GCSE Business tutoring",
-        lede="GCSE Business, often called Business Studies: marketing, finance, operations and the exam technique that helps turn knowledge into marks. One student I tutored went from a grade 3 to a grade 8.",
+        lede="GCSE Business, often called Business Studies: marketing, finance, operations and people. One student I tutored went from a grade 3 to a grade 8.",
         card="Marketing, finance, operations and exam technique.",
         boards="AQA, Edexcel, OCR",
         topics=[
@@ -249,32 +248,33 @@ SUBJECTS = [
         ],
         structure_h="How the exams work",
         structure=[
-            "GCSE Business is examined in two written papers, mixing short answers, calculations and longer questions set around a business case study. The longer questions reward applying your knowledge to the business in front of you and reaching a justified conclusion.",
+            "GCSE Business is examined in two written papers, mixing short answers, calculations and longer questions set around a business case study. In the longer questions you have to write about the business you've been given, and finish with a decision you can back up.",
         ],
         lose=[
-            "Describing a concept instead of applying it to the business in the question",
-            "Extended answers that never reach a justified recommendation",
+            "Writing about the topic in general and not the business in the question",
+            "Long answers that never get to a decision",
             "Finance calculations: break-even, margins and cash flow",
-            "Imprecise definitions of key terms",
+            "Vague definitions",
         ],
+        results_h="My own results", results_p="These are from my own GCSEs, which I did recently.",
         results=[("8s &amp; 9s", "across 10 GCSEs")],
         review="sarah",
         faq=[
             ("Which exam boards do you teach?",
-             "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
+             "<p>Mostly AQA, Edexcel and OCR. If your school does a different one, just ask.</p>"),
             ("Is there much maths in GCSE Business?",
-             "<p>A little. Finance questions use break-even, profit margins and cash flow, usually in a business case-study setting.</p>"),
+             "<p>A bit. You'll need break-even, profit margins and cash flow.</p>"),
             ("My child has written Business off. Is it too late?",
-             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Message me on WhatsApp to arrange a free initial call, and we can talk through where your child is now.</p>"),
+             "<p>It depends how long there is until the exam, but I've had a student go from a 3 to an 8. Message me and tell me where they're at.</p>"),
         ],
     ),
     dict(
         slug="ks3-maths-science", name="KS3 Maths & Science", level="KS3", tier="G", suffix=" (Years 7 to 9)",
         title="KS3 Maths & Science Tutor, Years 7-9",
-        desc="One-to-one KS3 Maths and Science tutoring online for Years 7 to 9, tailored to what's covered in school. £32/hour, from Bath.",
+        desc="One-to-one KS3 Maths and Science tutoring online for Years 7 to 9, based on what they're doing in school. £32/hour, from Bath.",
         h1="KS3 Maths &amp; Science tutoring",
-        lede="Years 7 to 9 Maths and Science, tailored to what the student is covering in school. A confident start can make the step up to GCSE feel smaller.",
-        card="Years 7 to 9 Maths and Science, tailored to what's covered in school.",
+        lede="Maths and Science for Years 7 to 9, based on what they're doing in school. GCSE is a lot easier if this part is solid.",
+        card="Years 7 to 9 Maths and Science, based on what they're doing in school.",
         boards="School curriculum",
         boards_label="Follows",
         topics=[
@@ -283,18 +283,18 @@ SUBJECTS = [
         ],
         structure_h="Why start at KS3",
         structure=[
-            "In many schools, GCSE content starts to appear in Year 9. Solid foundations in Years 7 and 8, especially in algebra, fractions and ratio, can make GCSE Maths and Science less of a jump.",
+            "A lot of schools start GCSE content in Year 9. If algebra, fractions and ratio aren't sorted by then, GCSE Maths and Science are both harder than they need to be.",
         ],
         lose=[
-            "Fractions, decimals and percentages that were never quite secure",
-            "Algebra introduced before the number work underneath it is solid",
-            "Science vocabulary that gets muddled as topics pile up",
+            "Fractions, decimals and percentages that never properly clicked",
+            "Starting algebra before the number work is solid",
+            "Mixing up the key words in Science",
         ],
         lose_h="Where gaps often start",
-        topics_intro="Sessions follow what the student is covering in school. These are the main areas.",
+        topics_intro="We go along with what they're doing in school. These are the main topics.",
         structure_kicker="Why KS3", lose_kicker="Common gaps",
         results_h="Building towards GCSE",
-        results_p="I sat my GCSEs recently, so I have a clear picture of what KS3 work leads into.",
+        results_p="I did my GCSEs recently, so I know which bits of KS3 matter most later.",
         results=[("8s &amp; 9s", "across 10 GCSEs")],
         review=None,
         faq=[
@@ -303,7 +303,7 @@ SUBJECTS = [
             ("Is it the same price as GCSE?",
              "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five sessions.</p>"),
             ("Do you follow the school curriculum?",
-             "<p>Sessions are tailored to what the student is covering in school.</p>"),
+             "<p>Yes, we go along with whatever they're doing in class.</p>"),
         ],
     ),
     dict(
@@ -312,7 +312,7 @@ SUBJECTS = [
         title="11+ & 13+ Maths Tutor, Online from Bath",
         desc="One-to-one Maths tutoring online for 11+ and 13+ entrance exams: private school papers, the ISEB Pre-Test and grammar school 11+. £32/hour, from Bath.",
         h1="11+ &amp; 13+ entrance exam Maths tutoring",
-        lede="One-to-one Maths preparation for private school 11+ papers, the ISEB Pre&#8209;Test, grammar school 11+ and 13+ entrance. We work on secure core arithmetic first, then on the problem solving and speed these papers need.",
+        lede="Maths for private school 11+, grammar school 11+, the ISEB Pre&#8209;Test and 13+. We get the arithmetic solid first, then work on word problems and speed.",
         card="Maths for private school 11+, the ISEB Pre&#8209;Test, grammar school 11+ (Years 5 and 6) and 13+ entrance (up to Year 8).",
         boards="Private &amp; grammar 11+, 13+, ISEB&nbsp;Pre&#8209;Test",
         boards_label="Exams",
@@ -321,29 +321,29 @@ SUBJECTS = [
             ("Problem solving and algebra", ["Multi-step word problems", "Ratio and proportion", "Sequences, simple equations and formulae", "Reasoning and logic questions"]),
             ("Geometry, measures and data", ["Area, perimeter and volume", "Angles, shapes and coordinates", "Units, time and money", "Tables, charts and averages"]),
         ],
-        topics_intro="Sessions follow the exams your child is sitting and the dates they're sitting them. These are the main areas of entrance exam Maths.",
+        topics_intro="It depends which schools you're applying to and when the exams are. These are the main topics.",
         structure_kicker="The exams", structure_h="How entrance exams work",
         structure=[
             "Formats vary from school to school. Many independent schools set their own papers, some use the <b>ISEB Common Pre&#8209;Test</b> (taken online, usually in Year 6 or 7, and it adapts to the student's answers), and grammar school 11+ tests are set by providers such as GL Assessment. <b>13+ entrance</b> papers, such as Common Entrance, are usually sat in Year 8.",
-            "Most entrance tests include English and reasoning as well as Maths. My sessions cover the Maths, planned around the dates and formats of the schools you're applying to.",
+            "Most entrance tests have English and reasoning too. I only teach the Maths.",
         ],
         lose=[
             "Rushing, and arithmetic slips under time pressure",
             "Word problems where the maths is hidden in the wording",
-            "Topics a little beyond what's been covered in school so far",
+            "Topics they haven't done at school yet",
             "Not checking answers, or spending too long on one question",
         ],
         results=[("8s &amp; 9s", "across 10 GCSEs"), ("A*A*A", "at A-level")],
         results_h="My own results",
-        results_p="Sessions are one-to-one and paced to your child, planned around the exams they're sitting.",
+        results_p="These are my own GCSE and A-level results.",
         review=None,
         faq=[
             ("Do you cover English and reasoning too?",
-             "<p>No, I teach the Maths. Most entrance tests also include English and verbal or non-verbal reasoning, so plan for those separately.</p>"),
+             "<p>No, just the Maths. You'd need to sort English and reasoning separately.</p>"),
             ("When should we start?",
              "<p>Many families start in Year 5, a year before the 11+. I take students in Years 5 and 6 for the 11+, and up to Year 8 for 13+ entrance.</p>"),
             ("Which exams do you prepare for?",
-             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to when you message, and we'll plan around their exams.</p>"),
+             "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to when you message.</p>"),
             ("Is it the same price as GCSE?",
              "<p>Yes: &pound;32 per hour, or &pound;160 for a block of five sessions.</p>"),
         ],
@@ -386,8 +386,7 @@ def a(href, text, cls="", ext=False):
     return f'<a{c} href="{href}"{extra}>{text}{sr}</a>'
 
 
-CALL_NOTE = ("This opens WhatsApp, so we can agree a time for a free initial call. "
-             "No payment and no obligation.")
+CALL_NOTE = "This opens WhatsApp. Send me a message and we'll find a time to talk."
 
 
 def wa_btn(text="Arrange a free call on WhatsApp", cls="btn btn-primary"):
@@ -439,10 +438,10 @@ def tier_html(key):
     items = "".join(f'<li>{a(s["slug"] + ".html", s["name"].replace("&", "&amp;") + s.get("suffix", ""))}</li>' for s in subs)
     return (f'<div class="tier"><h3 class="tier-label">{t["label"].replace("&", "&amp;")}</h3>'
             f'<p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>'
-            f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
+            f'<p class="tier-per">&pound;{t["rate"]} an hour, paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. We agree a weekly time, and I set up all five sessions. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
+            f'<p class="tier-help">You pay through Stripe and I sort out all five sessions. You can change your mind within 14 days. See the {a("terms.html", "terms")}.</p>'
             f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
 
@@ -468,7 +467,7 @@ MY_RESULTS = [
 ]
 
 
-def cta_band(h="Start with a free initial call", p="Message me on WhatsApp and we'll agree a time to talk. On the call, we'll talk through the subject and what's needed. I'll tell you whether I'm the right tutor, and explain how booking works.", id_=None):
+def cta_band(h="Have a free call first", p="Message me on WhatsApp and we'll find a time. Tell me what's going wrong and I'll be honest about whether I can help.", id_=None):
     sid = f' id="{id_}"' if id_ else ""
     return (f'<section class="cta-band"{sid}><div class="wrap cta-grid"><div><h2>{h}</h2><p>{p}</p></div>'
             f'<div class="cta-actions">{wa_btn(cls="btn btn-light")}'
@@ -665,21 +664,21 @@ SEASON_JS = """<script>
 def build_home():
     faqs = [
         ("Which exam boards do you cover?",
-         "<p>Content is tailored to whichever exam board the student's school uses (AQA, Edexcel, OCR and others, depending on the subject) for GCSE Maths, Combined Science, Triple Science, Business, and A-level Maths, Economics and Philosophy. Each subject page lists what's covered.</p>"),
+         "<p>AQA, Edexcel and OCR for most subjects, and AQA for Philosophy. The subject pages say which ones. If your school does something else, ask me.</p>"),
         ("What grades did you get?",
-         "<p>A* in Economics and A* in Philosophy, and an A in Maths, including 196/200 across the AQA Philosophy papers and 96% in Paper 3 of Edexcel A Economics. At GCSE, grades 8 and 9 across 10 subjects. I sat all of these recently, so the specs and mark schemes I teach from are the current ones.</p>"),
+         "<p>A* in Economics, A* in Philosophy and an A in Maths. I got 196/200 in Philosophy and 96% in Economics Paper 3. At GCSE I got 8s and 9s in 10 subjects.</p>"),
         ("Do you tutor students younger than GCSE?",
-         "<p>Yes. <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, tailored to what the student's covering in school, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+ entrance exams</a>, from Year 5. Both are at the same rates as GCSE.</p>"),
+         "<p>Yes. I do <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+</a> from Year 5. It's the same price as GCSE.</p>"),
         ("Are sessions online or in person?",
-         "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
+         "<p>Online only, on Microsoft Teams.</p>"),
         ("What is the WhatsApp button for?",
-         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. If you'd like to go ahead after that, we agree a weekly time, you pay for a block online, and I set up all five sessions.</p>"),
+         "<p>To sort out a free call. Send me a message and we'll find a time.</p>"),
         ("What happens on the initial call?",
-         "<p>We talk through the subject, the exam board, the target grade and where your child is now. I'll tell you whether I'm the right tutor and explain how booking works. It's free, and there's no obligation to continue.</p>"),
+         "<p>You tell me the subject, the exam board, how it's going and what grade you're after. I'll tell you honestly if I can help. If you want to carry on, we pick a weekly time.</p>"),
         ("How long is each session?",
-         "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
+         "<p>An hour, usually once a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
-         "<p>Blocks of five are paid upfront, before the sessions begin. Cancel before a block starts for a full refund. Once a block is underway, any sessions not yet taken are refunded; sessions already taken are not. To move a session, give me at least 24 hours' notice, otherwise it counts as taken. Full details are on the <a href=\"pricing.html\">pricing page</a>.</p>"),
+         "<p>You pay for five sessions upfront. If you cancel before they start you get it all back, and if you stop partway I refund the ones you haven't had. If you need to move a session, tell me at least 24 hours before, otherwise it counts as one of the five. There's more on the <a href=\"pricing.html\">pricing page</a>.</p>"),
     ]
 
     body = f'''
@@ -688,12 +687,12 @@ def build_home():
     <div class="hero-copy">
       <div class="hero-id"><strong>Ali Aljawabra</strong><span>GCSE, A-level &amp; 11+ tutor</span></div>
       <p class="season-pill" data-season>{season_text(date.today().month)}</p>
-      <p class="eyebrow">GCSE, A-level &amp; 11+ tutor &middot; Based in Bath, teaching online</p>
+      <p class="eyebrow">GCSE, A-level and 11+ tutor in Bath, teaching online</p>
       <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
-      <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
+      <p class="lede">I'm Ali. I'm based in Bath and I teach online. I got <strong>8s and 9s in my 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, on the same courses students are doing now. This is my second year of tutoring, and I start at Durham in 2027.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
-      <ul class="ticks"><li><a href="#reviews">Grade 3 to grade 8 in GCSE Business</a></li><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
+      <ul class="ticks"><li><a href="#reviews">Grade 3 to grade 8 in GCSE Business</a></li><li>DBS checked</li><li>Online on Microsoft Teams</li><li>Refunds on sessions you haven't had</li></ul>
     </div>
     <div class="hero-visual">
       <figure class="portrait">{photo("(max-width: 860px) 72px, 380px", ' fetchpriority="high"')}</figure>
@@ -715,7 +714,7 @@ def build_home():
     <div class="proof-copy">
       <p class="kicker">for the record</p>
       <h2>My own exam results</h2>
-      <p class="section-sub">I sat these exams recently, so the specifications and mark schemes I teach from are the current ones, and I remember what it's like to prepare for them.</p>
+      <p class="section-sub">I did these recently, so I remember what revising for them was actually like.</p>
       <p><a class="link-arrow" href="about.html">More about me</a></p>
     </div>
     {slip_html(MY_RESULTS)}
@@ -726,7 +725,7 @@ def build_home():
   <div class="wrap">
     <div class="section-head split">
       <div><p class="kicker">pick a subject</p><h2>What I teach</h2></div>
-      <p class="section-sub">One-to-one, tailored to the student's exam board and target grade. Each subject page covers the topics, how the exams work and the price.</p>
+      <p class="section-sub">It's all one-to-one. Click a subject to see the topics and how the exams work.</p>
     </div>
     {subject_index()}
   </div>
@@ -736,7 +735,7 @@ def build_home():
   <div class="wrap">
     <div class="section-head split">
       <div><p class="kicker">clear prices</p><h2>Prices, in blocks of five</h2></div>
-      <p class="section-sub">Weekly one-hour sessions, booked five at a time for a steady routine. <strong>If you stop partway through, any sessions you haven't had yet are refunded.</strong></p>
+      <p class="section-sub">Sessions are an hour, usually once a week, and you pay for five at a time. <strong>If you stop early, I refund the ones you haven't had.</strong></p>
     </div>
     <div class="tiers">{tier_html("A")}{tier_html("G")}</div>
     <p class="fine">Cancel before a block starts for a full refund. {a("pricing.html", "How blocks, payment and refunds work", "link-arrow")}</p>
@@ -747,9 +746,9 @@ def build_home():
   <div class="wrap">
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we'll talk through the subject, exam board and target grade. Parents or A-level students can get in touch. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time, then pay</h3><p>If you'd like to go ahead, we agree a weekly time that suits you. You pay for a block of five online, and I set up all five sessions.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. I'll email you an invite with the Teams link before your first session.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp and we'll find a time. Tell me the subject, the exam board if you know it, and how it's going. A-level students can message me themselves.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time, then pay</h3><p>If you want to go ahead, we pick a time that works each week. You pay for five sessions online and I put them in the calendar.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>I'll email you an invite with the link before the first one.</p></li>
     </ol>
   </div>
 </section>
@@ -759,7 +758,7 @@ def build_home():
     <div class="faq-aside">
       <p class="kicker">good questions</p>
       <h2>Questions parents ask</h2>
-      <p class="section-sub">Not answered here? Ask me on a free initial call. Message me on WhatsApp to arrange one.</p>
+      <p class="section-sub">If yours isn't here, just message me.</p>
       <p>{a(wa_url(), "Arrange a free call on WhatsApp", "btn btn-ghost", ext=True)}</p>
     </div>
     <div class="faq-list">{"".join(faq_item(q, ans) for q, ans in faqs)}</div>
@@ -801,7 +800,7 @@ def build_subject(s):
     lose = "".join(f"<li>{x}</li>" for x in s["lose"])
     lose_h = s.get("lose_h", "Where marks are often lost")
     results_box = slip_html([(lbl, "", num, "", False) for num, lbl in s["results"]], simple=True)
-    results_h = s.get("results_h", "Taught by someone who sat the papers")
+    results_h = s.get("results_h", "I did these exams too")
     results_p = s.get("results_p", HONEST_RECENT)
     if s["review"]:
         results_section = (f'<section class="section alt"><div class="wrap"><div class="two-col">'
@@ -836,7 +835,7 @@ def build_subject(s):
       <p class="lede">{s["lede"]}</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
-      <ul class="ticks"><li>Online via Microsoft Teams</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
+      <ul class="ticks"><li>Online on Microsoft Teams</li><li>DBS checked</li><li>Refunds on sessions you haven't had</li></ul>
     </div>
     <aside class="glance" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl>{glance}</dl></aside>
   </div>
@@ -844,7 +843,7 @@ def build_subject(s):
 
 <section class="section alt" id="topics">
   <div class="wrap">
-    <div class="section-head"><p class="kicker">Topics</p><h2>What we'll cover</h2><p class="section-sub">{s.get("topics_intro", "Sessions follow your exam board's specification and your target grade. These are the main areas.")}</p></div>
+    <div class="section-head"><p class="kicker">Topics</p><h2>What we'll cover</h2><p class="section-sub">{s.get("topics_intro", "We follow your exam board and spend longest on whatever you find hardest. These are the main topics.")}</p></div>
     <div class="topics{' n4' if len(s['topics']) == 4 else ''}">{topics}</div>{topics_note}
   </div>
 </section>
@@ -864,7 +863,7 @@ def build_subject(s):
       <div>
         <p class="kicker">Rates</p>
         <p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>
-        <p class="pricebar-sub">&pound;{t["rate"]} an hour. The block is paid upfront, and if you stop partway through, any sessions you haven't had yet are refunded. {a("pricing.html", "How blocks and refunds work", "text-link")}</p>
+        <p class="pricebar-sub">&pound;{t["rate"]} an hour. You pay for all five upfront. If you stop early, I refund the ones you haven't had. {a("pricing.html", "How blocks and refunds work", "text-link")}</p>
       </div>
       <div class="actions">{wa_btn()}{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}</div>
     </div>
@@ -909,8 +908,8 @@ def build_pricing():
 <section class="page-hero">
   <div class="wrap">
     <p class="kicker">Rates</p>
-    <h1>Pricing, in blocks of five</h1>
-    <p class="lede">Sessions are booked in blocks of five for steadier weekly progress, rather than one-off lessons. Each session is one hour. If you stop partway through a block, any sessions you haven't had yet are refunded.</p>
+    <h1>Pricing</h1>
+    <p class="lede">Sessions are an hour and you pay for five at a time. If you stop early, I refund the ones you haven't had.</p>
   </div>
 </section>
 
@@ -935,9 +934,9 @@ def build_pricing():
   <div class="wrap">
     <div class="section-head"><p class="kicker">How it works</p><h2>From first call to first session</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we talk through what's needed and I explain how booking works. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time and pay</h3><p>If it's a good fit, we agree a weekly time and you pay for a block of five online, before the sessions begin.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">3</span><h3>I set up your sessions</h3><p>I email you an invite for all five sessions, at the same day and time each week, with the Microsoft Teams link. There are no booking forms to fill in.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp and we'll find a time to talk.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Agree a time and pay</h3><p>If you want to go ahead, we pick a weekly time and you pay for five sessions online.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">3</span><h3>I set up your sessions</h3><p>I email you an invite for all five with the Teams link. You don't need to book anything.</p></li>
     </ol>
   </div>
 </section>
@@ -951,13 +950,13 @@ def build_pricing():
       <div class="row"><dt>14 days to change your mind</dt><dd>You can cancel within 14 days of paying for any reason. If you've already had sessions in that time, you only pay for those. {a("terms.html#cancel", "How to cancel", "text-link")}</dd></div>
       <div class="row"><dt>Cancelling before a block starts</dt><dd>Cancel before a block starts for a full refund.</dd></div>
       <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already taken are not, including any missed without 24 hours' notice.</dd></div>
-      <div class="row"><dt>After the initial call</dt><dd>The call is free and there's no obligation. You only pay for a block if it's a good fit.</dd></div>
+      <div class="row"><dt>After the initial call</dt><dd>The call is free. You only pay if you want to go ahead.</dd></div>
     </dl>
     <p style="margin-top:20px">{a("terms.html", "Read the full terms", "text-link")}</p>
   </div>
 </section>
 
-{cta_band("Questions before you pay?", "Ask me on a free initial call. Message me on WhatsApp and we'll agree a time to talk.")}'''
+{cta_band("Questions before you pay?", "Message me on WhatsApp and ask.")}'''
     page("pricing.html", "Pricing: Blocks of Five from £160 · Ali Tutors",
          "Tutoring rates from Ali Tutors: £35/hour for A-level and £32/hour for GCSE, KS3 and 11+, booked in blocks of five one-hour sessions. Sessions not yet taken are refunded.",
          body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Pricing", f"{SITE}/pricing.html")])])
@@ -971,7 +970,7 @@ def build_about():
     <div>
       <p class="kicker">About</p>
       <h1>Hi, I'm Ali</h1>
-      <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Microsoft Teams.</p>
+      <p class="lede">I'm Ali Aljawabra. I'm based in Bath and this is my second year of tutoring. I start at Durham in 2027.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
     </div>
@@ -983,11 +982,11 @@ def build_about():
   <div class="wrap two-col">
     <div>
       <p class="kicker">Background</p>
-      <h2>A tutor who sat these exams recently</h2>
+      <h2>What I teach</h2>
     </div>
     <div class="prose">
-      <p>I sat these papers recently, so the specifications and mark schemes I teach from are the current ones.</p>
-      <p>Sessions are one-to-one and tailored to the student's exam board and target grade.</p>
+      <p>I teach GCSE, A-level, KS3 and 11+ students, one-to-one on Microsoft Teams.</p>
+      <p>I did my own GCSEs and A-levels recently, and the courses are still the same. We use past papers from your exam board.</p>
     </div>
   </div>
 </section>
@@ -995,7 +994,7 @@ def build_about():
 <section class="section">
   <div class="wrap">
     <div class="proof-grid">
-      <div><p class="kicker">Results</p><h2>My own grades</h2><p class="section-sub">Sat recently, so the specifications and mark schemes I teach from are the current ones.</p></div>
+      <div><p class="kicker">Results</p><h2>My own grades</h2><p class="section-sub">From my GCSEs and A-levels.</p></div>
       {slip_html(MY_RESULTS)}
     </div>
   </div>
@@ -1009,10 +1008,10 @@ def build_about():
     </div>
     <ul class="check-list">
       <li>DBS checked</li>
-      <li>Online via Microsoft Teams, no travel time</li>
-      <li>A free initial call, arranged on WhatsApp, before you commit to anything</li>
-      <li>Blocks of five weekly one-hour sessions. Stop partway through and any sessions you haven't had yet are refunded</li>
-      <li>Tutoring online across the UK, from Bath</li>
+      <li>Online on Microsoft Teams</li>
+      <li>A free call before you pay for anything</li>
+      <li>One hour a week, paid for five at a time. If you stop early, I refund the ones you haven't had</li>
+      <li>I teach students anywhere in the UK</li>
     </ul>
   </div>
 </section>
@@ -1034,14 +1033,10 @@ def build_thanks():
 <section class="page-simple thanks">
   <div class="narrow">
     <span class="badge">Payment received</span>
-    <h1>Thank you. I'll take it from here</h1>
-    <p>Your block is paid. There are no forms to fill in: I set up all five sessions for you, at the same day and time each week.</p>
-    <ol class="steps-list">
-      <li><b>Agreed a weekly time with me already?</b> You don't need to do anything.</li>
-      <li><b>Not agreed a time yet?</b> Message me on WhatsApp with the student's name and the days and times that suit you.</li>
-      <li>I'll email you an invite for all five sessions, with the Microsoft Teams link to join.</li>
-    </ol>
-    <p>{a(wa_url("Hi Ali, I've paid for a block of five. The student's name is ... and these days and times suit us: ..."), "Message me your times on WhatsApp", "btn btn-primary", ext=True)}</p>
+    <h1>Thanks, that's all paid</h1>
+    <p>If we've already agreed a time, you don't need to do anything else. I'll email you an invite for all five sessions with the Teams link.</p>
+    <p>If we haven't, send me the student's name and which days and times work for you, and I'll sort it.</p>
+    <p>{a(wa_url("Hi Ali, I've paid for a block of five. Student's name: \nTimes that work for us: "), "Send me your times on WhatsApp", "btn btn-primary", ext=True)}</p>
     <div class="note">
       Not on WhatsApp? Call {a("tel:" + PHONE_TEL, PHONE, "text-link")} or email {a("mailto:" + EMAIL, EMAIL, "text-link")}.
     </div>

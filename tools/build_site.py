@@ -177,15 +177,15 @@ SUBJECTS = [
         boards="AQA, Edexcel, OCR",
         topics=[
             ("Number and algebra", ["Fractions, percentages and standard form", "Expressions, equations and formulae", "Graphs and sequences", "Quadratics and simultaneous equations"]),
-            ("Ratio, proportion and geometry", ["Ratio and proportion", "Compound measures and rates of change", "Angles, area and volume", "Trigonometry and Pythagoras", "Transformations and vectors (Higher)"]),
-            ("Probability and statistics", ["Probability, including tree diagrams", "Averages and spread", "Charts and graphs", "Sampling and cumulative frequency (Higher)"]),
+            ("Ratio, proportion and geometry", ["Ratio and proportion", "Compound measures and rates of change", "Angles, area and volume", "Trigonometry and Pythagoras", "Transformations and vectors"]),
+            ("Probability and statistics", ["Probability, including tree diagrams", "Averages and spread", "Charts and graphs", "Sampling", "Cumulative frequency and histograms (Higher)"]),
         ],
         structure_h="How the exams work",
         structure=[
             "GCSE Maths is examined in three papers, including a non-calculator paper, at one of two tiers: <b>Foundation</b> (grades 1 to 5) or <b>Higher</b> (grades 4 to 9). Your school decides the tier, and sessions follow it.",
         ],
         lose=[
-            "Not showing working, so method marks are lost even when the answer is wrong",
+            "Not showing working, so a wrong answer loses the method marks it could have earned",
             "Algebra: rearranging formulae and expanding brackets",
             "Ratio and proportion problems set in context",
             "Unfamiliar multi-step problems where the first step isn't obvious",
@@ -236,11 +236,11 @@ SUBJECTS = [
         ],
     ),
     dict(
-        slug="gcse-business-studies", name="GCSE Business Studies", level="GCSE", tier="G",
-        title="GCSE Business Studies Tutor, Online from Bath",
-        desc="One-to-one GCSE Business Studies tutoring online. Marketing, finance, operations and exam technique. £32/hour, from Bath.",
-        h1="GCSE Business Studies tutoring",
-        lede="Marketing, finance, operations and the exam technique that helps turn knowledge into marks. One student I tutored went from a grade 3 to a grade 8.",
+        slug="gcse-business-studies", name="GCSE Business", level="GCSE", tier="G",
+        title="GCSE Business Studies Tutor, Online",
+        desc="One-to-one GCSE Business (Business Studies) tutoring online for AQA, Edexcel and OCR. Marketing, finance, operations and exam technique. £32/hour, from Bath.",
+        h1="GCSE Business tutoring",
+        lede="GCSE Business, often called Business Studies: marketing, finance, operations and the exam technique that helps turn knowledge into marks. One student I tutored went from a grade 3 to a grade 8.",
         card="Marketing, finance, operations and exam technique.",
         boards="AQA, Edexcel, OCR",
         topics=[
@@ -250,7 +250,7 @@ SUBJECTS = [
         ],
         structure_h="How the exams work",
         structure=[
-            "GCSE Business Studies is examined in two written papers, mixing short answers, calculations and longer questions set around a business case study. The longer questions reward applying your knowledge to the business in front of you and reaching a justified conclusion.",
+            "GCSE Business is examined in two written papers, mixing short answers, calculations and longer questions set around a business case study. The longer questions reward applying your knowledge to the business in front of you and reaching a justified conclusion.",
         ],
         lose=[
             "Describing a concept instead of applying it to the business in the question",
@@ -263,9 +263,9 @@ SUBJECTS = [
         faq=[
             ("Which exam boards do you teach?",
              "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
-            ("Is there much maths in Business Studies?",
+            ("Is there much maths in GCSE Business?",
              "<p>A little. Finance questions use break-even, profit margins and cash flow, usually in a business case-study setting.</p>"),
-            ("My child has written Business Studies off. Is it too late?",
+            ("My child has written Business off. Is it too late?",
              "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Message me on WhatsApp to arrange a free initial call, and we can talk through where your child is now.</p>"),
         ],
     ),
@@ -309,12 +309,12 @@ SUBJECTS = [
     ),
     dict(
         slug="11-plus-maths", name="11+ & 13+ Entrance Maths", level="Entrance", tier="G",
-        level_label="Years 5 and 6 (11+), and 13+ entry", kicker="Entrance exams",
+        level_label="Years 5 and 6 (11+), up to Year 8 (13+)", kicker="Entrance exams",
         title="11+ & 13+ Maths Tutor, Online from Bath",
-        desc="One-to-one Maths tutoring online for 11+ and 13+ entrance exams: private school papers, the ISEB Pre-Test and grammar school 11+. Years 5 and 6, £32/hour.",
+        desc="One-to-one Maths tutoring online for 11+ and 13+ entrance exams: private school papers, the ISEB Pre-Test and grammar school 11+. £32/hour, from Bath.",
         h1="11+ &amp; 13+ entrance exam Maths tutoring",
         lede="One-to-one Maths preparation for private school 11+ papers, the ISEB Pre&#8209;Test, grammar school 11+ and 13+ entrance. We work on secure core arithmetic first, then on the problem solving and speed these papers need.",
-        card="Maths for private school 11+, the ISEB Pre&#8209;Test, grammar school 11+ and 13+ entrance. Years 5 and 6.",
+        card="Maths for private school 11+, the ISEB Pre&#8209;Test, grammar school 11+ (Years 5 and 6) and 13+ entrance (up to Year 8).",
         boards="Private &amp; grammar 11+, 13+, ISEB&nbsp;Pre&#8209;Test",
         boards_label="Exams",
         topics=[
@@ -325,7 +325,7 @@ SUBJECTS = [
         topics_intro="Sessions follow the exams your child is sitting and the dates they're sitting them. These are the main areas of entrance exam Maths.",
         structure_kicker="The exams", structure_h="How entrance exams work",
         structure=[
-            "Formats vary from school to school. Many independent schools set their own papers, some use the <b>ISEB Common Pre&#8209;Test</b> (taken online, and it adapts to the student's answers), and grammar school 11+ tests are set by providers such as GL Assessment. <b>13+ entrance</b> has its own papers, sat later.",
+            "Formats vary from school to school. Many independent schools set their own papers, some use the <b>ISEB Common Pre&#8209;Test</b> (taken online, usually in Year 6 or 7, and it adapts to the student's answers), and grammar school 11+ tests are set by providers such as GL Assessment. <b>13+ entrance</b> papers, such as Common Entrance, are usually sat in Year 8.",
             "Most entrance tests include English and reasoning as well as Maths. My sessions cover the Maths, planned around the dates and formats of the schools you're applying to.",
         ],
         lose=[
@@ -342,7 +342,7 @@ SUBJECTS = [
             ("Do you cover English and reasoning too?",
              "<p>No, I teach the Maths. Most entrance tests also include English and verbal or non-verbal reasoning, so plan for those separately.</p>"),
             ("When should we start?",
-             "<p>Many families start in Year 5, a year before the 11+. I take students in Years 5 and 6, and for 13+ entrance.</p>"),
+             "<p>Many families start in Year 5, a year before the 11+. I take students in Years 5 and 6 for the 11+, and up to Year 8 for 13+ entrance.</p>"),
             ("Which exams do you prepare for?",
              "<p>Private school 11+ papers, the ISEB Common Pre&#8209;Test, grammar school 11+ tests and 13+ entrance. Tell me which schools you're applying to when you message, and we'll plan around their exams.</p>"),
             ("Is it the same price as GCSE?",
@@ -443,7 +443,7 @@ def tier_html(key):
             f'<p class="tier-per">&pound;{t["rate"]} an hour. The block is paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
-            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying.</p>'
+            f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying. You have 14 days to change your mind: see the {a("terms.html", "terms")}.</p>'
             f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
 
@@ -644,8 +644,8 @@ def breadcrumb_ld(trail):
 # Pages
 # --------------------------------------------------------------------------
 def season_text(month):
-    """Sep to Jan: mocks. Feb to May: summer exams. Jun to Aug: next school year."""
-    if 2 <= month <= 5:
+    """Sep to Dec: mocks. Jan to May: summer exams. Jun to Aug: next school year."""
+    if 1 <= month <= 5:
         return "Now booking for the summer exams"
     if 6 <= month <= 8:
         return "Now booking for the new school year"
@@ -656,7 +656,7 @@ SEASON_JS = """<script>
 /* Keeps the hero badge in season even if the site isn't rebuilt (same rule as season_text). */
 (function () {
   var m = new Date().getMonth() + 1;
-  var text = (m >= 2 && m <= 5) ? 'Now booking for the summer exams'
+  var text = (m <= 5) ? 'Now booking for the summer exams'
     : (m >= 6 && m <= 8) ? 'Now booking for the new school year' : 'Now booking ahead of mocks';
   document.querySelectorAll('[data-season]').forEach(function (b) { b.textContent = text; });
 })();
@@ -666,7 +666,7 @@ SEASON_JS = """<script>
 def build_home():
     faqs = [
         ("Which exam boards do you cover?",
-         "<p>Content is tailored to whichever exam board the student's school uses (AQA, Edexcel, OCR and others, depending on the subject) for GCSE Maths, Combined Science, Triple Science, Business Studies, and A-level Maths, Economics and Philosophy. Each subject page lists what's covered.</p>"),
+         "<p>Content is tailored to whichever exam board the student's school uses (AQA, Edexcel, OCR and others, depending on the subject) for GCSE Maths, Combined Science, Triple Science, Business, and A-level Maths, Economics and Philosophy. Each subject page lists what's covered.</p>"),
         ("What grades did you get?",
          "<p>A* in Economics and A* in Philosophy, and an A in Maths, including 196/200 across the AQA Philosophy papers and 96% in Paper 3 of Edexcel A Economics. At GCSE, grades 8 and 9 across 10 subjects. I sat all of these recently, so the specs and mark schemes I teach from are the current ones.</p>"),
         ("Do you tutor students younger than GCSE?",
@@ -680,7 +680,7 @@ def build_home():
         ("How long is each session?",
          "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
-         "<p>Blocks of five are paid upfront, before the sessions begin. Cancel before a block starts for a full refund. Once a block is underway, any sessions not yet taken are refunded; sessions already delivered are not. Full details are on the <a href=\"pricing.html\">pricing page</a>.</p>"),
+         "<p>Blocks of five are paid upfront, before the sessions begin. Cancel before a block starts for a full refund. Once a block is underway, any sessions not yet taken are refunded; sessions already taken are not. To move a session, give me at least 24 hours' notice, otherwise it counts as taken. Full details are on the <a href=\"pricing.html\">pricing page</a>.</p>"),
     ]
 
     body = f'''
@@ -694,13 +694,20 @@ def build_home():
       <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
-      <ul class="ticks"><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
+      <ul class="ticks"><li><a href="#reviews">Grade 3 to grade 8 in GCSE Business</a></li><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <div class="hero-visual">
       <figure class="portrait">{photo("(max-width: 860px) 72px, 380px", ' fetchpriority="high"')}</figure>
       <p class="sticky" data-season>{season_text(date.today().month)}</p>
       <p class="hand-note" aria-hidden="true">that's me<svg viewBox="0 0 64 52" width="64" height="52"><path d="M56 5C42 9 24 18 15 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M8 29l7 12 11-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
     </div>
+  </div>
+</section>
+
+<section class="section alt" id="reviews">
+  <div class="wrap">
+    <div class="section-head"><p class="kicker">from parents</p><h2>What parents say</h2></div>
+    <div class="quotes">{review_html("sarah")}{review_html("claire")}</div>
   </div>
 </section>
 
@@ -713,13 +720,6 @@ def build_home():
       <p><a class="link-arrow" href="about.html">More about me</a></p>
     </div>
     {slip_html(MY_RESULTS)}
-  </div>
-</section>
-
-<section class="section alt" id="reviews">
-  <div class="wrap">
-    <div class="section-head"><p class="kicker">from parents</p><h2>What parents say</h2></div>
-    <div class="quotes">{review_html("sarah")}{review_html("claire")}</div>
   </div>
 </section>
 
@@ -948,9 +948,10 @@ def build_pricing():
     <div class="section-head"><p class="kicker">Policies</p><h2>Payment, rescheduling and refunds</h2></div>
     <dl class="policy">
       <div class="row"><dt>Payment</dt><dd>Blocks of five are paid upfront, before the sessions begin.</dd></div>
-      <div class="row"><dt>Rescheduling</dt><dd>Let me know as early as possible and we'll find another time within the same block.</dd></div>
+      <div class="row"><dt>Rescheduling</dt><dd>Give me at least 24 hours' notice and we'll move the session to another time within the same block. With less notice than that, or if the student doesn't turn up, the session counts as taken. If I ever have to cancel, we'll rearrange it or I'll refund it.</dd></div>
+      <div class="row"><dt>14 days to change your mind</dt><dd>You can cancel within 14 days of paying for any reason. If you've already had sessions in that time, you only pay for those. {a("terms.html#cancel", "How to cancel", "text-link")}</dd></div>
       <div class="row"><dt>Cancelling before a block starts</dt><dd>Cancel before a block starts for a full refund.</dd></div>
-      <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already delivered are not.</dd></div>
+      <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already taken are not, including any missed without 24 hours' notice.</dd></div>
       <div class="row"><dt>After the initial call</dt><dd>The call is free and there's no obligation. You only pay for a block if it's a good fit.</dd></div>
     </dl>
     <p style="margin-top:20px">{a("terms.html", "Read the full terms", "text-link")}</p>
@@ -1041,6 +1042,7 @@ def build_thanks():
       <li>Fill in the student's name, year group and subject each time.</li>
       <li>You'll get a confirmation email for each one, with its Microsoft Teams link.</li>
     </ol>
+    <p>You have 14 days from paying to change your mind. <b>By booking a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
     <p>{a(SESSION_CALENDAR, "Book a session time", "btn btn-primary", ext=True)}</p>
     <div class="note">
       Already know your preferred time, or the calendar doesn't have a slot that works? {a(wa_url("Hi Ali, I've paid for a block of five and need help choosing times."), "Message me on WhatsApp", "text-link", ext=True)} or call {a("tel:" + PHONE_TEL, PHONE, "text-link")}.
@@ -1068,27 +1070,41 @@ def build_privacy():
     <h2>What's collected</h2>
     <ul>
       <li><strong>Choosing your session times:</strong> your name and email address, and the student's name, year group and subject, via Microsoft Bookings. You can add a phone number, address or notes if you want to.</li>
-      <li><strong>Booking a block of sessions:</strong> your name, email, and payment details, handled entirely by Stripe (payment details are never seen or stored by Ali Tutors directly).</li>
+      <li><strong>Paying for a block of sessions:</strong> your name, email, payment details, and the student's name and subject, via Stripe. I never see or store your full card details.</li>
       <li><strong>Contacting by phone, email or WhatsApp:</strong> whatever you choose to share (name, contact details, your child's subject/exam board).</li>
     </ul>
 
     <h2>Why it's collected</h2>
     <p>Solely to arrange, schedule, and deliver tutoring sessions, and to communicate with you about bookings, payments, and rescheduling. Nothing collected here is used for advertising or sold to third parties.</p>
 
+    <h2>The legal basis for using it</h2>
+    <ul>
+      <li><strong>Contract:</strong> to arrange and teach the sessions you've paid for, or to answer you before you book.</li>
+      <li><strong>Legitimate interests:</strong> to use the student's details to plan and teach their sessions, and to reply to messages.</li>
+      <li><strong>Legal obligation:</strong> to keep payment records for tax.</li>
+    </ul>
+
+    <h2>Children's information</h2>
+    <p>Most students are under 18. I only ask for what I need to teach them, and it's usually given by a parent. A parent or the student can ask to see, correct or delete it.</p>
+
     <h2>Who it's shared with</h2>
     <ul>
       <li><strong>Stripe</strong> (payment processing): see <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">Stripe's privacy policy</a>.</li>
       <li><strong>Microsoft Bookings</strong> (scheduling sessions and sending confirmations and reminders): see <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>Microsoft Teams</strong> (online lessons): the name and email address used to join each lesson. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
+      <li><strong>Microsoft 365</strong> (email): messages you send to {EMAIL}. See <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft's privacy statement</a>.</li>
       <li><strong>WhatsApp</strong> (messaging, only if you choose to contact me that way): see <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp's privacy policy</a>.</li>
     </ul>
-    <p>No other third parties receive your information. {ANALYTICS_LINE}</p>
+    <p>No other third parties receive your information, unless the law requires it. {ANALYTICS_LINE}</p>
+    <p>These companies may store or process information outside the UK. Their privacy policies explain how they protect it.</p>
 
     <h2>How long it's kept</h2>
-    <p>Contact and booking details are kept only as long as needed to deliver tutoring and meet basic accounting/tax record-keeping obligations, then deleted.</p>
+    <p>Messages, contact details and booking details are kept only as long as needed for tutoring, then deleted. Payment records are kept for as long as HMRC requires, which is at least 5 years after the 31 January tax return deadline for that year.</p>
 
     <h2>Your rights</h2>
-    <p>Under UK GDPR, you can ask to see, correct, or delete the personal data held about you at any time. To do so, or with any other privacy question, email {a("mailto:" + EMAIL, EMAIL)}.</p>
+    <p>Under UK GDPR, you can ask to see, correct or delete the personal data held about you, ask for a copy to take elsewhere, or object to or limit how it's used. To do so, or with any other privacy question, email {a("mailto:" + EMAIL, EMAIL)}.</p>
+
+    <p>If you're unhappy with how your information has been handled, please tell me first so I can put it right. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office (ICO)</a>.</p>
 
     <p style="margin-top:36px"><a href="index.html">Back to the homepage</a></p>
   </div>
@@ -1116,13 +1132,27 @@ def build_terms():
     </ul>
 
     <h2>Rescheduling</h2>
-    <p>Let me know as early as possible and we'll find another time within the same block.</p>
+    <p>Give me at least 24 hours' notice and we'll move the session to another time within the same block. With less notice than that, or if the student doesn't turn up, the session counts as taken. If I ever have to cancel, we'll rearrange it or I'll refund it.</p>
 
     <h2>Cancellations and refunds</h2>
     <ul>
       <li>Cancel before a block starts for a full refund.</li>
-      <li>Once a block is underway, any sessions not yet taken are refunded. Sessions already delivered are not.</li>
+      <li>Once a block is underway, any sessions not yet taken are refunded. Sessions already taken are not, including any missed without 24 hours' notice.</li>
     </ul>
+
+    <h2 id="cancel">Your 14-day right to cancel</h2>
+    <p>You have the right to cancel within 14 days of the day you pay, without giving a reason. To cancel, tell me clearly by email at {a("mailto:" + EMAIL, EMAIL)}, or by phone or WhatsApp on {a("tel:" + PHONE_TEL, PHONE)}, before the 14 days are up. You can use the form below, but you don't have to.</p>
+    <p>I'll refund you within 14 days of you telling me, to the card or account you paid with, at no charge.</p>
+    <p>If you'd like sessions to start within those 14 days, you need to ask me to. The booking page after payment explains this. You can still cancel, but you'd pay for any sessions already taken, at the hourly rate.</p>
+    <div class="note">
+      <b>Cancellation form</b><br>
+      To Ali Aljawabra, Ali Tutors, {EMAIL}:<br>
+      I give notice that I cancel my contract for the following service: a block of five tutoring sessions.<br>
+      Ordered on:<br>
+      Name:<br>
+      Address:<br>
+      Date:
+    </div>
 
     <h2>Your rights</h2>
     <p>Nothing in these terms affects your legal rights as a consumer.</p>

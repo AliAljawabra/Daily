@@ -89,7 +89,7 @@ SUBJECTS = [
             ("Which exam boards do you teach?",
              "<p>AQA, Edexcel and OCR. Sessions are tailored to the board your school sits, so the question styles match your papers.</p>"),
             ("Can sessions focus on the topics I find hardest?",
-             "<p>Yes. Message me with the topics, exam board and target grade, and we'll plan from there.</p>"),
+             "<p>Yes. Arrange a free initial call on WhatsApp and we'll talk through the topics, exam board and target grade, and plan from there.</p>"),
             ("Do you teach Year 12 and Year 13?",
              "<p>Yes, both years of the A-level, tailored to what the student is covering in school.</p>"),
         ],
@@ -194,7 +194,7 @@ SUBJECTS = [
         review="claire",
         faq=[
             ("Foundation or Higher tier?",
-             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, ask me on WhatsApp.</p>"),
+             "<p>Your school decides which tier a student is entered for. Sessions follow whichever it is. If you're unsure, we can talk it through on the free initial call.</p>"),
             ("Which exam boards do you teach?",
              "<p>AQA, Edexcel and OCR, among others. Sessions are tailored to the board your school sits.</p>"),
             ("My child is in Year 7 to 9. Can you help?",
@@ -266,7 +266,7 @@ SUBJECTS = [
             ("Is there much maths in Business Studies?",
              "<p>A little. Finance questions use break-even, profit margins and cash flow, usually in a business case-study setting.</p>"),
             ("My child has written Business Studies off. Is it too late?",
-             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Message me on WhatsApp and we can talk through where your child is now.</p>"),
+             "<p>Every student is different, but one parent wrote that their daughter was on a grade 3 and finished on a grade 8. Message me on WhatsApp to arrange a free initial call, and we can talk through where your child is now.</p>"),
         ],
     ),
     dict(
@@ -362,7 +362,7 @@ REVIEWS = {
 }
 
 
-def wa_url(text="Hi Ali, I'd like to ask about tutoring."):
+def wa_url(text="Hi Ali, I'd like to arrange a free initial call about tutoring."):
     return f"https://wa.me/{WA_NUMBER}?text={quote(text)}"
 
 
@@ -387,7 +387,11 @@ def a(href, text, cls="", ext=False):
     return f'<a{c} href="{href}"{extra}>{text}{sr}</a>'
 
 
-def wa_btn(text="Message me on WhatsApp", cls="btn btn-primary"):
+CALL_NOTE = ("This opens WhatsApp, so we can agree a time for a free initial call. "
+             "No payment and no obligation.")
+
+
+def wa_btn(text="Arrange a free call on WhatsApp", cls="btn btn-primary"):
     return a(WA_PAGE, text, cls, ext=True)
 
 
@@ -440,7 +444,7 @@ def tier_html(key):
             f'<ul class="check-list">{items}</ul>'
             f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
             f'<p class="tier-help">Secure payment through Stripe. You choose your session times after paying.</p>'
-            f'{a(WA_PAGE, "Message me first on WhatsApp", "text-link", ext=True)}</div></div>')
+            f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
 
 def slip_html(rows, note=None, simple=False):
@@ -465,7 +469,7 @@ MY_RESULTS = [
 ]
 
 
-def cta_band(h="Let's see if I can help", p="Message me on WhatsApp with the subject and year group. I'll tell you whether I'm the right tutor, and how booking works.", id_=None):
+def cta_band(h="Start with a free initial call", p="Message me on WhatsApp and we'll agree a time to talk. On the call, we'll talk through the subject and what's needed. I'll tell you whether I'm the right tutor, and explain how booking works.", id_=None):
     sid = f' id="{id_}"' if id_ else ""
     return (f'<section class="cta-band"{sid}><div class="wrap cta-grid"><div><h2>{h}</h2><p>{p}</p></div>'
             f'<div class="cta-actions">{wa_btn(cls="btn btn-light")}'
@@ -492,7 +496,7 @@ def nav_html(current, nav_cta=True):
   <div class="wrap nav-bar">
     <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34">Ali Tutors</a>
     <nav class="nav-links" aria-label="Main"><ul>{links()}</ul></nav>
-    {a(WA_PAGE, "WhatsApp", "btn btn-primary btn-sm nav-cta", ext=True) if nav_cta else '<span class="nav-cta"></span>'}
+    {a(WA_PAGE, "Arrange a call", "btn btn-primary btn-sm nav-cta", ext=True) if nav_cta else '<span class="nav-cta"></span>'}
     <details class="menu"><summary aria-label="Menu"><span class="bars"></span></summary>
       <nav class="menu-panel" aria-label="Menu">{panel}</nav>
     </details>
@@ -509,7 +513,7 @@ def footer_html():
       <div>
         <a class="brand" href="index.html"><img src="assets/mark-light.svg" alt="" width="34" height="34">Ali Tutors</a>
         <p>One-to-one GCSE, A-level and 11+ tutoring, online, from Bath. DBS checked.</p>
-        <p>{a("tel:" + PHONE_TEL, PHONE)}<br>{a(wa_url(), "WhatsApp", ext=True)}<br>{a("mailto:" + EMAIL, EMAIL)}</p>
+        <p>{a("tel:" + PHONE_TEL, PHONE)}<br>{a(wa_url(), "Arrange a free call on WhatsApp", ext=True)}<br>{a("mailto:" + EMAIL, EMAIL)}</p>
       </div>
       <div><h2>A-level</h2><ul>{col(("A-level",))}</ul></div>
       <div><h2>GCSE, KS3 &amp; 11+</h2><ul>{col(("GCSE", "KS3", "Entrance"))}</ul></div>
@@ -623,6 +627,8 @@ def absolutize(doc):
 def page(path, title, desc, body, current=None, jsonld=None, noindex=False, nav_cta=True, wa_text=None):
     doc = (head(title, desc, path, jsonld, noindex) + "\n<body>\n" + nav_html(current, nav_cta)
            + '\n<main id="main">\n' + body + "\n</main>\n" + footer_html() + "\n" + MENU_JS + "\n</body>\n</html>\n")
+    if path == "thank-you.html":   # they've already paid, so no "first call" invitation in the footer
+        doc = doc.replace(a(wa_url(), "Arrange a free call on WhatsApp", ext=True), a(wa_url("Hi Ali, I've paid for a block of five and have a question."), "WhatsApp", ext=True))
     doc = doc.replace(WA_PAGE, wa_url(wa_text) if wa_text else wa_url())
     doc = tag_events(absolutize(doc))
     (OUT / path).write_text(doc, encoding="utf-8")
@@ -667,8 +673,10 @@ def build_home():
          "<p>Yes. <a href=\"ks3-maths-science.html\">KS3 Maths and Science</a> for Years 7 to 9, tailored to what the student's covering in school, and <a href=\"11-plus-maths.html\">Maths for 11+ and 13+ entrance exams</a>, from Year 5. Both are at the same rates as GCSE.</p>"),
         ("Are sessions online or in person?",
          "<p>Online only, held on Microsoft Teams. No travel time, and easier to fit around school and other commitments.</p>"),
-        ("What happens after I message you?",
-         "<p>We talk through what's needed. If it's a good fit, you pay for a block of five weekly sessions online, then choose your session times in my calendar. There's no obligation to continue.</p>"),
+        ("What is the WhatsApp button for?",
+         "<p>It's for arranging a free initial call. Send me a message and we'll agree a time to talk. Sessions themselves aren't booked over WhatsApp: you pay for a block online, then choose your times in my calendar.</p>"),
+        ("What happens on the initial call?",
+         "<p>We talk through the subject, the exam board, the target grade and where your child is now. I'll tell you whether I'm the right tutor and explain how booking works. It's free, and there's no obligation to continue.</p>"),
         ("How long is each session?",
          "<p>An hour. A block of five is five one-hour sessions, usually one a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
@@ -685,7 +693,7 @@ def build_home():
       <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
       <p class="lede">I'm Ali, a Bath-based tutor teaching online. I got <strong>8s and 9s in 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, and the specifications I studied are the ones students sit today. Now in my second year of tutoring, before I start at Durham in 2027.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
-      <p class="cta-note">No obligation. Tell me the subject and year group, and I'll explain how it works.</p>
+      <p class="cta-note">{CALL_NOTE}</p>
       <ul class="ticks"><li>DBS checked</li><li>Online via Microsoft Teams</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <div class="hero-visual">
@@ -740,8 +748,8 @@ def build_home():
   <div class="wrap">
     <div class="section-head"><p class="kicker">three steps</p><h2>How it works</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>Tell me the subject, the exam board and the target grade. Parents or A-level students can message. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Pay for five weekly sessions upfront, then choose your session times in my online calendar.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we'll talk through the subject, exam board and target grade. Parents or A-level students can get in touch. No obligation.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay, then choose your times</h3><p>If you'd like to go ahead, pay for a block of five sessions online. You then choose your session times yourself in my online calendar.</p></li>
       <li class="step"><span class="n" aria-hidden="true">3</span><h3>Sessions on Microsoft Teams</h3><p>Each session is an hour online, so there's no travel. You'll get the Teams link before your first session.</p></li>
     </ol>
   </div>
@@ -752,8 +760,8 @@ def build_home():
     <div class="faq-aside">
       <p class="kicker">good questions</p>
       <h2>Questions parents ask</h2>
-      <p class="section-sub">Not answered here? Send me a message and I'll get back to you.</p>
-      <p>{a(wa_url(), "WhatsApp me", "btn btn-ghost", ext=True)}</p>
+      <p class="section-sub">Not answered here? Ask me on a free initial call. Message me on WhatsApp to arrange one.</p>
+      <p>{a(wa_url(), "Arrange a free call on WhatsApp", "btn btn-ghost", ext=True)}</p>
     </div>
     <div class="faq-list">{"".join(faq_item(q, ans) for q, ans in faqs)}</div>
   </div>
@@ -817,7 +825,7 @@ def build_subject(s):
     glance = "".join(f'<div class="row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in glance_rows)
     others_all = subject_index(exclude=s["slug"], compact=True)
 
-    wa_msg = f"Hi Ali, I'd like to ask about {s['name']} tutoring."
+    wa_msg = f"Hi Ali, I'd like to arrange a free initial call about {s['name']} tutoring."
     body = f'''
 <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">{name_h}</span></nav></div>
 
@@ -828,6 +836,7 @@ def build_subject(s):
       <h1>{s["h1"]}</h1>
       <p class="lede">{s["lede"]}</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
+      <p class="cta-note">{CALL_NOTE}</p>
       <ul class="ticks"><li>Online via Microsoft Teams</li><li>DBS checked</li><li>Refunds for sessions not yet taken</li></ul>
     </div>
     <aside class="glance" aria-labelledby="glance-h"><h2 id="glance-h">At a glance</h2><dl>{glance}</dl></aside>
@@ -925,10 +934,10 @@ def build_pricing():
 
 <section class="section alt" id="how">
   <div class="wrap">
-    <div class="section-head"><p class="kicker">How it works</p><h2>From first message to first session</h2></div>
+    <div class="section-head"><p class="kicker">How it works</p><h2>From first call to first session</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Message me on WhatsApp</h3><p>We talk through what's needed, and I explain how booking works. If it's a good fit, you book a block. No obligation.</p></li>
-      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>Blocks of five are paid upfront, before the sessions begin.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">1</span><h3>Have a free initial call</h3><p>Message me on WhatsApp to arrange a time. On the call, we talk through what's needed and I explain how booking works. No obligation.</p></li>
+      <li class="step"><span class="n" aria-hidden="true">2</span><h3>Pay for a block of five</h3><p>If it's a good fit, you pay for a block of five online, before the sessions begin.</p></li>
       <li class="step"><span class="n" aria-hidden="true">3</span><h3>Choose your session times</h3><p>After paying, you book all five sessions, ideally the same day and time each week. You get a Microsoft Teams link before the first session.</p></li>
     </ol>
   </div>
@@ -942,13 +951,13 @@ def build_pricing():
       <div class="row"><dt>Rescheduling</dt><dd>Let me know as early as possible and we'll find another time within the same block.</dd></div>
       <div class="row"><dt>Cancelling before a block starts</dt><dd>Cancel before a block starts for a full refund.</dd></div>
       <div class="row"><dt>Once a block is underway</dt><dd>Any sessions not yet taken are refunded. Sessions already delivered are not.</dd></div>
-      <div class="row"><dt>After you message me</dt><dd>No obligation. You only book a block if it's a good fit.</dd></div>
+      <div class="row"><dt>After the initial call</dt><dd>The call is free and there's no obligation. You only pay for a block if it's a good fit.</dd></div>
     </dl>
     <p style="margin-top:20px">{a("terms.html", "Read the full terms", "text-link")}</p>
   </div>
 </section>
 
-{cta_band("Questions before you book?", "Message me on WhatsApp, or call or email any time.")}'''
+{cta_band("Questions before you pay?", "Ask me on a free initial call. Message me on WhatsApp and we'll agree a time to talk.")}'''
     page("pricing.html", "Pricing: Blocks of Five from £160 · Ali Tutors",
          "Tutoring rates from Ali Tutors: £35/hour for A-level and £32/hour for GCSE, KS3 and 11+, booked in blocks of five one-hour sessions. Sessions not yet taken are refunded.",
          body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Pricing", f"{SITE}/pricing.html")])])
@@ -964,6 +973,7 @@ def build_about():
       <h1>Hi, I'm Ali</h1>
       <p class="lede">I'm Ali Aljawabra, a Bath-based tutor in my second year of tutoring, before I start at Durham in 2027. I tutor GCSE, A-level, KS3 and 11+ students one-to-one over Microsoft Teams.</p>
       <div class="cta-row">{wa_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
+      <p class="cta-note">{CALL_NOTE}</p>
     </div>
     <figure class="portrait about-portrait">{photo("(max-width: 860px) 240px, 360px", ' fetchpriority="high"')}</figure>
   </div>
@@ -1000,14 +1010,14 @@ def build_about():
     <ul class="check-list">
       <li>DBS checked</li>
       <li>Online via Microsoft Teams, no travel time</li>
-      <li>A chat on WhatsApp before you commit to anything</li>
+      <li>A free initial call, arranged on WhatsApp, before you commit to anything</li>
       <li>Blocks of five weekly one-hour sessions. Stop partway through and any sessions you haven't had yet are refunded</li>
       <li>Tutoring online across the UK, from Bath</li>
     </ul>
   </div>
 </section>
 
-{cta_band("Want to see if we're a good fit?")}'''
+{cta_band()}'''
     page("about.html", "About Ali Aljawabra · GCSE & A-level Tutor in Bath",
          "Meet Ali Aljawabra: Bath-based GCSE and A-level tutor with 8s and 9s in 10 GCSEs and A*A*A at A-level. DBS checked, tutoring online across the UK.",
          body, current="about", jsonld=[
@@ -1100,7 +1110,7 @@ def build_terms():
 
     <h2>Booking and payment</h2>
     <ul>
-      <li>You can start by messaging me on WhatsApp. There's no obligation to continue.</li>
+      <li>You can start with a free initial call, arranged by messaging me on WhatsApp. There's no obligation to continue.</li>
       <li>Sessions are booked in blocks of five, paid upfront through Stripe before the sessions begin.</li>
       <li>After paying, you book your session times through the online calendar, ideally the same day and time each week.</li>
     </ul>

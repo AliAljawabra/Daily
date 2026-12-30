@@ -32,7 +32,7 @@ STRIPE_A = "https://buy.stripe.com/6oU00j6Oq3tb0mP0uFgMw01"   # A-level block of
 STRIPE_G = "https://buy.stripe.com/8x2aEX0q28Nv5H95OZgMw02"   # GCSE, KS3 and 11+ block of five
 PHONE_TEL = "+447397270583"
 PHONE = "07397 270583"
-EMAIL = "alitutoring@outlook.com"
+EMAIL = "ali@alitutors.com"
 # Fill these in later and re-run the build. Blank = not emitted.
 SAME_AS = []              # public profile URLs (Google Business Profile, directory listings, ...)
 GSC_VERIFICATION = ""     # content="" of Google Search Console's google-site-verification meta tag

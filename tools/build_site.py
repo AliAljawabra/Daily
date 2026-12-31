@@ -440,7 +440,7 @@ def tier_html(key):
             f'<p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>'
             f'<p class="tier-per">&pound;{t["rate"]} an hour, paid upfront.</p>'
             f'<ul class="check-list">{items}</ul>'
-            f'<div class="tier-actions">{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}'
+            f'<div class="tier-actions">{a(t["stripe"], "Book and pay for five sessions", "btn btn-ghost", ext=True)}'
             f'<p class="tier-help">You pay through Stripe and I sort out all five sessions. You can change your mind within 14 days. See the {a("terms.html", "terms")}.</p>'
             f'{a(WA_PAGE, "New here? Arrange a free call first", "text-link", ext=True)}</div></div>')
 
@@ -475,7 +475,7 @@ def cta_band(h="Have a free call first", p="Message me on WhatsApp and we'll fin
             f'<li>{a("mailto:" + EMAIL, EMAIL)}</li></ul></div></div></section>')
 
 
-NAV = [("Subjects", "index.html#subjects", None), ("Pricing", "pricing.html", "pricing"),
+NAV = [("Subjects", "index.html#subjects", None), ("Booking", "booking.html", "booking"),
        ("About", "about.html", "about"), ("FAQ", "index.html#faq", None)]
 
 
@@ -516,7 +516,7 @@ def footer_html():
       <div><h2>A-level</h2><ul>{col(("A-level",))}</ul></div>
       <div><h2>GCSE, KS3 &amp; 11+</h2><ul>{col(("GCSE", "KS3", "Entrance"))}</ul></div>
       <div><h2>Site</h2><ul>
-        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="booking.html">Booking</a></li>
         <li><a href="about.html">About Ali</a></li>
         <li><a href="index.html#faq">FAQ</a></li>
         <li><a href="terms.html">Terms</a></li>
@@ -678,7 +678,7 @@ def build_home():
         ("How long is each session?",
          "<p>An hour, usually once a week.</p>"),
         ("How does payment work, and what if I need to cancel?",
-         "<p>You pay for five sessions upfront. If you cancel before they start you get it all back, and if you stop partway I refund the ones you haven't had. If you need to move a session, tell me at least 24 hours before, otherwise it counts as one of the five. There's more on the <a href=\"pricing.html\">pricing page</a>.</p>"),
+         "<p>You pay for five sessions upfront. If you cancel before they start you get it all back, and if you stop partway I refund the ones you haven't had. If you need to move a session, tell me at least 24 hours before, otherwise it counts as one of the five. There's more on the <a href=\"booking.html\">booking page</a>.</p>"),
     ]
 
     body = f'''
@@ -690,7 +690,7 @@ def build_home():
       <p class="eyebrow">GCSE, A-level and 11+ tutor in Bath, teaching online</p>
       <h1>GCSE &amp; A-level tutoring from someone who&rsquo;s <mark>been through it recently</mark>.</h1>
       <p class="lede">I'm Ali. I'm based in Bath and I teach online. I got <strong>8s and 9s in my 10 GCSEs</strong> and <strong>A*A*A at A&#8209;level</strong>, on the same courses students are doing now. This is my second year of tutoring, and I start at Durham in 2027.</p>
-      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects and prices</a></div>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#subjects">See subjects</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
       <ul class="ticks"><li><a href="#reviews">Grade 3 to grade 8 in GCSE Business</a></li><li>DBS checked</li><li>Online on Microsoft Teams</li><li>Refunds on sessions you haven't had</li></ul>
     </div>
@@ -731,14 +731,14 @@ def build_home():
   </div>
 </section>
 
-<section class="section alt" id="pricing">
+<section class="section alt" id="booking">
   <div class="wrap">
     <div class="section-head split">
-      <div><p class="kicker">clear prices</p><h2>Prices, in blocks of five</h2></div>
+      <div><p class="kicker">ready to start?</p><h2>Booking</h2></div>
       <p class="section-sub">Sessions are an hour, usually once a week, and you pay for five at a time. <strong>If you stop early, I refund the ones you haven't had.</strong></p>
     </div>
     <div class="tiers">{tier_html("A")}{tier_html("G")}</div>
-    <p class="fine">Cancel before a block starts for a full refund. {a("pricing.html", "How blocks, payment and refunds work", "link-arrow")}</p>
+    <p class="fine">Cancel before a block starts for a full refund. {a("booking.html", "How booking and refunds work", "link-arrow")}</p>
   </div>
 </section>
 
@@ -833,7 +833,7 @@ def build_subject(s):
       <p class="kicker">{kicker}</p>
       <h1>{s["h1"]}</h1>
       <p class="lede">{s["lede"]}</p>
-      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#rates">See the price: &pound;{t['rate']} an hour</a></div>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="#book">Book for &pound;{t['rate']} an hour</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
       <ul class="ticks"><li>Online on Microsoft Teams</li><li>DBS checked</li><li>Refunds on sessions you haven't had</li></ul>
     </div>
@@ -857,15 +857,15 @@ def build_subject(s):
 
 {results_section}
 
-<section class="section" id="rates">
+<section class="section" id="book">
   <div class="wrap">
     <div class="pricebar">
       <div>
-        <p class="kicker">Rates</p>
+        <p class="kicker">Booking</p>
         <p class="tier-price"><span class="amount">&pound;{t["block"]}</span><span class="unit">for five one-hour sessions</span></p>
-        <p class="pricebar-sub">&pound;{t["rate"]} an hour. You pay for all five upfront. If you stop early, I refund the ones you haven't had. {a("pricing.html", "How blocks and refunds work", "text-link")}</p>
+        <p class="pricebar-sub">&pound;{t["rate"]} an hour. You pay for all five upfront. If you stop early, I refund the ones you haven't had. {a("booking.html", "How booking and refunds work", "text-link")}</p>
       </div>
-      <div class="actions">{wa_btn()}{a(t["stripe"], "Pay for a block of five", "btn btn-ghost", ext=True)}</div>
+      <div class="actions">{wa_btn()}{a(t["stripe"], "Book and pay for five sessions", "btn btn-ghost", ext=True)}</div>
     </div>
   </div>
 </section>
@@ -898,31 +898,31 @@ def build_subject(s):
     page(s["slug"] + ".html", s["title"] + " · Ali Tutors", s["desc"], body, jsonld=ld, wa_text=wa_msg)
 
 
-def build_pricing():
+def build_booking():
     rows = "".join(
         f'<tr><td>{a(s["slug"] + ".html", s["name"].replace("&", "&amp;"))}</td><td>{ {"Entrance": "11+ and 13+"}.get(s["level"], s["level"])}</td>'
         f'<td class="num">&pound;{TIERS[s["tier"]]["rate"]}</td><td class="num">&pound;{TIERS[s["tier"]]["block"]}</td></tr>'
         for s in SUBJECTS)
     body = f'''
-<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav></div>
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Booking</span></nav></div>
 <section class="page-hero">
   <div class="wrap">
-    <p class="kicker">Rates</p>
-    <h1>Pricing</h1>
+    <p class="kicker">Five at a time</p>
+    <h1>Book your sessions</h1>
     <p class="lede">Sessions are an hour and you pay for five at a time. If you stop early, I refund the ones you haven't had.</p>
   </div>
 </section>
 
 <section class="section alt">
   <div class="wrap">
-    <h2 class="sr-only">Prices by level</h2>
+    <h2 class="sr-only">Book by level</h2>
     <div class="tiers">{tier_html("A")}{tier_html("G")}</div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><p class="kicker">Every subject</p><h2>All rates at a glance</h2></div>
+    <div class="section-head"><p class="kicker">Every subject</p><h2>What each subject costs</h2></div>
     <div class="table-wrap"><table class="rates">
       <thead><tr><th scope="col">Subject</th><th scope="col">Level</th><th scope="col">Per hour</th><th scope="col">Block of five</th></tr></thead>
       <tbody>{rows}</tbody>
@@ -957,9 +957,9 @@ def build_pricing():
 </section>
 
 {cta_band("Questions before you pay?", "Message me on WhatsApp and ask.")}'''
-    page("pricing.html", "Pricing: Blocks of Five from £160 · Ali Tutors",
+    page("booking.html", "Booking and Prices · Ali Tutors",
          "Tutoring rates from Ali Tutors: £35/hour for A-level and £32/hour for GCSE, KS3 and 11+, booked in blocks of five one-hour sessions. Sessions not yet taken are refunded.",
-         body, current="pricing", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Pricing", f"{SITE}/pricing.html")])])
+         body, current="booking", jsonld=[breadcrumb_ld([("Home", SITE + "/"), ("Booking", f"{SITE}/booking.html")])])
 
 
 def build_about():
@@ -971,7 +971,7 @@ def build_about():
       <p class="kicker">About</p>
       <h1>Hi, I'm Ali</h1>
       <p class="lede">I'm Ali Aljawabra. I'm based in Bath and this is my second year of tutoring. I start at Durham in 2027.</p>
-      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="pricing.html">See pricing</a></div>
+      <div class="cta-row">{wa_btn()}<a class="link-arrow" href="booking.html">See booking</a></div>
       <p class="cta-note">{CALL_NOTE}</p>
     </div>
     <figure class="portrait about-portrait">{photo("(max-width: 860px) 240px, 360px", ' fetchpriority="high"')}</figure>
@@ -1114,7 +1114,7 @@ def build_terms():
     <p>These terms cover tutoring from Ali Aljawabra, trading as Ali Tutors, a Bath-based private tutor. Questions about them: {a("mailto:" + EMAIL, EMAIL)} or {a("tel:" + PHONE_TEL, PHONE)}.</p>
 
     <h2>The service</h2>
-    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online on Microsoft Teams. Each session lasts one hour and is charged at the hourly rates on the {a("pricing.html", "pricing page")}.</p>
+    <p>One-to-one tutoring in GCSE, A-level and KS3 subjects, and Maths for 11+ and 13+ entrance exams, held online on Microsoft Teams. Each session lasts one hour and is charged at the hourly rates on the {a("booking.html", "booking page")}.</p>
 
     <h2>Booking and payment</h2>
     <ul>
@@ -1158,6 +1158,14 @@ def build_terms():
     page("terms.html", "Terms · Ali Tutors", "Terms for tutoring with Ali Tutors.", body, noindex=True)
 
 
+def build_old_pricing():
+    """The booking page used to be /pricing.html. Send old links and search results to the new address."""
+    (OUT / "pricing.html").write_text(
+        f'<!DOCTYPE html>\n<html lang="en-GB"><head><meta charset="utf-8"><title>Booking · Ali Tutors</title>\n'
+        f'<link rel="canonical" href="{SITE}/booking.html">\n<meta http-equiv="refresh" content="0; url=/booking.html"></head>\n'
+        f'<body><p>This page has moved to <a href="/booking.html">Booking</a>.</p></body></html>\n', encoding="utf-8")
+
+
 def build_404():
     links = "".join(f"<li>{a(s['slug'] + '.html', s['name'].replace('&', '&amp;'))}</li>" for s in SUBJECTS)
     body = f'''
@@ -1168,7 +1176,7 @@ def build_404():
     <p>The link may be out of date. Try one of these instead:</p>
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="booking.html">Booking</a></li>
       <li><a href="about.html">About Ali</a></li>
       {links}
     </ul>
@@ -1192,7 +1200,7 @@ def lastmod(page):
 
 
 def build_sitemap():
-    pages = ["", "pricing.html", "about.html"] + [s["slug"] + ".html" for s in SUBJECTS]
+    pages = ["", "booking.html", "about.html"] + [s["slug"] + ".html" for s in SUBJECTS]
     urls = "".join(
         f"  <url>\n    <loc>{SITE}/{p}</loc>\n    <lastmod>{lastmod(p)}</lastmod>\n"
         f"    <priority>{'1.0' if p == '' else '0.8'}</priority>\n  </url>\n" for p in pages)
@@ -1206,12 +1214,13 @@ def main():
     build_home()
     for s in SUBJECTS:
         build_subject(s)
-    build_pricing()
+    build_booking()
     build_about()
     build_thanks()
     build_privacy()
     build_terms()
     build_404()
+    build_old_pricing()
     build_sitemap()
 
 

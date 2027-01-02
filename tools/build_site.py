@@ -1033,12 +1033,13 @@ def build_thanks():
 <section class="page-simple thanks">
   <div class="narrow">
     <span class="badge">Payment received</span>
-    <h1>Thanks, that's all paid</h1>
-    <p>If we've already agreed a time, you don't need to do anything else. I'll email you an invite for all five sessions with the Teams link.</p>
-    <p>If we haven't, send me the student's name and which days and times work for you, and I'll sort it.</p>
-    <p>{a(wa_url("Hi Ali, I've paid for a block of five. Student's name: \nTimes that work for us: "), "Send me your times on WhatsApp", "btn btn-primary", ext=True)}</p>
+    <h1>Thank you for booking</h1>
+    <p>Your payment has gone through, and I really appreciate it.</p>
+    <p>I've changed how booking works, so you no longer need to pick your sessions on a calendar. Instead, <b>please send me a WhatsApp message to let me know what days and times work for you</b>, along with the student's name.</p>
+    <p>I'll then email you an invite for all five sessions with the Microsoft Teams link. If you already have a regular time with me and want to keep it, just let me know.</p>
+    <p>{a(wa_url("Hi Ali, I've just paid for five sessions. Student's name: \nDays and times that work for us: "), "Message me on WhatsApp", "btn btn-primary", ext=True)}</p>
     <div class="note">
-      Not on WhatsApp? Call {a("tel:" + PHONE_TEL, PHONE, "text-link")} or email {a("mailto:" + EMAIL, EMAIL, "text-link")}.
+      If you don't use WhatsApp, please call {a("tel:" + PHONE_TEL, PHONE, "text-link")} or email {a("mailto:" + EMAIL, EMAIL, "text-link")}.
     </div>
     <p style="margin-top:24px">You have 14 days from paying to change your mind. <b>By agreeing a session within those 14 days, you're asking me to start before they're up.</b> You can still cancel, and you'd only pay for sessions already taken. See the {a("terms.html#cancel", "terms")}.</p>
     <p><a href="index.html">Back to the homepage</a></p>
